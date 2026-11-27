@@ -83,6 +83,6 @@ function griloDossier() {
     </ul>
     <h2>08 / Nota de avaliação</h2>
     <p>O valor da escuta no subsolo zero está nas perguntas que ela abriu. A Fundação agora procura uma contratação, uma pessoa que recebia caixas e a procedência da fala sobre a quinta assinatura. O nome do contratante continua interrompido no último segundo da sessão.</p>
-    <div class="document-end">FIM DA FICHA / <a href="#agentes">VOLTAR AOS AGENTES ↑</a></div>
+    <h2>REG-T1313-05 / Atendimento na galeria</h2><p>Grilo realizou uma escuta e um contato de 67 segundos na unidade aquática. O relato trouxe uma via de retirada e um balcão para a investigação do Megaladron.</p><p><a class="file-link" href="#cron-mis-003">LER SENHA PARA O LADO DE LÁ ↗</a> · <a href="#scp-1313">DOSSIÊ DO MEGALADRON ↗</a></p><div class="document-end">FIM DA FICHA / <a href="#agentes">VOLTAR AOS AGENTES ↑</a></div>
   </article>`;
 }

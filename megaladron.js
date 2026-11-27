@@ -101,6 +101,7 @@ function megaladronDossier() {
     <blockquote><b>Joana</b> — Essa pulseira veio com a água?<br><b>Megaladron</b> — Veio boiando.<br><b>Joana</b> — O que mais ficou do outro lado?<br><b>Megaladron</b> — Vocês fizeram inventário da piscina?<br><b>Joana</b> — Estamos fazendo.<br><b>Megaladron</b> — Então me avisa se achar uma espreguiçadeira azul. Ela tá na minha frente desde terça.</blockquote>
     <h2>10 / Pendências de pesquisa</h2>
     <p>O destino intermediário da água, o alcance dos acessos e a diferença de profundidade entre imagem e sonar permanecem abertos. A pulseira ajuda a investigar uma ligação com o clube. As falas da entidade sobre objetos no trajeto ainda dependem de localização e confirmação.</p>
+    ${megaladronStoryLinks()}
     <div class="document-end">FIM DO DOSSIÊ / <a href="#arquivo">VOLTAR AO ARQUIVO ↑</a></div>
   </article>`;
 }
