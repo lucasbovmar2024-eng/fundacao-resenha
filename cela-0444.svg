@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title description">
+<title id="title">Q-444 — contenção por separação opaca e observação remota</title><desc id="description">Planta conceitual sem escala. Quatro cabeças no mesmo corpo permanecem no recinto. Câmeras levam imagem ao controle. Painel opaco e antecâmara interrompem a visão direta. A zona de dez metros é indicativa.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8" fill="#39718b"/></marker></defs>
+<rect width="1200" height="820" fill="#eef1ed"/><g font-family="Arial,sans-serif" fill="#1b292b"><text x="45" y="49" font-size="15" letter-spacing="2">FUNDAÇÃO RESENHA / ENGENHARIA DE CONTENÇÃO</text><text x="45" y="93" font-size="32" font-weight="bold">Q-444 · QUÓRUM</text><text x="45" y="120" font-size="17">Uma entidade. Quatro consciências. Nenhum observador diante do visor.</text>
+<rect x="45" y="157" width="705" height="435" fill="#fff" stroke="#33454a" stroke-width="8"/><text x="69" y="191" font-size="18" font-weight="bold">01 / RECINTO DE PERMANÊNCIA</text>
+<ellipse cx="382" cy="374" rx="252" ry="157" fill="#f4ddd5" fill-opacity=".55" stroke="#b35c42" stroke-width="2" stroke-dasharray="8 7"/>
+<text x="164" y="534" font-size="15" fill="#8a3c2a">Zona indicativa: até 10 m + visão direta</text>
+<rect x="78" y="224" width="80" height="164" rx="6" fill="#b9c4bd" stroke="#53685c"/><rect x="86" y="232" width="64" height="39" rx="6" fill="#e7ebe4"/><text x="77" y="412" font-size="13">Cama reforçada</text>
+<rect x="536" y="239" width="137" height="70" rx="6" fill="#d4c3a0" stroke="#6b604a"/><text x="543" y="333" font-size="13">Mesa / leitura</text>
+<rect x="299" y="386" width="179" height="35" fill="#687f83" rx="5"/><path d="M323 385 Q313 324 347 316 L423 316 Q457 324 450 385 Z" fill="#8a9998" stroke="#33454a" stroke-width="2"/>
+<g fill="#d6b8a2" stroke="#33454a" stroke-width="2"><circle cx="329" cy="302" r="20"/><circle cx="367" cy="295" r="20"/><circle cx="405" cy="295" r="20"/><circle cx="443" cy="302" r="20"/></g>
+<g font-size="14" font-weight="bold" text-anchor="middle"><text x="329" y="307">A</text><text x="367" y="300">B</text><text x="405" y="300">C</text><text x="443" y="307">D</text></g><text x="290" y="447" font-size="15">Corpo compartilhado</text>
+<g fill="#39718b"><rect x="62" y="169" width="23" height="14"/><rect x="703" y="551" width="23" height="14"/></g>
+<path d="M74 175 792 175 792 207 855 207" stroke="#39718b" stroke-width="3" fill="none" marker-end="url(#arrow)"/><text x="793" y="151" font-size="15" fill="#39718b">03 / IMAGEM REMOTA</text>
+<rect x="859" y="171" width="296" height="178" rx="5" fill="#dde8ec" stroke="#39718b" stroke-width="3"/><text x="882" y="205" font-size="18" font-weight="bold">CONTROLE / INTERFONE</text><text x="882" y="238" font-size="15">Transmissão não estende o olhar.</text><text x="882" y="267" font-size="15">Não há janela de observação</text><text x="882" y="290" font-size="15">direta nesta posição.</text>
+<rect x="738" y="413" width="24" height="100" fill="#283b40"/><text x="489" y="574" font-size="15">02 / Painel opaco fechado</text><path d="M677 560 746 511" fill="none" stroke="#283b40" stroke-width="2"/>
+<rect x="761" y="390" width="176" height="180" fill="#d4ddd6" stroke="#33454a" stroke-width="5"/><text x="785" y="426" font-size="15" font-weight="bold">04 / ANTECÂMARA</text><text x="785" y="462" font-size="13">Conferir separação</text><text x="785" y="484" font-size="13">antes de qualquer</text><text x="785" y="506" font-size="13">acesso presencial.</text><rect x="925" y="441" width="20" height="72" fill="#283b40"/>
+<text x="978" y="436" font-size="15" font-weight="bold">CORREDOR</text><text x="978" y="466" font-size="14">Sem visão</text><text x="978" y="487" font-size="14">para o recinto.</text>
+<path d="M45 631H1155" stroke="#9aa8a4"/>
+<text x="45" y="668" font-size="17" font-weight="bold">O QUE CONTÉM</text><text x="45" y="696" font-size="16">A separação impede identificar e enxergar diretamente um destinatário próximo.</text>
+<text x="45" y="734" font-size="17" font-weight="bold">O QUE NÃO CONTÉM</text><text x="45" y="762" font-size="16">Vidro, consentimento da vítima ou confiança na cabeça C não anulam a maioria.</text>
+<text x="45" y="801" font-size="12" fill="#586b68">ESQUEMA CONCEITUAL SEM ESCALA / NÃO É PROJETO DE ENGENHARIA / PODERES FICCIONAIS</text></g></svg>

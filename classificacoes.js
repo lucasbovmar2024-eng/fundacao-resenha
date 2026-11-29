@@ -1,7 +1,7 @@
 function classificationGuide(){
 const classes=[
 ['Safe','Contenção previsível e confiável. Não significa inofensivo.', 'O J.J.J. coopera e fica no R-199 para preservar o sigilo.','#scp-199'],
-['Euclid','Comportamento ou funcionamento incerto exige supervisão e recursos adicionais.', 'O vírus 0404 está recontido, mas continua tentando enganar o monitoramento.','#scp-0404'],
+['Euclid','Comportamento ou funcionamento incerto exige supervisão e recursos adicionais.', 'Quórum reúne quatro vontades independentes e pode transferir danos por votação. Uma cabeça empática não impede a maioria.','#scp-0444'],
 ['Keter','Contenção muito difícil, custosa ou pouco confiável. Não mede maldade.', 'Larper manipula pessoas; Kanecomus consome barreiras quando a fome aperta.','#scp-1999'],
 ['Thaumiel','Anomalia empregada na contenção de outras anomalias. Não é sinônimo de amigável.', 'Nex e Ferro-Vivo atuam com a MTF-13; ser aliado não libera todas as portas.','#mtf-13'],
 ['Ticonderoga','Não pode ser contido com os meios atuais e não precisa de encarceramento.', 'O padre entra, faz resenha e come reboco. Acompanhamos as visitas e os danos à parede.','#scp-7777'],

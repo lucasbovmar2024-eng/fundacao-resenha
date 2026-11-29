@@ -49,6 +49,6 @@ function desresenhaPage() {
     <h2>07 / Vocabulário do plantão</h2>
     <p>“Alocação concluída”, “perda prevista” e “substituição solicitada” aparecem nos formulários. Os relatos de campo preservam quem foi chamado, o que respondeu e como terminou. Nos corredores, o apelido Desresenhados costuma chegar antes da explicação sobre o programa.</p>
     <blockquote><b>Trecho ilustrativo de integração ao bloco</b><br><b>Custodiado</b> — O que acontece se eu sobreviver?<br><b>Funcionário</b> — Atualizamos sua disponibilidade.</blockquote>
-    ${festaRelated("classe-d")}${researchRelated("classe-d")}<div class="document-end">FIM DO REGULAMENTO / <a href="#pessoal">PESSOAL DA FUNDAÇÃO ↗</a> · <a href="#fundacao">ORGANIZAÇÃO ↗</a></div>
+    ${festaRelated("classe-d")}${researchRelated("classe-d")}${quorumRelated("classe-d")}<div class="document-end">FIM DO REGULAMENTO / <a href="#pessoal">PESSOAL DA FUNDAÇÃO ↗</a> · <a href="#fundacao">ORGANIZAÇÃO ↗</a></div>
   </article>`;
 }
