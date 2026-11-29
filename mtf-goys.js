@@ -125,7 +125,7 @@ function goysDossier() {
     <h2>07 / Registro de convivência</h2>
     <p>Depois do INC-046, Joana encontrou um formulário de devolução no almoxarifado com cinco linhas de assinatura. As quatro primeiras estavam preenchidas pelos GOYS. A quinta tinha sido acrescentada à mão.</p>
     <blockquote><b>Dra. Joana</b> — Quem é o quinto responsável?<br><b>Rebobina</b> — O almoxarife.<br><b>Dra. Joana</b> — E por que na linha dele tá escrito “figurante”?<br><b>Calço</b> — Porque ele ainda não devolveu nossa maca.</blockquote>
-    <div class="document-end">FIM DA FICHA / MTF-04 · <a href="#ftms">VOLTAR ÀS FORÇAS-TAREFA ↑</a></div>
+    ${festaRelated("mtf-04")}<div class="document-end">FIM DA FICHA / MTF-04 · <a href="#ftms">VOLTAR ÀS FORÇAS-TAREFA ↑</a></div>
   </article>`;
 }
 
