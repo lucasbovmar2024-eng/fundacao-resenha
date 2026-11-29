@@ -102,7 +102,7 @@ function megaladronDossier() {
     <h2>10 / Pendências de pesquisa</h2>
     <p>O destino intermediário da água, o alcance dos acessos e a diferença de profundidade entre imagem e sonar permanecem abertos. A pulseira ajuda a investigar uma ligação com o clube. As falas da entidade sobre objetos no trajeto ainda dependem de localização e confirmação.</p>
     ${megaladronStoryLinks()}
-    <div class="document-end">FIM DO DOSSIÊ / <a href="#arquivo">VOLTAR AO ARQUIVO ↑</a></div>
+    ${researchRelated("scp-1313")}<div class="document-end">FIM DO DOSSIÊ / <a href="#arquivo">VOLTAR AO ARQUIVO ↑</a></div>
   </article>`;
 }
 

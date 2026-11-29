@@ -507,3 +507,6 @@ dialog#image-lightbox::backdrop{background:rgba(1,4,9,.88);backdrop-filter:blur(
 .timeline-events h3 { margin: 0 0 6px; }
 .timeline-events li > p:not(.eyebrow) { margin: 0 0 8px; max-width: 68ch; }
 .timeline-links { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+
+/* Keep the expanding archive navigation within the viewport. */
+body>nav{flex-wrap:wrap;column-gap:24px}@media(max-width:900px){body>nav{flex-wrap:nowrap}}

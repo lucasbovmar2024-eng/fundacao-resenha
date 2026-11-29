@@ -21,7 +21,7 @@ function chronicleCard(story){
 }
 
 function chronicleDirectory(){
- const topics=[['operacoes','Operações'],['cotidiano','Cotidiano da instalação'],['misterios','Mistérios']];
+ const topics=[['operacoes','Operações'],['cotidiano','Cotidiano da instalação'],['misterios','Mistérios'],['pesquisa','Pesquisa']];
  return `${crumb('CRÔNICAS DA FUNDAÇÃO')}<div class="eyebrow">ARQUIVO NARRATIVO / BR-67</div><h1>Crônicas da Fundação</h1>
   <p class="intro">Contos da Fundação Resenha. Acompanhe operações, plantões, encontros e mistérios em cenas, diálogos e detalhes dos personagens.</p>
   <div class="chronicle-overview"><div><strong>${String(chronicleRecords.length).padStart(2,'0')}</strong>CRÔNICAS</div>${topics.map(([id,label])=>`<div><strong>${String(chronicleRecords.filter(story=>story.topic===id).length).padStart(2,'0')}</strong>${label.toUpperCase()}</div>`).join('')}</div>
