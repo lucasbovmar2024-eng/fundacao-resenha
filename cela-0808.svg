@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" role="img" aria-labelledby="title desc">
+<title id="title">H-808 — mapa conceitual do oceano artificial</title><desc id="desc">Domínio expandido de extensão comparável a pequeno continente, separado do oceano externo por Soleira fechada. Rotas de cargueiros, pesqueiros e submarinos autônomos, área de repouso central, portos cenográficos e manutenção oculta. A criatura aparece como símbolo ampliado, sem escala.</desc>
+<defs><pattern id="water" width="50" height="35" patternUnits="userSpaceOnUse"><path d="M0 18Q12 8 25 18T50 18" fill="none" stroke="#80bac4" opacity=".35"/></pattern><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8" fill="#a15c35"/></marker></defs>
+<rect width="1200" height="880" fill="#eff3ef"/>
+<g font-family="Arial,sans-serif" fill="#1d353d"><text x="40" y="44" font-size="14" letter-spacing="2">FUNDAÇÃO RESENHA / INSTALAÇÃO EXTERNA / H-808</text><text x="40" y="87" font-size="34" font-weight="bold">PROJETO HORIZONTE</text><text x="40" y="119" font-size="18">Um mar artificial de extensão comparável à de um pequeno continente.</text>
+<rect x="35" y="162" width="1130" height="490" rx="12" fill="#d6e3e2"/>
+<path d="M172 302Q130 222 290 205L483 193 665 211Q815 169 908 225L1051 284Q1127 351 1053 425L1082 504Q1016 600 872 590L715 618 524 588Q377 625 267 559L170 485Q116 416 172 302Z" fill="#5b9dad" stroke="#304f59" stroke-width="5"/>
+<path d="M172 302Q130 222 290 205L483 193 665 211Q815 169 908 225L1051 284Q1127 351 1053 425L1082 504Q1016 600 872 590L715 618 524 588Q377 625 267 559L170 485Q116 416 172 302Z" fill="url(#water)"/>
+<path d="M208 303Q274 251 373 268M797 238Q932 226 1015 309M1028 446Q1050 527 903 556M329 553Q425 595 503 565" fill="none" stroke="#81918a" stroke-width="17"/>
+<text x="240" y="242" font-size="14">Relevo de borda / limites não expostos</text>
+<ellipse cx="607" cy="414" rx="139" ry="95" fill="#2e687f" opacity=".9"/>
+<path d="M556 404Q495 342 480 399T529 461M562 429Q509 504 558 521M611 427Q671 518 696 461M630 402Q710 344 729 405T685 443" stroke="#235363" stroke-width="12" fill="none" stroke-linecap="round"/>
+<ellipse cx="594" cy="396" rx="45" ry="37" fill="#346b75" stroke="#203f46" stroke-width="2"/>
+<rect x="565" y="386" width="24" height="12" rx="3" fill="none" stroke="#bed0b3" stroke-width="2"/><rect x="596" y="386" width="24" height="12" rx="3" fill="none" stroke="#bed0b3" stroke-width="2"/><path d="M589 391H596" stroke="#bed0b3" stroke-width="2"/>
+<text x="499" y="546" font-size="15" fill="#fff">01 / Depressão central</text><text x="509" y="566" font-size="12" fill="#e7f0ee">Símbolo da criatura ampliado</text>
+<path d="M305 337Q459 249 640 288T951 358Q987 400 903 487" fill="none" stroke="#efe3a2" stroke-width="5" stroke-dasharray="12 8"/>
+<path d="M288 442Q258 391 326 392T363 456T288 442M829 463Q789 418 860 418T895 480T829 463" fill="none" stroke="#f3c9a6" stroke-width="3" stroke-dasharray="5 5"/>
+<path d="M448 505Q398 431 445 337T788 350Q824 422 754 501" fill="none" stroke="#183b66" stroke-width="4" stroke-dasharray="3 7"/>
+<g fill="#e7ddbd" stroke="#405954" stroke-width="2"><path d="M274 330 301 316 329 336 307 355Z"/><path d="M902 481 929 461 957 476 943 501Z"/></g>
+<text x="211" y="377" font-size="14">02 / Porto aparente</text><text x="871" y="526" font-size="14">Porto cenográfico</text>
+<g fill="#d8dfd0" stroke="#304a4f"><rect x="798" y="187" width="96" height="28" rx="3"/><rect x="1000" y="539" width="80" height="24" rx="3"/></g><text x="802" y="175" font-size="13">03 / Galerias ocultas</text>
+<path d="M46 412H163" stroke="#9a4b42" stroke-width="9"/><path d="M117 391 142 433M142 391 117 433" stroke="#f5f0df" stroke-width="6"/>
+<text x="47" y="356" font-size="14" font-weight="bold">OCEANO</text><text x="47" y="377" font-size="14" font-weight="bold">EXTERNO</text><text x="44" y="465" font-size="13" fill="#7d382e">04 / Soleira fechada</text>
+<text x="756" y="320" font-size="13" fill="#f8f4df">Rota de carga</text><text x="276" y="488" font-size="13" fill="#fff0df">Pesca</text><text x="728" y="502" font-size="13" fill="#e7f3ff">Submarinos</text>
+<rect x="35" y="679" width="1130" height="149" fill="#fff" stroke="#b5c6c2"/>
+<text x="55" y="709" font-size="17" font-weight="bold">A OCUPAÇÃO HUMANA É APARENTE</text><text x="55" y="738" font-size="15">Pesqueiros e cargueiros são drones; submarinos de exploração não levam tripulação.</text><text x="55" y="765" font-size="15">Autômatos, rádio, luzes e rotas variadas sustentam a simulação. Manutenção fica fora do campo da entidade.</text><text x="55" y="794" font-size="15">A vista aérea ilustrada mostra apenas o setor central. Este mapa explica o domínio inteiro.</text>
+<text x="38" y="860" font-size="12" fill="#5a7376">ESQUEMA SEM ESCALA / DOMÍNIO FICCIONAL / NÃO REPRESENTA GEOGRAFIA REAL NEM PROJETO DE ENGENHARIA</text></g></svg>
