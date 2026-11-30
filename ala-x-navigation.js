@@ -1,0 +1,1 @@
+document.addEventListener('click',e=>{const link=e.target.closest('[data-ax-chapter]');if(!link)return;const section=document.getElementById(link.getAttribute('href').slice(1));if(section){e.preventDefault();section.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});}});
