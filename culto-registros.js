@@ -79,7 +79,7 @@ function daycarosCultInterview(){
     <p>O trecho sobre a caneca não identifica um objeto desaparecido específico. A gravação não contém voz vinda da parede. A preferência pelo acabamento antigo foi observada, mas o significado atribuído a ela continua em discussão.</p>
     <p><b>Questões pendentes</b> — Daycaros reconheceu o vocabulário do culto ou apenas acompanhou a conversa? “Primeira demão” fala de idade, iniciação ou de alguém tentando encobrir algo? Ele entende as perguntas literalmente? Os depoentes o conheceram ou copiaram sua figura?</p>
     <p>O padre continua Ticonderoga, não contido e cordial. O encontro foi arquivado como entrevista de pesquisa. Sua origem, seu percurso e sua relação com Recobo permanecem desconhecidos.</p>
-    <p><b>Adendo ao INV-REC-01</b> — Uma fotografia de manutenção e o inventário da reforma apontam para um trecho junto à copa da BR-67. A comparação sustenta a localização provável da parede desenhada. A data e a autoria do desenho, assim como a identidade da figura, seguem em aberto.</p>
+    <p><b>Adendo ao INV-REC-01:</b> uma foto de manutenção e o inventário da reforma indicam que o desenho pode retratar a parede junto à copa. Ainda faltam a data, a autoria e a identidade da figura.</p>
     <p><a class="file-link" href="#cron-mis-001">Ler a crônica Por baixo da última demão ↗</a></p>
     <p><a class="file-link" href="#goi-003">Consultar investigação do Culto ↗</a> · <a class="file-link" href="#scp-7777">Consultar ficha de Daycaros ↗</a></p>
   </section>`;
@@ -96,7 +96,7 @@ function cultoResearchSection(){
     <h3>Três pistas sob análise</h3>
     ${cultoResearch.clues.map(clue=>`<section class="cult-clue"><h4>${clue.title}</h4><p>${clue.observation}</p><p><b>O que falta esclarecer</b><br>${clue.uncertainty}</p></section>`).join('')}
     <h3>Por que os relatos discordam sobre o padre?</h3>
-    <p>Uma versão o apresenta como peregrino que chega onde já existe conversa. Outra o trata como sinal do alegado Recobo. Um terceiro depoimento resume a questão como “o homem gosta de reboco e vocês gostam de inventar cargo”. A equipe não conseguiu estabelecer se essas versões representam grupos diferentes, uma tradição comum ou improvisos individuais.</p>
+    <p>Alguns o chamam de peregrino; outros, de sinal de Recobo. Um depoente resumiu: “o homem gosta de reboco e vocês gostam de inventar cargo”. A equipe ainda não sabe se encontrou tradições diferentes ou pessoas improvisando respostas.</p>
     <p>A semelhança entre os hábitos de Daycaros e os relatos motivou a entrevista abaixo. O material recolhido ainda não estabelece filiação, origem comum, capacidade de ler paredes ou existência da divindade.</p>
     ${daycarosCultInterview()}
   </section>`;

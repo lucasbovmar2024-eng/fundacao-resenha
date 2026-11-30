@@ -44,7 +44,7 @@ function desresenhaPage() {
     </ol>
     <p>Na doutrina do programa, a perda de pessoal Classe-D pode ser aceita para obter informação. A assinatura do responsável acompanha essa decisão no arquivo. A substituição do custodiado dá continuidade ao estudo.</p>
     <h2>06 / Responsabilidades e acesso</h2>
-    <p>A <a href="#fundacao">estrutura da BR-67</a> distribui a gestão do programa entre custódia, pesquisa e registro. A direção científica, exercida por <a href="#dr-bovas">Bovas</a>, responde pelo emprego científico dentro de sua competência. A <a href="#dr-joana">equipe de pesquisa de Joana</a> acompanha resultados e reavaliações. As escoltas designadas recebem instruções específicas para cada transferência.</p>
+    <p>Na <a href="#fundacao">BR-67</a>, custódia, pesquisa e arquivo dividem a gestão das cobaias. <a href="#dr-bovas">Bovas</a> responde pelo emprego científico dentro de sua autoridade. A <a href="#dr-joana">equipe de Joana</a> acompanha os resultados e as reavaliações. As escoltas recebem ordens próprias para cada transferência.</p>
     <p>A matrícula Classe-D permite apenas a circulação determinada pela ordem vigente, sob custódia. Laboratórios, alojamentos de aliados e áreas de comando continuam sujeitos às autorizações locais. Quem sobrevive pode conhecer o prédio por dezenas de transferências e ainda depender da escolta para atravessar o mesmo corredor.</p>
     <h2>07 / Vocabulário do plantão</h2>
     <p>“Alocação concluída”, “perda prevista” e “substituição solicitada” aparecem nos formulários. Os relatos de campo preservam quem foi chamado, o que respondeu e como terminou. Nos corredores, o apelido Desresenhados costuma chegar antes da explicação sobre o programa.</p>

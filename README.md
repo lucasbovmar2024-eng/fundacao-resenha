@@ -4,4 +4,4 @@ Arquivo fictício de anomalias, funcionários e forças-tarefa da Fundação Res
 
 Site: https://lucasbovmar2024-eng.github.io/fundacao-resenha/
 
-Atualização: MTF-13 Pacto da Resenha, SCP-666, SCP-8080 e 31 relatórios de incidentes. Publicação estática pelo GitHub Pages, a partir da raiz da branch main.
+Arquivo atual: 16 dossiês SCP, 62 relatórios de incidentes e 20 crônicas. Escrita revisada para facilitar a leitura, preservando o tom sério e cômico do universo. Publicação estática pelo GitHub Pages, a partir da raiz da branch main.
