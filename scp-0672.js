@@ -102,7 +102,7 @@ function scp0672Dossier() {
       <div><h3>0672-A / O das cartas</h3><p>A costuma propor uma partida antes das entrevistas. Quando pergunta quanto tempo falta, está geralmente tentando descobrir se dá para jogar mais uma rodada. Diz que, na balada, o primeiro lugar que procura é uma mesa longe da caixa de som.</p></div>
       <div><h3>0672-B / O das comandas</h3><p>B é quem mais lembra detalhes da casa. Descreveu a fila do bar e o painel da pista antes da revisão das gravações. Insiste em guardar os recibos das visitas, inclusive os que vieram com a mesa em branco.</p></div>
     </div>
-    <h2>04 / Testes e observações</h2>
+    ${firstContactInline('0672')}<h2>04 / Testes e observações</h2>
     <ul>
       <li><b>OBS-01 · Do corredor.</b> A equipe viu a pista e ouviu o DJ anunciar a última música. Os observadores conseguiram encerrar o plantão normalmente. O único pedido registrado foi para abaixar o volume.</li>
       <li><b>OBS-02 · Câmera móvel.</b> Durante a busca do INC-043, a câmera entrou e retornou sob comando externo. O painel ainda anunciava a última música. Os horários dos dois registros provam que houve duas aberturas, mas a gravação não basta para medir a passagem do tempo lá dentro.</li>
@@ -115,7 +115,7 @@ function scp0672Dossier() {
     <h2>06 / Procedimentos especiais de contenção</h2>
     ${containment0672(true)}
     <h2>07 / Histórico de ocorrência</h2>
-    <p>Na primeira observação, o Dr. Mauro Valença ficou preso por sete dias. Camera Man localizou o pesquisador pela câmera da plataforma e Bovas conseguiu convencê-lo a aceitar o assento. Joana conduziu a entrevista durante a recuperação.</p>
+    <p>Na primeira observação interna com travessia humana, o Dr. Mauro Valença ficou preso por sete dias. Camera Man localizou o pesquisador pela câmera da plataforma e Bovas conseguiu convencê-lo a aceitar o assento. Joana conduziu a entrevista durante a recuperação.</p>
     <p><a class="file-link" href="#inc-043">LER INC-043 / O DOUTOR FICOU PRA SAIDEIRA ↗</a> · <a class="file-link" href="#linha-do-tempo">VER LINHA DO TEMPO ↗</a></p>
     ${goysRelatedReports("scp-0672")}
   </article>`;

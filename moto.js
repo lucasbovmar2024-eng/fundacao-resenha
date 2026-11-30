@@ -44,7 +44,7 @@ function motoDossier() {
       <div><h3>0400-D / O macaco</h3><p>Viaja na traseira e observa o movimento dos agentes. Costuma pegar objetos que passageiros extras deixam cair.</p></div>
     </div>
     <h2>03 / Por que Keter?</h2><p>A classe acompanha a frequência de fugas e as falhas dos controles físicos. A postura pacífica foi mantida nos encontros registrados. O risco operacional está no trajeto desconhecido, na exposição pública e na impossibilidade de levar um acompanhante da Fundação.</p>
-    <h2>04 / Histórico de fugas</h2>${motoEscapeLog.map(([title, detail]) => `<h3>${title}</h3><p>${detail}</p>`).join('')}
+    ${firstContactInline('0400')}<h2>04 / Histórico de fugas</h2>${motoEscapeLog.map(([title, detail]) => `<h3>${title}</h3><p>${detail}</p>`).join('')}
     <h2>05 / Teste de embarque</h2><p>Um operador dos Resenhinhos tentou subir três vezes, por lados diferentes. Na terceira, 0400-D estendeu a mão. O operador caiu e o macaco ficou com a luva, devolvida depois da conferência.</p>
     <blockquote><b>Bovas</b> — Conseguiu embarcar?<br><b>Resenhinho</b> — Parte do equipamento conseguiu.</blockquote>
     <h2>06 / Entrevista de retorno</h2>
