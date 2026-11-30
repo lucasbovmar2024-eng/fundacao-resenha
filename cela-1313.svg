@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
   <title id="title">Unidade aquática T-1313</title>
-  <desc id="desc">Planta com tanque principal, galeria seca, reserva, amostragem e posto de controle. Setas indicam o percurso acompanhado da água até o volume de reserva.</desc>
+  <desc id="desc">Planta com tanque principal, galeria seca, reserva, amostragem e posto de controle. Imagem, sonar, nível e pressão são monitorados. Setas indicam o recolhimento de água até a reserva.</desc>
   <defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L12 6L0 12Z" fill="#91e0e0"/></marker></defs>
   <rect width="1200" height="800" fill="#12232b"/>
   <g font-family="monospace" fill="#e5f2f3">
@@ -15,7 +15,7 @@
     </g>
     <g text-anchor="middle">
       <text x="400" y="285" font-size="32">01 / TANQUE PRINCIPAL</text>
-      <text x="400" y="335" font-size="21">Imagem + sonar + nível</text>
+      <text x="400" y="335" font-size="21">Imagem / sonar / nível / pressão</text>
       <text x="400" y="385" font-size="21">Manifestação acompanhada</text>
       <text x="400" y="580" font-size="27">02 / GALERIA SECA</text>
       <text x="990" y="225" font-size="25">03 / RESERVA</text>
