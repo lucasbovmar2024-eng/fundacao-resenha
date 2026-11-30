@@ -1,0 +1,10 @@
+.macacada-dossier .dossier-top{grid-template-columns:minmax(0,1fr)}
+.macacada-dossier .macacada-portrait{width:100%;max-width:none}
+.macacada-portrait img{max-height:none;height:auto;object-fit:contain}
+.macacada-dossier .cell-interior img{display:block;width:100%;height:auto}
+.macacada-dossier .operation-card h3{margin:10px 0}
+.macacada-observations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.macacada-observations .entity-conduct{margin:0}
+.macacada-dossier .banquet-photo img{display:block;width:100%;height:auto}
+@media(max-width:720px){.macacada-observations{grid-template-columns:1fr}}
+@media(min-width:1200px){.macacada-dossier .dossier-top{grid-template-columns:minmax(0,1fr) minmax(320px,40%)}}

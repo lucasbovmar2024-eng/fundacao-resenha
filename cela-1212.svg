@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">R-1212 / Recinto da Macacada</title>
+  <desc id="desc">Planta conceitual sem escala. Habitat, mesa de convivência e descanso ficam atrás de duas antecâmaras intertravadas. Passagens técnicas protegidas e observação externa permitem localizar os corpos sem abrir o corredor.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#263847" stroke-width="1"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10" fill="none" stroke="#8fdbcd" stroke-width="1.5"/></marker>
+    <style>text{font-family:Arial,sans-serif;fill:#e5edf1}.label{font-size:18px;font-weight:700}.small{font-size:16px;fill:#b7cbd5}.note{font-size:17px;fill:#d2e0e7}.num{fill:#102733;stroke:#f0c987;stroke-width:2}.numtext{font-size:21px;font-weight:700;fill:#f5d6a5;text-anchor:middle;dominant-baseline:central}.box{fill:#152936;stroke:#3a5566;stroke-width:1.5}.wall{fill:none;stroke:#b7cbd5;stroke-width:5}.route{fill:none;stroke:#8fdbcd;stroke-width:3;marker-end:url(#arrow)}</style>
+  </defs>
+  <rect width="1200" height="800" fill="#0e1b26"/>
+  <rect x="32" y="130" width="755" height="590" fill="url(#grid)" stroke="#3a5566"/>
+  <text x="40" y="48" font-size="28" font-weight="700">FUNDAÇÃO RESENHA / R-1212</text>
+  <text x="40" y="83" font-size="21" fill="#f0c987">Convivência por dentro. Conferência nas duas portas.</text>
+  <text x="40" y="112" class="small">ESQUEMA CONCEITUAL FICTÍCIO · SEM ESCALA · VISTA SUPERIOR</text>
+  <rect x="55" y="162" width="710" height="355" rx="3" fill="#192f3b"/>
+  <path class="wall" d="M55 517V162H765V517H586M532 517H55"/>
+  <path d="M367 176V499" fill="none" stroke="#527466" stroke-width="2" stroke-dasharray="9 8"/>
+  <ellipse cx="197" cy="322" rx="100" ry="121" fill="#243e39" stroke="#709b7b" stroke-width="2"/>
+  <circle cx="198" cy="309" r="34" fill="#4e5442" stroke="#c3ad80" stroke-width="3"/>
+  <path d="M198 275L146 220M224 289L280 245M180 337L132 393M219 337L273 395" fill="none" stroke="#baad88" stroke-width="8" stroke-linecap="round"/>
+  <path d="M129 406Q200 456 270 406" fill="none" stroke="#9b936e" stroke-width="7"/>
+  <text x="106" y="466" class="label">HABITAT / ESCALADA</text>
+  <circle class="num" cx="99" cy="200" r="19"/><text class="numtext" x="99" y="200">1</text>
+  <ellipse cx="473" cy="340" rx="69" ry="47" fill="#6d5943" stroke="#d0ba93" stroke-width="3"/>
+  <g fill="#314957" stroke="#b3c7d0" stroke-width="2">
+    <rect x="448" y="271" width="49" height="22" rx="4"/>
+    <rect x="448" y="389" width="49" height="22" rx="4"/>
+    <rect x="383" y="320" width="23" height="43" rx="4"/>
+    <rect x="540" y="320" width="23" height="43" rx="4"/>
+  </g>
+  <text x="390" y="449" class="label">MESA DA RESENHA</text>
+  <circle class="num" cx="403" cy="240" r="19"/><text class="numtext" x="403" y="240">2</text>
+  <rect x="605" y="188" width="140" height="145" fill="#1c2a35" stroke="#718997" stroke-width="2"/>
+  <path d="M675 188V333" stroke="#718997" stroke-width="2"/>
+  <text x="614" y="226" class="small">QUARTO</text>
+  <text x="697" y="222" class="small" transform="rotate(90 697 222)">BANHEIRO</text>
+  <text x="615" y="309" font-size="14" fill="#afc0ca">Privado</text>
+  <rect x="690" y="370" width="51" height="80" fill="#223d49" stroke="#c0d2d9" stroke-width="2"/>
+  <path d="M700 380V440M711 380V440M722 380V440M733 380V440M695 390H738M695 409H738M695 428H738" stroke="#7ec8c3" stroke-width="2"/>
+  <circle class="num" cx="645" cy="397" r="19"/><text class="numtext" x="645" y="397">4</text>
+  <path d="M664 397H682" fill="none" stroke="#f0c987" stroke-width="2"/>
+  <text x="611" y="481" class="small">Serviço protegido</text>
+  <rect class="box" x="55" y="543" width="388" height="112"/>
+  <path d="M70 543H429" stroke="#8fdbcd" stroke-width="7"/>
+  <rect x="93" y="578" width="86" height="46" rx="3" fill="#0e1b26" stroke="#8fdbcd"/>
+  <rect x="191" y="578" width="86" height="46" rx="3" fill="#0e1b26" stroke="#8fdbcd"/>
+  <path d="M103 605L120 590L137 609L168 587M201 605L218 590L238 608L266 589" fill="none" stroke="#88a5b5" stroke-width="2"/>
+  <circle class="num" cx="319" cy="574" r="19"/><text class="numtext" x="319" y="574">5</text>
+  <text x="91" y="641" class="small">OBSERVAÇÃO / APOIO EXTERNO</text>
+  <rect class="box" x="480" y="543" width="130" height="112"/>
+  <rect class="box" x="630" y="543" width="135" height="112"/>
+  <text x="501" y="575" class="label">ANTE 1</text>
+  <text x="651" y="575" class="label">ANTE 2</text>
+  <path d="M532 529H586M618 588V630M676 669H730" stroke="#efb07c" stroke-width="7"/>
+  <path class="route" d="M558 480V603H690"/>
+  <path class="route" d="M703 611V700"/>
+  <circle class="num" cx="609" cy="684" r="19"/><text class="numtext" x="609" y="684">3</text>
+  <text x="69" y="701" class="label">CORREDOR / ÁREA EXTERNA</text>
+  <path d="M787 155H805V724H787" fill="none" stroke="#3a5566" stroke-width="2"/>
+  <g>
+    <rect class="box" x="822" y="142" width="345" height="103" rx="4"/>
+    <text x="838" y="169" class="label" fill="#f0c987">01 / Habitat e descanso</text>
+    <text x="838" y="195" class="note"><tspan x="838">Escalada, refúgios e área privada.</tspan><tspan x="838" dy="24">Teto técnico fora do alcance.</tspan></text>
+    <rect class="box" x="822" y="257" width="345" height="103" rx="4"/>
+    <text x="838" y="284" class="label">02 / Convivência</text>
+    <text x="838" y="310" class="note"><tspan x="838">Horário e visitantes autorizados.</tspan><tspan x="838" dy="24">Contar corpos antes da abertura.</tspan></text>
+    <rect class="box" x="822" y="372" width="345" height="103" rx="4"/>
+    <text x="838" y="399" class="label">03 / Acesso em duas etapas</text>
+    <text x="838" y="425" class="note"><tspan x="838">Portas intertravadas e inspeção.</tspan><tspan x="838" dy="24">Corpo na antecâmara: não avançar.</tspan></text>
+    <rect class="box" x="822" y="487" width="345" height="103" rx="4"/>
+    <text x="838" y="514" class="label">04 / Passagens técnicas</text>
+    <text x="838" y="540" class="note"><tspan x="838">Duas barreiras físicas e inspeção.</tspan><tspan x="838" dy="24">Ventilação não é rota liberada.</tspan></text>
+    <rect class="box" x="822" y="602" width="345" height="103" rx="4"/>
+    <text x="838" y="629" class="label">05 / Observar e conferir</text>
+    <text x="838" y="655" class="note"><tspan x="838">Ângulos diferentes e registro.</tspan><tspan x="838" dy="24">Contagem incerta mantém a busca.</tspan></text>
+  </g>
+  <text x="42" y="759" font-size="18" fill="#8fdbcd">Setas: trajeto autorizado. Linhas laranja: barreiras controladas.</text>
+  <text x="42" y="786" class="small">As estruturas limitam a passagem. Não anulam dispersão, aprendizagem ou consciência compartilhada.</text>
+</svg>

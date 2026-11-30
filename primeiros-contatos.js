@@ -314,6 +314,7 @@ function firstContactInline(id) {
   const record = firstContactById[id];
   if (!record) return '';
   const title = {
+    '1212': 'Primeiro contato e recolhimento da Macacada',
     '6767': 'Primeiro contato e recuperação alimentar',
     '1999': 'Primeiro contato e captura inicial',
     '0400': 'Primeiro contato e acolhimento sob sigilo',
@@ -330,12 +331,12 @@ function firstContactPage(route) {
   if (!record) return `${crumb('PRIMEIRO CONTATO / INDISPONÍVEL')}<h1>Registro não encontrado</h1><a href="#primeiros-contatos">Voltar ao índice</a>`;
   return `${crumb('PRIMEIROS CONTATOS / ' + record.code)}<article>
     <div class="dossier-top"><div><div class="eyebrow">${record.code} / REGISTRO DE DESCOBERTA E ADMISSÃO</div><h1>${contactEscape(record.title)}</h1><p class="intro">SCP-${record.id} / ${contactEscape(record.name)}</p><span class="tag">${contactEscape(record.mode)}</span><div class="detail-list"><b>Referência temporal:</b> ${contactEscape(record.when)}<br><b>Local:</b> ${contactEscape(record.place)}</div></div><figure class="portrait"><img src="${record.image}" alt="Referência visual de ${contactEscape(record.name)}"><figcaption>Retrato de referência do arquivo. A imagem identifica o SCP.</figcaption></figure></div>
-    <p>${contactEscape(record.summary)}</p><h2>Equipe e envolvidos</h2><p>${contactLinks(record.people)}</p>
+    <p>${contactEscape(record.summary)}</p><h2>Equipe e envolvidos</h2><p>${contactLinks(record.people.map(([name, route]) => [route, name]))}</p>
     <h2>Como a Fundação soube</h2>${record.discovery.map(text => `<p>${contactEscape(text)}</p>`).join('')}
     <h2>O primeiro contato</h2>${record.contact.map(text => `<p>${contactEscape(text)}</p>`).join('')}
     <h2>Aproximação e entrada na Fundação</h2><div class="combat-sequence">${record.stages.map(([title, text]) => `<section class="combat-beat"><h3>${contactEscape(title)}</h3><p>${contactEscape(text)}</p></section>`).join('')}</div>
     <h2>Transcrição associada</h2><blockquote>${record.dialogue.map(([who, text]) => `<p><b>${contactEscape(who)}:</b> ${contactEscape(text)}</p>`).join('')}</blockquote>
-    <h2>Resultado e acompanhamento</h2>${record.aftermath.map(text => `<p>${contactEscape(text)}</p>`).join('')}
+    <h2>Resultado e acompanhamento</h2><p><b>Resultado da admissão:</b> ${contactEscape(record.result)}</p>${record.aftermath.map(text => `<p>${contactEscape(text)}</p>`).join('')}
     <h2>O que passou a orientar a equipe</h2><ul>${record.lessons.map(text => `<li>${contactEscape(text)}</li>`).join('')}</ul>
     <h2>Acontecimentos posteriores</h2><p>${contactLinks(record.followups)}</p>
     <div class="document-end">FIM DO REGISTRO / ${record.code} · <a href="#scp-${record.id}">VOLTAR À FICHA</a> · <a href="#primeiros-contatos">VER OS PRIMEIROS CONTATOS</a></div>
