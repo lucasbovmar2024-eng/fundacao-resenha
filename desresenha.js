@@ -30,7 +30,7 @@ function desresenhaPage() {
       <tr><td>Em recuperação</td><td>Retornou de exposição e permanece em acompanhamento. A reavaliação determina o próximo estado.</td></tr>
       <tr><td>Restrito</td><td>Tem limitações de contato, circulação ou emprego por sequelas, risco de propagação ou condição registrada.</td></tr>
       <tr><td>Desaparecido</td><td>A localização ou o retorno não foi confirmado. O relatório precisa registrar a última posição conhecida.</td></tr>
-      <tr><td>Morto</td><td>Morte confirmada. O prontuário é encerrado com referência à ocorrência.</td></tr>
+      <tr><td>Retido / não recuperado</td><td>A pessoa foi localizada num ambiente de onde não retornou. A condição observada e o último contato permanecem no prontuário. D-041 e D-042 seguem assim no SCP-0303.</td></tr><tr><td>Morto</td><td>Morte confirmada. O prontuário é encerrado com referência à ocorrência.</td></tr>
     </tbody></table></div>
     <h2>04 / Bloco de custódia</h2>
     <p>O bloco reúne dormitórios coletivos, refeitório, sanitários, enfermaria de acompanhamento e salas de espera de designação. Saídas acontecem por chamada de matrícula, com escolta e conferência de destino. O retorno exige identificação e atualização do estado de cada pessoa.</p>
@@ -49,6 +49,6 @@ function desresenhaPage() {
     <h2>07 / Vocabulário do plantão</h2>
     <p>“Alocação concluída”, “perda prevista” e “substituição solicitada” aparecem nos formulários. Os relatos de campo preservam quem foi chamado, o que respondeu e como terminou. Nos corredores, o apelido Desresenhados costuma chegar antes da explicação sobre o programa.</p>
     <blockquote><b>Trecho ilustrativo de integração ao bloco</b><br><b>Custodiado</b> — O que acontece se eu sobreviver?<br><b>Funcionário</b> — Atualizamos sua disponibilidade.</blockquote>
-    ${festaRelated("classe-d")}${researchRelated("classe-d")}${quorumRelated("classe-d")}<div class="document-end">FIM DO REGULAMENTO / <a href="#pessoal">PESSOAL DA FUNDAÇÃO ↗</a> · <a href="#fundacao">ORGANIZAÇÃO ↗</a></div>
+    ${festaRelated("classe-d")}${researchRelated("classe-d")}${quorumRelated("classe-d")}${obraRelated("classe-d")}<div class="document-end">FIM DO REGULAMENTO / <a href="#pessoal">PESSOAL DA FUNDAÇÃO ↗</a> · <a href="#fundacao">ORGANIZAÇÃO ↗</a></div>
   </article>`;
 }

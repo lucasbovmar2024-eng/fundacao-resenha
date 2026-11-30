@@ -1,0 +1,10 @@
+.obra-figure{margin:26px 0}
+.obra-figure img{display:block;width:100%;height:auto;max-height:900px;object-fit:contain}
+.obra-figure figcaption{font-size:.75rem;line-height:1.6}
+.obra-dossier p,.obra-dossier li{font-size:1rem;line-height:1.75}
+.obra-dossier .detail-list{margin-bottom:24px;font-size:.875rem;line-height:1.8}
+.obra-stages,.obra-equipment{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.obra-stages .entity-conduct,.obra-equipment .entity-conduct{margin:0}
+.obra-dossier .operation-card h3{margin:10px 0}
+.obra-dossier .cell-plate img{max-height:none}
+@media(max-width:760px){.obra-stages,.obra-equipment{grid-template-columns:1fr}}
