@@ -4,7 +4,7 @@ Arquivo fictício de anomalias, funcionários e forças-tarefa da Fundação Res
 
 Site: https://lucasbovmar2024-eng.github.io/fundacao-resenha/
 
-Arquivo atual: 19 dossiês SCP, 70 relatórios de incidentes e 25 crônicas. Escrita revisada para facilitar a leitura, preservando o tom sério e cômico do universo. Publicação estática pelo GitHub Pages, a partir da raiz da branch main.
+Arquivo atual: 19 dossiês SCP e uma variante associada, 74 relatórios de incidentes e 28 crônicas. Escrita revisada para facilitar a leitura, preservando o tom sério e cômico do universo. Publicação estática pelo GitHub Pages, a partir da raiz da branch main.
 
 Primeiros contatos e admissões: dez relatos históricos completos e um índice com os registros disponíveis dos 19 arquivos SCP.
 
@@ -33,3 +33,5 @@ INC-072 / A ilha ficou para depois: Bovas, Abnete e o Soldado de Argatha resgata
 INC-073 / Vinte e quatro horas depois: CR-072 desaparece após 24 horas da admissão na BR-67. Grilo investiga três pistas com fontes distintas: áudio, fio na maçaneta e escuta sem data confirmada. Busca aberta, criança não localizada, nenhuma morte confirmada. #inc-073 e #inv-cr-072. 73 incidentes; demais registros anteriores preservados.
 
 ENT-DM-01 / O senhor consegue pedir que ele responda?: Conselho Superior da Resenha questiona Bovas sobre os símbolos do DM-01. Ele tenta contato durante a sessão e não obtém resposta. Transcrição em quatro blocos ligada ao arquivo do Demiurgo, Bovas e Ofício, sem confirmar entidade ou autoria e sem novo incidente. #ent-dm-01.
+
+SCP-0303-1 / O Servente Sem Ponto: variante móvel de tijolo e reboco, Keter provisória e não capturada por ocultação entre alvenaria e entulho. INC-074 registra saída da obra, cimentação defensiva de dois guardas e reversão do recobrimento na BR-67. Sem outro avistamento confirmado. Ficha com arte e três planos; P-303 recebe contingência F. O prédio segue Euclid e os incorporados não foram libertados. 19 arquivos SCP +1 variante, 24 entidades/indivíduos +2 locais, 74 incidentes e 28 crônicas; nenhuma unidade de contenção nova. #scp-0303-1.

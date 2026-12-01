@@ -8,3 +8,5 @@
 .obra-dossier .operation-card h3{margin:10px 0}
 .obra-dossier .cell-plate img{max-height:none}
 @media(max-width:760px){.obra-stages,.obra-equipment{grid-template-columns:1fr}}
+
+.obra-variant figcaption,.obra-variant .eyebrow,.obra-variant .file-link{font-size:.875rem;line-height:1.7}
