@@ -61,7 +61,7 @@ const islandInterviews=[
 function islandInterviewPage(route){
   const r=islandInterviews.find(item=>item.id===route);
   if(!r)return islandDossier();
-  return crumb('SCP-0707 / '+r.code)+'<article class="island-dossier"><div class="eyebrow">'+r.code+' / REVISÃO PÓS-OPERAÇÃO</div><h1>'+r.title+'</h1><p class="intro">'+r.when+'</p><p>'+islandLinks(r.people)+'</p><h2>Contexto</h2><p>'+r.setup+'</p><h2>Transcrição</h2><div class="island-transcript">'+r.lines.map(([speaker,line])=>'<p><b>'+islandEscape(speaker)+':</b> '+islandEscape(line)+'</p>').join('')+'</div><h2>Conclusão do registro</h2><p>'+r.outcome+'</p><p>'+islandLinks(r.links)+'</p><div class="document-end">FIM DA ENTREVISTA / <a href="#scp-0707">VOLTAR À ILHA</a></div></article>';
+  return crumb('SCP-0707 / '+r.code)+'<article class="island-dossier"><div class="eyebrow">'+r.code+' / REVISÃO PÓS-OPERAÇÃO</div><h1>'+r.title+'</h1><p class="intro">'+r.when+'</p><p>'+islandLinks(r.people.map(([label,route])=>[route,label]))+'</p><h2>Contexto</h2><p>'+r.setup+'</p><h2>Transcrição</h2><div class="island-transcript">'+r.lines.map(([speaker,line])=>'<p><b>'+islandEscape(speaker)+':</b> '+islandEscape(line)+'</p>').join('')+'</div><h2>Conclusão do registro</h2><p>'+r.outcome+'</p><p>'+islandLinks(r.links)+'</p><div class="document-end">FIM DA ENTREVISTA / <a href="#scp-0707">VOLTAR À ILHA</a></div></article>';
 }
 
 const islandStory={
