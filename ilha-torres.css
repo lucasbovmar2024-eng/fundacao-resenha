@@ -1,0 +1,6 @@
+.torre-operation p,.torre-operation li{font-size:1rem;line-height:1.8}
+.torre-operation .eyebrow,.torre-operation figcaption,.torre-operation .file-link{font-size:.875rem;line-height:1.7}
+.torre-operation .unit-comparison{max-width:100%;overflow-x:auto}
+.torre-operation table{min-width:560px}
+.torre-operation .cell-notes>div{min-width:0}
+@media(max-width:600px){.torre-operation h1{font-size:clamp(2rem,10vw,3rem)}.torre-operation .island-losses{padding:16px}}
