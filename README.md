@@ -25,3 +25,5 @@ Acompanhamento da Contramaré: ENT-0707-03 (GOYS), ENT-0707-04 (Décimo/Pacto), 
 Dr. Abnete: pesquisador indígena mineiro de geomateriais, ficha #dr-abnete, corpo mineral por até uma hora, litocinese ampla e sentido mineral, equipamentos, REG-ABN-01, entrevista de integração e dois retratos de trabalho/cadastro. Doutores3; índice de pessoas/funções30. Sem novo SCP, incidente, crônica, unidade ou entrada de campo na Contramaré.
 
 Reformulação de Abnete: Corpo de Minério (pele e órgãos, até uma hora por ativação), Litocinese ampla e Sentido Mineral. Corpo e controle externo simultâneos; armas, escudos e estruturas a partir de matéria disponível. Cena de trabalho atualizada e ilustração da configuração mineral, com retrato humano preservado.
+
+Demiurgo / #demiurgo: a escrita da ficha abre substituída por símbolos religiosos, com aparência de interferência. Controle ⊕ recupera o texto original e ⊗ ativa novamente o efeito. Imagens, navegação e demais fichas preservadas; nenhuma confirmação nova sobre a existência da entidade ou mudança de registros narrativos.
