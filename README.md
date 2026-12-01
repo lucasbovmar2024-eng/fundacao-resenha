@@ -29,3 +29,7 @@ Reformulação de Abnete: Corpo de Minério (pele e órgãos, até uma hora por 
 Demiurgo / #demiurgo: a escrita da ficha abre substituída por símbolos religiosos, com aparência de interferência. Controle ⊕ recupera o texto original e ⊗ ativa novamente o efeito. Imagens, navegação e demais fichas preservadas; nenhuma confirmação nova sobre a existência da entidade ou mudança de registros narrativos.
 
 INC-072 / A ilha ficou para depois: Bovas, Abnete e o Soldado de Argatha resgatam uma criança desconhecida no setor costeiro leste de SCP-0707. Crônica em oito capítulos, quadrinho em duas páginas/doze quadros, quatro artes novas, operação de invocação e relatório com balanço comum. A ilha permanece ativa; origem da criança e fechamento externo da porta continuam sem explicação. 72 incidentes, 28 crônicas e oito operações Brainrot. Acesso #ilha-0707-resgate, #ilha-0707-hq e #cron-0707-003.
+
+INC-073 / Vinte e quatro horas depois: CR-072 desaparece após 24 horas da admissão na BR-67. Grilo investiga três pistas com fontes distintas: áudio, fio na maçaneta e escuta sem data confirmada. Busca aberta, criança não localizada, nenhuma morte confirmada. #inc-073 e #inv-cr-072. 73 incidentes; demais registros anteriores preservados.
+
+ENT-DM-01 / O senhor consegue pedir que ele responda?: Conselho Superior da Resenha questiona Bovas sobre os símbolos do DM-01. Ele tenta contato durante a sessão e não obtém resposta. Transcrição em quatro blocos ligada ao arquivo do Demiurgo, Bovas e Ofício, sem confirmar entidade ou autoria e sem novo incidente. #ent-dm-01.
