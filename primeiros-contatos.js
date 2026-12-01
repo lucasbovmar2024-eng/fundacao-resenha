@@ -315,6 +315,7 @@ function firstContactInline(id) {
   if (!record) return '';
   const title = {
     '0303': 'Descoberta e isolamento territorial',
+    '0707': 'Descoberta e cerco da ilha',
     '1212': 'Primeiro contato e recolhimento da Macacada',
     '6767': 'Primeiro contato e recuperação alimentar',
     '1999': 'Primeiro contato e captura inicial',
