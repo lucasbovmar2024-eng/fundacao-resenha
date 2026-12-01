@@ -170,7 +170,7 @@ function islandDossier(){
     '<h2>05 / Campanha de erradicação</h2><p>O Décimo conduziu a campanha prolongada. O Pacto entrou numa janela curta para romper o bloqueio e permitir retirada, enquanto os Resenhinhos sustentavam o apoio. O fracasso de erradicação não significa que as unidades tenham sido incapazes de destruir contatos; significa que essas vitórias locais não encerraram o sistema.</p>'+
     islandFigure('scp-0707-combate.webp','Forças de elite da Fundação em combate e retirada na ilha','RECONSTITUIÇÃO / Os cinco membros do Pacto e tropas do Décimo aparecem com suas identidades visuais. As capacidades permanecem limitadas.')+
     islandLossesHTML()+'<p>'+islandLinks([['inc-070','Incidente oficial e transcrição'],['op-0707-01','Sequência e funções das tropas'],['ent-0707-01','Debrief do comando'],['ent-0707-02','Retorno de Nex e Ferro-Vivo']])+'</p>'+
-    caveDossierSection()+'<h2>06 / A formação central</h2>'+islandFigure('scp-0707-centro.webp','Um segmento emerso de C-0 diante da sombra de uma formação muito maior sob a bacia','C-0 / Visão parcial. A sombra sugere extensão colossal, sem medida total ou anatomia estabelecida.')+
+    caveDossierSection()+caveReturnSection()+'<h2>06 / A formação central</h2>'+islandFigure('scp-0707-centro.webp','Um segmento emerso de C-0 diante da sombra de uma formação muito maior sob a bacia','C-0 / Visão parcial. A sombra sugere extensão colossal, sem medida total ou anatomia estabelecida.')+
     '<p>Há um segmento emerso e uma sombra muito maior sob a bacia. A pesquisa considera C-0 o provável sustentador da atividade, com base nos pulsos e na relação espacial com a Trama. Isso continua hipótese principal, não identificação do corpo ou confirmação de causalidade.</p><p><a class="file-link" href="#ilha-0707-nucleo">Consultar evidências e hipóteses de C-0</a></p>'+
     '<h2>07 / Materiais de interesse</h2>'+islandFigure('scp-0707-recursos.webp','Amostras seladas de osso laminado, resina de junta e nódulos de pulso','RECURSOS EM ESTUDO / Nenhuma aplicação em pessoas ou armaduras foi homologada.')+
     '<div class="cell-notes">'+islandResources.map(([name,what,interest,limit])=>'<div><h3>'+name+'</h3><p>'+what+'</p><p>'+interest+'</p><p><b>Estado:</b> '+limit+'</p></div>').join('')+'</div><p><a class="file-link" href="#ilha-0707-recursos">Ler inventário e limites do estudo</a></p>'+
@@ -192,10 +192,12 @@ function islandRelated(route){
   return (notes[route]?'<section class="entity-conduct"><h2>SCP-0707 / Operação Segunda Extinção</h2><p>'+notes[route]+'</p><p>'+islandLinks([['scp-0707','Dossiê da ilha'],['inc-070','Relatório e balanço'],['op-0707-01','Operação'],['cron-0707-001','Crônica'],['ent-0707-01','Debrief']])+'</p></section>':'')+caveRelated(route);
 }
 function islandIncidentLinks(id){
-  if(id==='INC-071')return '<section class="entity-conduct"><h2>Imagens e documentos da Contramaré</h2>'+caveGallery()+'<p>'+islandLinks([['ilha-0707-caverna','Caverna e criaturas'],['op-0707-02','Efetivo e sequência'],['ilha-0707-captura-f11','Avaliação de captura'],['scp-0707','Dossiê principal']])+'</p></section>';
+  if(id==='INC-071')return '<section class="entity-conduct"><h2>Imagens e documentos da Contramaré</h2>'+caveGallery()+'<p>'+islandLinks([['ilha-0707-caverna','Caverna e criaturas'],['op-0707-02','Efetivo e sequência'],['ilha-0707-captura-f11','Avaliação de captura'],['scp-0707','Dossiê principal']])+'</p>'+caveReturnSection()+'</section>';
   return id==='INC-070'?'<section class="entity-conduct"><h2>Documentos da campanha</h2><p>'+islandLinks([['op-0707-01','Operação detalhada'],['cron-0707-001','A ilha pediu reposição'],['ent-0707-01','Debrief do comando'],['ilha-0707-nucleo','C-0'],['ilha-0707-parecer','Parecer estratégico'],['scp-0707','Dossiê']])+'</p></section>':'';
 }
 function islandRender(route){
+  if(route==='ilha-0707-retorno')return caveReturnPage();
+  if(route==='ilha-0707-zona-poupada')return caveCluePage();
   if(route==='ilha-0707-caverna')return cavePage();
   if(route==='op-0707-02')return caveOperationPage();
   if(route==='ilha-0707-captura-f11')return caveCapturePage();
