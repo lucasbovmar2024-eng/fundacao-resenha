@@ -1,0 +1,9 @@
+.abnete-dossier p,.abnete-dossier li{font-size:1rem;line-height:1.75}
+.abnete-dossier .dossier-top{grid-template-columns:minmax(0,1fr) 320px;align-items:start;gap:32px}
+.abnete-dossier .detail-list{font-size:.875rem;line-height:1.9}
+.abnete-dossier .portrait{width:100%;max-width:320px}
+.abnete-dossier .portrait img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
+.abnete-dossier figcaption{font-size:.875rem;line-height:1.6}
+.abnete-dossier .tag,.abnete-dossier .eyebrow{font-size:.875rem}
+.abnete-dossier h2{margin-top:34px}
+@media(max-width:1000px){.abnete-dossier .dossier-top{display:flex;flex-direction:column}}

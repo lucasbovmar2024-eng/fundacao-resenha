@@ -21,3 +21,5 @@ Ampliação do guia: Grilo, posto de Argatha, base dos quatro GOYS, apoio do Dé
 SCP-0707 / Contramaré: INC-071, crônica O teto também estava na escala, operação de resgate dos quatro GOYS por Rosa-01 a Rosa-06 e cinco do Pacto. Três morfotipos novos (F09 a F11), caverna e avaliação preliminar de captura do Regente Oco, que permanece livre. Onze morfotipos no mesmo arquivo SCP; 71 incidentes e 26 crônicas.
 
 Acompanhamento da Contramaré: ENT-0707-03 (GOYS), ENT-0707-04 (Décimo/Pacto), conto Não faz rir, que dói, REG-0707-03 A zona poupada e detalhamento preliminar Berço de Contramaré. Nenhuma nova incursão ou captura. 71 incidentes e 27 crônicas.
+
+Dr. Abnete: pesquisador indígena mineiro de geomateriais, ficha #dr-abnete, três capacidades pessoais limitadas, equipamentos, REG-ABN-01, entrevista de integração e dois retratos de trabalho/cadastro. Doutores3; índice de pessoas/funções30. Sem novo SCP, incidente, crônica, unidade ou entrada de campo na Contramaré.
