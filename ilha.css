@@ -3,7 +3,7 @@
 .island-dossier .detail-list{margin:20px 0;font-size:.9rem;line-height:1.9}
 .island-figure{margin:26px 0}
 .island-figure img{display:block;width:100%;height:auto;max-height:960px;object-fit:contain}
-.island-figure figcaption{padding:9px 0;color:var(--muted);font-size:.75rem;line-height:1.6}
+.island-figure figcaption{padding:9px 0;color:var(--muted);font-size:.875rem;line-height:1.6}
 .island-dossier .cell-plate img{max-height:none}
 .island-nav{display:flex;flex-wrap:wrap;gap:12px 22px;margin:28px 0;padding:18px;background:var(--paper);border:1px solid var(--line)}
 .island-nav a{padding:0}
