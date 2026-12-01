@@ -342,7 +342,9 @@ const installationPlans={
 function installationPlan(id){
   const plan=installationPlans[id];
   if(!plan)return '';
-  return '<section class="installation-plan" id="planta-'+id+'"><h2>Planta da área</h2><figure><a href="'+plan.file+'" target="_blank" rel="noopener"><img src="'+plan.file+'" width="1200" height="900" loading="lazy" alt="Planta funcional de '+installationEscape(plan.title)+', com ambientes, portas, equipamentos e circulação"></a><figcaption>Planta funcional ilustrativa, sem escala. '+plan.note+'</figcaption></figure><h3>Como os espaços funcionam</h3><div class="installation-plan-notes">'+plan.rooms.map(room=>'<section><h4>'+room.name+'</h4><p>'+room.use+'</p><p class="installation-room-access"><b>Acesso:</b> '+room.access+'</p></section>').join('')+'</div></section>';
+  const image='<figure class="installation-functional-figure"><a href="'+plan.file+'" target="_blank" rel="noopener"><img src="'+plan.file+'" width="1200" height="900" loading="lazy" alt="Esquema funcional de '+installationEscape(plan.title)+', com ambientes, equipamentos e circulação"></a><figcaption>Esquema funcional de ambientes e acessos, sem escala. '+plan.note+'</figcaption></figure>';
+  const humanized=typeof installationHumanizedFigure==='function'?installationHumanizedFigure(id,plan):'';
+  return '<section class="installation-plan" id="planta-'+id+'"><h2>Planta da área</h2>'+(humanized?humanized+'<details class="installation-technical"><summary>Consultar esquema de funções e acessos</summary>'+image+'</details>':image)+(humanized?'':'<h3>Como os espaços funcionam</h3><div class="installation-plan-notes">'+plan.rooms.map((room,i)=>'<section id="ambiente-'+id+'-'+i+'" tabindex="-1"><h4><span class="installation-room-key">'+String.fromCharCode(65+i)+'</span>'+room.name+'</h4><p>'+room.use+'</p><p class="installation-room-access"><b>Acesso:</b> '+room.access+'</p></section>').join('')+'</div>')+'</section>';
 }
 document.addEventListener('click',event=>{
   const button=event.target.closest('[data-installation-plan]');

@@ -49,10 +49,10 @@ installationWings.push(
     mapLabel:'Argatha / função individual'
   },
   {
-    id:'expedicoes',name:'Base de Preparação dos GOYS',short:'Expedições / GOYS',image:'br67-ala-expedicoes.webp',accent:'#aa8b56',
+    id:'expedicoes',name:'Base de Preparação dos GOYS',short:'Expedições / GOYS',image:'br67-ala-expedicoes-sem-capacete.webp',accent:'#aa8b56',
     role:'Lampião, Corrente, Rebobina e Calço preparando uma saída que também precisa permitir a volta.',
     people:[['mtf-04','MTF-04 / GOYS'],['dr-joana','Apoio científico quando designado'],['fundacao','Logística e engenharia']],
-    caption:'Os quatro GOYS em preparação, com uniformes fechados e seus quatro cajados distintos. A cena não abre uma passagem anômala nem registra uma nova expedição.',
+    caption:'Os quatro GOYS em preparação, sem capacetes e com os rostos da arte original, mantendo os uniformes de campo e os quatro cajados distintos. A cena não abre uma passagem anômala nem registra uma nova expedição.',
     purpose:'A base reúne mapas, instrumentos e material de retorno da equipe expedicionária. Lampião, Corrente, Rebobina e Calço comparam o que os recursos de cada um podem oferecer antes de depender deles dentro de um espaço instável.',
     spaces:[
       ['Mesa de rotas','Plantas e registros de acessos são comparados. A equipe mantém anotado o que foi encontrado e o que continua sem confirmação.'],
@@ -147,7 +147,7 @@ const installationRosterGroups=[
     {name:'Resenhinhos',role:'MTF-R / guarnição e resposta regular',route:'resenhinhos',wing:'operacoes',image:'resenhinhos-plantao-eterno.png'}
   ]},
   {name:'GOYS / os quatro operadores',note:'Indicativos operacionais; equipamentos e funções constam no dossiê da unidade.',entries:goysOperators.map(op=>({
-    name:op.name,role:op.role+' / '+op.staff,route:'mtf-04',wing:'expedicoes',image:'goys-traje.webp'
+    name:op.name,role:op.role+' / '+op.staff,route:'mtf-04',wing:'expedicoes',image:'mtf-goys.webp'
   }))},
   {name:'Décimo / funções de campo',note:'Os seis indicativos abaixo não representam todo o efetivo do batalhão nem identificam pessoas reais do retrato.',entries:installationDecimoRoles.map(([name,role])=>({
     name,role,route:'mtf-10',wing:'decimo',image:'mtf-10.png'
