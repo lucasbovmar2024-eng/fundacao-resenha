@@ -40,12 +40,12 @@ const containment0672Plans = [
     trigger: 'Retorno de qualquer pessoa que tenha atravessado.',
     owner: 'Enfermaria e equipe de pesquisa.',
     steps: [
-      'Registrar o estado físico e a frequência dos pedidos para retornar.',
-      'Reavaliar a vontade de voltar em ambiente afastado da sala de reabertura. Fazer entrevistas breves à medida que a pessoa se recupera.',
+      'Registrar o estado físico, a estimativa subjetiva do tempo transcorrido e a frequência dos pedidos para retornar. Comparar o depoimento com a cronologia externa sem exigir que a pessoa reconstrua o intervalo de memória.',
+      'Reavaliar a vontade de voltar e a orientação temporal em ambiente afastado da sala de reabertura. Fazer entrevistas breves à medida que a pessoa se recupera.',
       'A equipe clínica decide quando liberar o retorno ao trabalho. O INC-043 serve como referência para acompanhamento.'
     ],
     close: 'Alta clínica e registro do desfecho.',
-    fallback: 'Se a vontade de voltar persistir, prolongar o acompanhamento e manter o acesso à sala suspenso para a pessoa.'
+    fallback: 'Se a vontade de voltar ou a desorientação temporal persistir, prolongar o acompanhamento e manter o acesso à sala suspenso para a pessoa.'
   }
 ];
 
@@ -73,7 +73,7 @@ function containment0672(inDossier = false) {
 function scp0672Card() {
   return `<a class="file-card" href="#scp-0672"><div class="file-photo"><img src="scp-0672.webp" alt="Os dois personagens de Só Mais Uma apertam as mãos" loading="lazy"></div>
     <div class="card-body"><div class="card-id">OBJETO Nº SCP-0672</div><h2>Só Mais Uma</h2><span class="tag">EUCLID</span> <span class="tag">CORDIAIS</span>
-    <p>Um aperto de mão abre a porta de uma balada onde todo mundo quer ficar até a próxima música.</p><span class="file-link">ABRIR DOSSIÊ COMPLETO ↗</span></div></a>`;
+    <p>Um aperto de mão abre a porta de uma balada onde sete dias podem parecer apenas alguns minutos. O corpo não esquece de contar.</p><span class="file-link">ABRIR DOSSIÊ COMPLETO ↗</span></div></a>`;
 }
 
 function scp0672Dossier() {
@@ -81,7 +81,7 @@ function scp0672Dossier() {
     <div class="dossier-top">
       <div><div class="eyebrow">DOSSIÊ DE CONTENÇÃO / SCP-0672</div><h1>Só Mais Uma</h1>
         <span class="tag">EUCLID</span> <span class="tag">CORDIAIS</span>
-        <p>Dois indivíduos sob contenção em alas separadas da BR-67. A dupla coopera com a rotina. A classe Euclid reflete o risco de travessias acidentais e a dificuldade de retirar alguém após o fechamento.</p>
+        <p>Dois indivíduos sob contenção em alas separadas da BR-67. A dupla coopera com a rotina. A classe Euclid reflete o risco de travessias acidentais, a alteração da percepção temporal e a dificuldade de retirar alguém após o fechamento.</p>
         <p><a class="file-link" href="#classificacoes">ENTENDER AS CLASSIFICAÇÕES ↗</a></p>
       </div>
       <figure class="portrait"><img src="scp-0672.webp" alt="0672-A, à esquerda, e 0672-B, à direita, apertam as mãos diante de um muro de pedra"><figcaption>REGISTRO VISUAL / Instantes antes da abertura. A e B estão identificados pela posição na foto.</figcaption></figure>
@@ -89,13 +89,15 @@ function scp0672Dossier() {
     <p><a class="file-link" href="#cela-0672" data-0672-jump>VISTA DAS ALAS, PLANTA E PROTOCOLOS ↓</a> · <a class="file-link" href="#inc-043">RELATÓRIO INC-043 ↗</a></p>
     <h2>01 / Descrição</h2>
     <p>Quando 0672-A e 0672-B se encontram e apertam as mãos, uma porta aparece nas proximidades. Além da soleira há uma pista de dança, um bar e uma fila que dobra o salão. As comandas trazem um endereço em Israel. A Fundação ainda investiga se existe um estabelecimento correspondente fora do portal.</p>
-    <p>Quem atravessa passa a adiar a saída. A porta continua visível enquanto está aberta e a pessoa consegue andar, conversar e atender ao rádio. Mesmo com fome, sede ou cansaço, decide esperar a próxima faixa. A água disponível no bar é irregular e a cozinha permanece “quase abrindo”. Uma permanência prolongada pode ser fatal.</p>
+    <p>Quem atravessa começa a perder a noção do tempo transcorrido. A vítima consegue andar, conversar, reconhecer a saída enquanto a porta está aberta e atender ao rádio. No entanto, intervalos sucessivos parecem curtos e a pessoa conserva a certeza irracional de que a próxima música será a última. A decisão de partir é continuamente adiada, mesmo quando ela reconhece que está passando mal. A água disponível no bar é irregular e a cozinha permanece “quase abrindo”.<br><br>O organismo continua sujeito à fome, à sede, ao cansaço e aos efeitos da privação. A impressão de ter chegado há poucos minutos não reduz o desgaste físico. A pessoa pode morrer esperando o fim de uma música. A abertura não demonstrou impedir fisicamente a saída enquanto está acessível; após o fechamento, porém, quem permaneceu no salão depende de uma nova abertura para ser retirado.</p>
+    <div class="cell-notes"><div><h3>Tempo percebido</h3><p>O intervalo subjetivo deixa de acompanhar a cronologia externa. O testemunho de Valença indica uma compressão acentuada, sem proporção fixa demonstrada.</p></div><div><h3>Tempo físico</h3><p>O desgaste do pesquisador durante os sete dias externos foi real. Não há prova de reinício do relógio, rejuvenescimento ou suspensão biológica.</p></div><div><h3>Decisão de sair</h3><p>O adiamento está associado à percepção temporal e à expectativa da última faixa. Não foi identificada uma entidade que escolha quem pode abandonar o local.</p></div></div>
+    <p class="warning"><b>HIPÓTESE ATUAL:</b> alteração da percepção e do julgamento temporal após a travessia. Os registros não demonstram manipulação do próprio tempo físico. A duração subjetiva de outras exposições, a natureza do salão e a identidade de seu pessoal permanecem em estudo.</p>
     <h2>02 / Limites observados</h2>
     <ul>
-      <li>As equipes que observaram a pista ou ouviram a música do corredor continuaram capazes de se afastar. A compulsão foi registrada após a travessia.</li>
+      <li>As equipes que observaram a pista ou ouviram a música do corredor continuaram capazes de se afastar. A alteração perceptiva e o adiamento da saída foram registrados após a travessia; ouvir a faixa ou observar a pista do lado de fora não demonstrou produzir esses efeitos.</li>
       <li>Depois do fechamento, o espaço continuou acessível por uma reabertura provocada pela dupla. O INC-043 documenta uma retirada nessas condições.</li>
       <li>A plataforma atravessou e voltou sob comando externo. A duração das aberturas e a disponibilidade de água ainda variam entre observações.</li>
-      <li>A vontade de voltar persistiu no Dr. Valença após o resgate e cedeu durante o acompanhamento. A equipe mantém observação para novos casos.</li>
+      <li>A vontade de voltar e a dificuldade de conciliar a duração vivida com os sete dias externos persistiram no Dr. Valença após o resgate e cederam durante o acompanhamento. A equipe mantém observação para novos casos.</li>
     </ul>
     <h2>03 / A dupla</h2>
     <div class="cell-notes">
@@ -106,12 +108,16 @@ function scp0672Dossier() {
     <ul>
       <li><b>OBS-01 · Do corredor.</b> A equipe viu a pista e ouviu o DJ anunciar a última música. Os observadores conseguiram encerrar o plantão normalmente. O único pedido registrado foi para abaixar o volume.</li>
       <li><b>OBS-02 · Câmera móvel.</b> Durante a busca do INC-043, a câmera entrou e retornou sob comando externo. O painel ainda anunciava a última música. Os horários dos dois registros provam que houve duas aberturas, mas a gravação não basta para medir a passagem do tempo lá dentro.</li>
-      <li><b>OBS-03 · A voz na pista.</b> Na retirada, Valença entendeu os pedidos e respondeu ao alto-falante. Concordou em sentar quando ouviu que o assento era reservado para a próxima faixa. A equipe registrou a resposta como cooperação naquele resgate.</li>
+      <li><b>OBS-03 · A voz na pista.</b> Na retirada, Valença entendeu os pedidos e respondeu ao alto-falante. Concordou em sentar quando ouviu que o assento era reservado para a próxima faixa. A equipe registrou a resposta como cooperação naquele resgate. A estratégia não exige que a vítima aceite a duração externa da exposição e não comprova uma frase capaz de interromper o efeito.</li>
     </ul>
     <h2>05 / Entrevista 0672-01 — Fechar a conta</h2>
     <p>Joana falou com A e B pelo interfone depois do INC-043. As duas alas permaneceram em operação.</p>
     <blockquote><p><b>Dra. Joana</b> — Vocês sabem quando a porta vai fechar?</p><p><b>0672-A</b> — Se eu soubesse, tinha avisado o doutor antes de ele pedir mais uma.</p><p><b>0672-B</b> — Ele pediu água. O garçom falou que já vinha.</p><p><b>Dra. Joana</b> — Vocês viram o garçom voltar?</p><p><b>0672-A</b> — Vi ele passar com água. Era de outra mesa.</p><p><b>0672-B</b> — Lá dentro é sempre de outra mesa.</p><p><b>Dra. Joana</b> — E o endereço da comanda?</p><p><b>0672-B</b> — Na minha tem endereço. O número da mesa veio em branco.</p></blockquote>
-    <p>As descrições do bar conferem com os vídeos do resgate. A origem do salão, a identidade de quem atende o bar e o motivo da repetição do anúncio continuam em aberto.</p>
+    <p>As descrições do bar conferem com os vídeos do resgate. A origem do salão, a identidade de quem atende o bar e o motivo da repetição do anúncio continuam em aberto. A presença de um DJ e de garçons não demonstra que eles controlem a anomalia.</p>
+    <h3>Adendo 0672-01-R / O intervalo que não fechava</h3>
+    <p>Na revisão do acompanhamento de Valença, Joana confrontou a percepção do pesquisador com as datas registradas por Camera Man. A sensação de uma única faixa e a expectativa de uma próxima música não correspondiam aos sete dias de desaparecimento. A alteração perceptiva é a interpretação científica atual; ainda não há uma medida objetiva da passagem do tempo no interior.</p>
+    <blockquote><p><b>Dra. Joana</b> — Quando o Bovas chamou a cadeira, quanto tempo o senhor achava que tinha passado?</p><p><b>Dr. Valença</b> — Uns minutos. Eu tava acabado, mas achei que era porque tinha dançado demais.</p><p><b>Dra. Joana</b> — E quando viu a data na enfermaria?</p><p><b>Dr. Valença</b> — Pedi pra conferir o calendário. Depois pedi pra conferir o meu rádio.</p></blockquote>
+    <p>O adendo complementa a entrevista de recuperação do INC-043, sem alterar a sequência do resgate. O intervalo informado é subjetivo e aproximado, não uma medição nem uma proporção temporal aplicável a qualquer pessoa.</p>
     <h2>06 / Procedimentos especiais de contenção</h2>
     ${containment0672(true)}
     <h2>07 / Histórico de ocorrência</h2>
@@ -150,7 +156,7 @@ incidentReports.push({
     ['Camera Man / monitoramento', 'camera-man']
   ],
   summary: 'O Dr. Mauro Valença atravessou o portal do SCP-0672 durante a primeira observação na BR-67. A passagem fechou enquanto ele esperava a próxima faixa. A Fundação o manteve como desaparecido até a retirada, sete dias depois.',
-  failure: 'Valença entrou para conferir o endereço impresso numa comanda. Quando recebeu a ordem de voltar, respondeu pelo rádio “já tô indo, só falta a boa” e levantou um dedo para a câmera. Segundos depois a porta desapareceu. Os testes de observação feitos do corredor ainda não tinham revelado a compulsão associada à travessia.',
+  failure: 'Valença entrou para conferir o endereço impresso numa comanda. Quando recebeu a ordem de voltar, respondeu pelo rádio “já tô indo, só falta a boa” e levantou um dedo para a câmera. Segundos depois a porta desapareceu. Os testes de observação feitos do corredor ainda não tinham revelado a alteração do julgamento temporal associada à travessia.',
   sequence: 'A equipe tentou recuperar contato antes de arriscar uma nova travessia. Com a ajuda da dupla, confirmou que a passagem podia ser reaberta e preparou uma retirada remota.',
   rescueStages: [
     ['Dia 1 / Último contato', 'O rádio de Valença perdeu o sinal quando a porta fechou. Camera Man preservou o último trecho de vídeo. Atrás do pesquisador, o painel da pista anunciava a última música da noite.'],
@@ -162,7 +168,7 @@ incidentReports.push({
     'Um pesquisador ficou desaparecido por sete dias e retornou com desidratação, desnutrição e fraqueza acentuada.',
     'Nenhuma morte e nenhuma outra pessoa exposta pela travessia durante o resgate.'
   ],
-  demonstration: 'A vontade de permanecer superou pedidos de retorno e o desconforto físico. A reabertura deu acesso ao mesmo salão e permitiu retirar o pesquisador por controle remoto.',
+  demonstration: 'A expectativa da próxima faixa superou pedidos de retorno e o desconforto físico. Na revisão do acompanhamento (adendo 0672-01-R), Valença descreveu uma permanência de poucos minutos, incompatível com os sete dias externos. O desgaste físico foi real; não se demonstrou um loop temporal físico. A reabertura deu acesso ao mesmo salão e permitiu retirar o pesquisador por controle remoto.',
   dialogue: [
     ['Dra. Joana', 'Por que o senhor pediu pra voltar na primeira noite na enfermaria?'],
     ['Dr. Mauro Valença', 'Eu tinha certeza de que tinha saído na hora errada.'],
@@ -171,7 +177,7 @@ incidentReports.push({
     ['Dra. Joana', 'Em sete dias?'],
     ['Dr. Mauro Valença', 'É. E toda vez eu achava que a próxima ia ser melhor.']
   ],
-  outcome: 'Valença foi atendido na enfermaria. Nos primeiros dias, pediu várias vezes que reabrissem a porta. A vontade de voltar diminuiu durante o acompanhamento e o pesquisador retomou o trabalho. A BR-67 passou a manter a dupla em alas separadas e a preparar qualquer retirada pelo lado da Fundação.'
+  outcome: 'Valença foi atendido na enfermaria. Nos primeiros dias, pediu várias vezes que reabrissem a porta. A vontade de voltar diminuiu e a orientação temporal se restabeleceu durante o acompanhamento. O pesquisador retomou o trabalho. A BR-67 passou a manter a dupla em alas separadas e a preparar qualquer retirada pelo lado da Fundação.'
 });
 
 timelineThreads.push({
@@ -179,8 +185,8 @@ timelineThreads.push({
   people: ['SCP-0672 / Só Mais Uma', 'Dr. Mauro Valença', 'Dr. Bovas', 'Dra. Joana', 'Camera Man'],
   groups: ['Pesquisa da BR-67'],
   events: [
-    { when: 'Primeira observação na BR-67', title: 'A porta fecha com Valença dentro', text: 'O pesquisador atravessa para conferir uma comanda e adia a saída até a passagem desaparecer.', links: [['inc-043', 'Relatório INC-043']] },
+    { when: 'Primeira observação na BR-67', title: 'A porta fecha com Valença dentro', text: 'O pesquisador atravessa para conferir uma comanda. A expectativa da próxima faixa e a percepção alterada do intervalo contribuem para que adie a saída até a passagem desaparecer.', links: [['inc-043', 'Relatório INC-043']] },
     { when: 'Sete dias após a travessia', title: 'Retirada por plataforma remota', text: 'A dupla reabre o portal. Camera Man localiza Valença e Bovas o convence a aceitar o assento.', links: [['inc-043', 'Sequência do resgate']] },
-    { when: 'Após o resgate', title: 'Acompanhamento e alas separadas', text: 'Valença se recupera, inclusive da vontade de voltar. A contenção passa a separar a dupla na rotina.', links: [['scp-0672', 'Dossiê Só Mais Uma'], ['cela-0672', 'Planos de contenção']] }
+    { when: 'Após o resgate', title: 'Acompanhamento e alas separadas', text: 'Valença se recupera da privação física, da vontade de voltar e da desorientação temporal. A contenção passa a separar a dupla na rotina.', links: [['scp-0672', 'Dossiê Só Mais Uma'], ['cela-0672', 'Planos de contenção']] }
   ]
 });

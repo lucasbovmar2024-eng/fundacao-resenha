@@ -129,7 +129,7 @@ const firstContactRecords = [
     people: [['Dupla SCP-0672', 'scp-0672'], ['Dr. Bovas', 'dr-bovas'], ['Resenhinhos / MTF-R', 'resenhinhos'], ['Camera Man', 'camera-man']],
     summary: 'Uma porta surgiu numa parede durante o cumprimento entre os dois indivíduos. A gravação mostrava uma pista de dança onde a planta do salão não previa outro ambiente. A dupla aceitou conversar e acompanhar a equipe.',
     arrival: 'Os Resenhinhos mantiveram o acesso desocupado. A e B seguiram em veículos separados para a BR-67, onde foram recebidos em salas distintas antes dos testes conjuntos.',
-    result: 'Admissão cooperativa sem vítimas. O risco de compulsão após a travessia só seria confirmado no INC-043.',
+    result: 'Admissão cooperativa sem vítimas. O adiamento anômalo da saída só seria documentado no INC-043; a alteração da percepção temporal seria caracterizada no acompanhamento de Valença.',
     discovery: [
       'A manutenção do salão recebeu um pedido para verificar uma porta que não deveria existir. A imagem enviada mostrava o ambiente além da soleira: pista, luzes e uma fila incompatível com o espaço atrás da parede. Nos quadros anteriores, dois homens acabavam de apertar as mãos.',
       'A inteligência procurou os dois. Eles continuavam acessíveis e trataram o assunto como uma visita inconvenientemente bem documentada. A comentou a possibilidade de uma partida de cartas. B perguntou se o pessoal tinha guardado a comanda.'
@@ -154,7 +154,7 @@ const firstContactRecords = [
     ],
     aftermath: [
       'A dupla entrou na Fundação sem resistência e permaneceu em avaliação. A separação evitava aberturas acidentais durante a rotina. O conteúdo e os riscos do salão continuavam em investigação.',
-      'O INC-043 aconteceu depois, na primeira observação interna com travessia humana: Mauro Valença ficou preso por sete dias. Sua retirada, recuperação e vontade temporária de voltar permanecem como já registradas. Esse episódio levou ao detalhamento dos protocolos de permanência em alas separadas.'
+      'O INC-043 aconteceu depois, na primeira observação interna com travessia humana: Mauro Valença ficou preso por sete dias. Sua retirada, recuperação e vontade temporária de voltar permanecem como já registradas. A revisão do acompanhamento esclarece a percepção de uma permanência muito mais curta do que os sete dias externos. Esse episódio levou ao detalhamento dos protocolos de permanência em alas separadas.'
     ],
     lessons: ['Ver a pista do corredor não equivale a estudar os efeitos da travessia.', 'O cumprimento precisa ser controlado durante transporte e recepção.', 'A cooperação da dupla permite entrevistas, mas não determina a segurança do portal.'],
     followups: [['inc-043', 'Travessia e resgate de Mauro Valença'], ['inc-047', 'Ocorrência posterior do portal']],
