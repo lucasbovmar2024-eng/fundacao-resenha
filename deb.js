@@ -1028,9 +1028,9 @@ const debAssetDimensions = {
     1672,
     941
   ],
-  "deb-item-weapon-04.webp": [
-    1774,
-    887
+  "deb-item-weapon-04-v2.webp": [
+    1756,
+    896
   ],
   "deb-item-weapon-05.webp": [
     2172,
@@ -1108,7 +1108,7 @@ function debItemCards(items, kind) {
     const [name,roleOrAction,actionOrLimit,weaponLimit] = item;
     const action = weapons ? actionOrLimit : roleOrAction;
     const limit = weapons ? weaponLimit : actionOrLimit;
-    const src = weapons && index === 0 ? 'deb-v2-armas.webp' : `deb-item-${kind}-${String(index+1).padStart(2,'0')}.webp`;
+    const src = weapons && index === 0 ? 'deb-v2-armas.webp' : weapons && index === 3 ? 'deb-item-weapon-04-v2.webp' : `deb-item-${kind}-${String(index+1).padStart(2,'0')}.webp`;
     const [width,height] = debAssetDimensions[src] || [1672,941];
     return `<article class="deb-item-card"><h3>${debEscape(name)}</h3>${weapons ? `<p class="deb-item-role">${debEscape(roleOrAction)}</p>` : ''}<figure class="visual deb-item-visual"><img src="${src}" alt="${debEscape(name)} — imagem individual do equipamento da Guarda do Vazio" width="${width}" height="${height}" loading="lazy" decoding="async"></figure><div class="deb-item-copy"><p><strong>${weapons ? 'Emprego' : 'Função'}:</strong> ${debEscape(action)}</p><p class="deb-limit"><strong>Limites:</strong> ${debEscape(limit)}</p></div></article>`;
   }).join('')}</div>`;
