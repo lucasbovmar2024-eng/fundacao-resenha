@@ -654,3 +654,5 @@ O usuário quer histórias conectadas. Ao adicionar SCPs, doutores, funcionário
 - Revisão visual solicitada da Pulsar: deb-item-weapon-04-v2.webp substitui apenas a imagem desse cartão; conceito ilustrado industrial mais detalhado. Emprego e limites preservados; Eclipse, Horizonte, Último Recurso e demais assets não alterados. Ruptura segue com arte anterior: duas tentativas novas bloqueadas pelo gerador, sem substituição falsa.
 
 - Espectro redesenhada após nova crítica do autor: deb-item-weapon-02-v2.webp, silhueta industrial compacta com textura e desgaste. Apenas arte substituída; papel/emprego/limites não alterados. Nova tentativa de Ruptura bloqueada pelo gerador e arte anterior permanece; não registrar como concluída. Overrides de imagens centralizados em debItemCards.
+
+- Ruptura enfim redesenhada após nova solicitação: deb-item-weapon-03-v2.webp, arte ilustrada de escopeta futurista com dois canos, frente robusta e acabamento industrial gasto. Substitui o modelo em blocos; emprego, limites e demais modelos preservados. Espectro já usa deb-item-weapon-02-v2.webp. Pendências anteriores de geração da Ruptura resolvidas por esta arte.
