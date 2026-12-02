@@ -18,3 +18,5 @@
 .deb-page summary{cursor:pointer;font-weight:600}
 .deb-page .end{border-top:2px solid var(--ink);margin-top:35px;padding-top:13px;color:var(--muted);font:10px monospace}
 @media(max-width:640px){.deb-page .cards{grid-template-columns:1fr}.deb-page th,.deb-page td{padding:9px;overflow-wrap:anywhere}.deb-page .deb-nav a{font-size:10px}}
+
+.deb-human-plan[hidden],.deb-pending-visual[hidden],.deb-plan-unavailable[hidden],.deb-human-plan .installation-room-pins[hidden]{display:none!important}.deb-toggle-pins{margin:8px 0;padding:8px 12px;border:1px solid var(--line);color:var(--ink);background:var(--paper);cursor:pointer}.deb-human-plan .installation-human-view img{width:100%;height:auto;display:block}.deb-page .installation-plan-notes{margin-top:12px}
