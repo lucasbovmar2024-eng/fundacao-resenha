@@ -53,4 +53,4 @@ document.addEventListener('click',e=>{
  document.querySelector('#summon').showModal();}
  if(e.target.closest('.close,.close-action'))document.querySelector('#summon').close();
  const filter=e.target.closest('[data-filter]');if(filter){document.querySelectorAll('[data-filter]').forEach(x=>{x.classList.toggle('active',x===filter);x.setAttribute('aria-pressed',x===filter?'true':'false')});document.querySelectorAll('[data-group]').forEach(x=>x.hidden=filter.dataset.filter!=='all'&&x.dataset.group!==filter.dataset.filter)}
-});window.addEventListener('hashchange',render);render();
+});window.addEventListener('hashchange',render);document.addEventListener('click',e=>{const link=e.target.closest('a[href="#extraplanetar"]');if(link&&location.hash==='#extraplanetar'){e.preventDefault();document.getElementById('extraplanetar')?.scrollIntoView({block:'start'});}});render();
