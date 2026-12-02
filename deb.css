@@ -1,0 +1,24 @@
+/* DEB — usa as variáveis de tema do arquivo principal. */
+.deb-page .deb-nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:25px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.deb-page .deb-nav a{border:1px solid var(--line);padding:7px 10px;font:11px/1.4 'IBM Plex Mono',monospace}
+.deb-page .deb-nav a[aria-current=page]{color:var(--red);border-color:var(--red)}
+.deb-page .visual{margin:24px 0;border:1px solid var(--line);padding:8px;background:var(--paper)}
+.deb-page .visual img,.deb-page .plan{display:block;width:100%;max-height:680px;object-fit:contain}
+.deb-page .visual img{cursor:zoom-in}
+.deb-page figcaption{padding:10px 6px}
+.deb-page .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.deb-page .tile{padding:19px;border:1px solid var(--line);display:block;background:var(--paper)}
+.deb-page .tile:hover{border-color:var(--red)}
+.deb-page .tile span,.deb-page .tile small{color:var(--red);font:10px 'IBM Plex Mono',monospace}
+.deb-page .tile h3{margin:9px 0}
+.deb-page table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px}
+.deb-page th,.deb-page td{border:1px solid var(--line);padding:12px;text-align:left;vertical-align:top}
+.deb-page th{width:32%;background:var(--paper)}
+.deb-page details{border-bottom:1px solid var(--line);padding:13px 0}
+.deb-page summary{cursor:pointer;font-weight:600}
+.deb-page .end{border-top:2px solid var(--ink);margin-top:35px;padding-top:13px;color:var(--muted);font:10px monospace}
+.deb-org{margin-top:25px;border:1px solid var(--line);padding:18px}
+.deb-org h2{margin-top:0}
+nav{overflow-x:auto}
+nav a{flex-shrink:0}
+@media(max-width:640px){.deb-page .cards{grid-template-columns:1fr}.deb-page th,.deb-page td{padding:9px;overflow-wrap:anywhere}.deb-page .deb-nav a{font-size:10px}}
