@@ -41,3 +41,5 @@ INC-075 / Operação Pé no Chão: três esquadrões dos Resenhinhos, 45 militar
 Revisão visual do INC-075: duas cenas separadas, ataque dos três Porteiros contra uma única Torre e chegada de outros três F07 com retirada de feridos ao bunker. Presentes na operação, incidente e capítulos II/IV da crônica. A prancha do tanque permanece.
 
 DEB reformulada: Guarda do Vazio / os Sem-Chão, traje Último Fôlego, sete armamentos e nove ferramentas com funções e limites, EX-01 Caranguejo de quatro patas e quatro braços. Três Sentinelas de2.000m, com casco fechado, motores na popa e radiadores térmicos; Carcará de25m em forma de arraia,15militares+3tripulantes. Nove alas com novas cenas, plantas3D e mapas funcionais de54ambientes. Três dossiês em Pessoal/Extraplanetar, com aliases antigos preservados. Sem novos incidentes, crônicas, anomalias ou personagens.
+
+Arsenal DEB:16cartões comimagemindividual ampliável, descrições e limites junto da peça:7armamentos e9ferramentas. Layout emduascolunas no computador euma no celular. #deb-arsenal, #deb-armas-individuais e #deb-ferramentas.

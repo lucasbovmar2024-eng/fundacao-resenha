@@ -72,3 +72,15 @@
 .deb-page .end{margin-top:35px;padding-top:18px;border-top:2px solid var(--ink);color:var(--muted);font:14px/1.6 'IBM Plex Mono',monospace}
 @media(max-width:760px){.deb-page .deb-card-grid,.deb-page .deb-component-grid,.deb-page .deb-room-notes,.deb-page .deb-facts,.deb-page .deb-flow-legend{grid-template-columns:1fr}.deb-page .deb-wing-body{padding:14px}.deb-page .deb-wing>summary{padding:16px}.deb-page .deb-wing-name{font-size:20px}.deb-page .deb-facts>div{padding:15px}.deb-page .visual{padding:5px}.deb-page th,.deb-page td{padding:11px}.deb-page .deb-table-wrap table{min-width:520px}.deb-page .deb-nav a{padding:9px 11px}.deb-page .deb-functional svg{min-width:760px}}
 @media(prefers-reduced-motion:reduce){.deb-page *{scroll-behavior:auto!important}}
+
+/* Imagem e descrição permanecem juntas em cada peça do arsenal. */
+.deb-page .deb-item-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:22px 0 34px}
+.deb-page .deb-item-card{min-width:0;border:1px solid var(--line);background:var(--paper);padding:20px}
+.deb-page .deb-item-card h3{font-size:23px;line-height:1.25;margin:0 0 9px;overflow-wrap:normal}
+.deb-page .deb-item-role{color:var(--red);font:14px/1.5 'IBM Plex Mono',monospace;margin:0 0 16px}
+.deb-page .deb-item-visual{padding:0;margin:16px 0 20px;border:1px solid var(--line);background:#deddd9;aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.deb-page .deb-item-visual img{width:100%;height:100%;max-height:none;object-fit:contain;display:block}
+.deb-page .deb-item-visual .image-zoom-button{width:100%;height:100%;display:block}
+.deb-page .deb-item-copy p{margin:0 0 14px;overflow-wrap:normal;word-break:normal}
+.deb-page .deb-subsection{scroll-margin-top:20px}
+@media(max-width:760px){.deb-page .deb-item-grid{grid-template-columns:1fr;gap:20px}.deb-page .deb-item-card{padding:17px}.deb-page .deb-item-card h3{font-size:22px}}

@@ -983,6 +983,66 @@ const debAssetDimensions = {
   "deb-v2-traje-final.webp": [
     1672,
     941
+  ],
+  "deb-item-tool-01.webp": [
+    1448,
+    1086
+  ],
+  "deb-item-tool-02.webp": [
+    1448,
+    1086
+  ],
+  "deb-item-tool-03.webp": [
+    1448,
+    1086
+  ],
+  "deb-item-tool-04.webp": [
+    1448,
+    1086
+  ],
+  "deb-item-tool-05.webp": [
+    1448,
+    1086
+  ],
+  "deb-item-tool-06.webp": [
+    1448,
+    1086
+  ],
+  "deb-item-tool-07.webp": [
+    1448,
+    1086
+  ],
+  "deb-item-tool-08.webp": [
+    1448,
+    1086
+  ],
+  "deb-item-tool-09.webp": [
+    1448,
+    1086
+  ],
+  "deb-item-weapon-02.webp": [
+    1752,
+    897
+  ],
+  "deb-item-weapon-03.webp": [
+    1672,
+    941
+  ],
+  "deb-item-weapon-04.webp": [
+    1774,
+    887
+  ],
+  "deb-item-weapon-05.webp": [
+    2172,
+    724
+  ],
+  "deb-item-weapon-06.webp": [
+    1536,
+    1024
+  ],
+  "deb-item-weapon-07.webp": [
+    2172,
+    724
   ]
 };
 
@@ -1041,8 +1101,21 @@ function debWing(wing) {
   return `<details class="deb-wing" id="deb-ala-${wing.id}"><summary><span class="deb-wing-name">${wing.id} — ${debEscape(wing.nome)}</span><span class="deb-wing-meta">${debEscape(wing.deck+' / '+wing.zone)} · ambiente, planta e funções</span></summary><div class="deb-wing-body"><p>${debEscape(wing.desc)}</p>${debFigure(`deb-v2-ala-${wing.id}.webp`,`Interior da ala ${wing.nome} da Sentinela, com pessoal de bordo em atividade`,`Cena representativa da ala ${wing.nome}. Pessoal sem identidade nominal; não representa um novo incidente.`)}<h3>Planta humanizada</h3>${debFigure(`deb-v2-planta-${wing.id}.webp`,`Planta 3D de um recorte da ala ${wing.nome}`,wing.notaPlanta+' Arte arquitetônica ilustrativa; o mapa funcional abaixo reúne os acessos de consulta.')}<h3>Mapa funcional e ambientes</h3>${debWingSVG(wing)}${debRoomNotes(wing)}<div class="deb-card-grid"><section class="deb-card"><h3>Como funciona</h3><p>${debEscape(wing.funcionamento)}</p></section><section class="deb-card"><h3>Limites</h3><p>${debEscape(wing.limites)}</p></section></div><p class="deb-back"><a href="#deb-alas">Voltar ao índice das alas</a></p></div></details>`;
 }
 
+
+function debItemCards(items, kind) {
+  const weapons = kind === 'weapon';
+  return `<div class="deb-item-grid">${items.map((item,index) => {
+    const [name,roleOrAction,actionOrLimit,weaponLimit] = item;
+    const action = weapons ? actionOrLimit : roleOrAction;
+    const limit = weapons ? weaponLimit : actionOrLimit;
+    const src = weapons && index === 0 ? 'deb-v2-armas.webp' : `deb-item-${kind}-${String(index+1).padStart(2,'0')}.webp`;
+    const [width,height] = debAssetDimensions[src] || [1672,941];
+    return `<article class="deb-item-card"><h3>${debEscape(name)}</h3>${weapons ? `<p class="deb-item-role">${debEscape(roleOrAction)}</p>` : ''}<figure class="visual deb-item-visual"><img src="${src}" alt="${debEscape(name)} — imagem individual do equipamento da Guarda do Vazio" width="${width}" height="${height}" loading="lazy" decoding="async"></figure><div class="deb-item-copy"><p><strong>${weapons ? 'Emprego' : 'Função'}:</strong> ${debEscape(action)}</p><p class="deb-limit"><strong>Limites:</strong> ${debEscape(limit)}</p></div></article>`;
+  }).join('')}</div>`;
+}
+
 function debGuardaPage() {
-  return `<div class="breadcrumb">PESSOAL / EXTRAPLANETAR / DEB</div><div class="eyebrow">GUARDA DO VAZIO / INFANTARIA ESPACIAL</div><h1>Guarda do Vazio</h1><p class="intro">Guarda do Vazio é o nome da força. Sem-Chão é o apelido de quem trabalha nela. São os equivalentes espaciais dos Resenhinhos: humanos treinados, tecnologia avançada e nenhum desconto na falta de oxigênio.</p>${debToc('Nesta ficha',[['deb-guarda-do-vazio','A tropa'],['deb-ultimo-folego','Traje'],['deb-arsenal','Armas e ferramentas'],['deb-caranguejo','Caranguejo'],['deb-procedimentos','Emprego e procedimentos']])}${debFigure('deb-v2-equipe.webp','Guarda do Vazio em preparação a bordo da Sentinela, todos com o rosto integralmente oculto','Equipe em preparação. O Último Fôlego aparece com o mesmo casco, cores e módulos da prancha de equipamento.')}<section id="deb-guarda-do-vazio" class="deb-section"><h2>A tropa e sua cadeia de comando</h2>${debFacts([['Vínculo','Divisão Espacial Brasileira / direção brasileira'],['Efetivo','900 militares por Sentinela; 2.700 nas três unidades'],['Atuação','Proteção de bordo, abordagem, exploração, resgate e custódia autorizada'],['Identificação','Código e função; rosto integralmente oculto nas operações'],['Mobilização','Até 12 Carcarás por Sentinela; até 180 militares por leva'],['Natureza','Força convencional avançada; preparo acima da média, sem poderes pessoais']])}<p>A DEB responde à estrutura brasileira. Uma Sentinela pode operar longe da Terra, mas isso não lhe dá autoridade automática sobre instalações estrangeiras. Cooperação, recebimento de custódia e acesso a instalações dependem dos acordos e das ordens aplicáveis.</p><p>Os 900 militares se revezam entre defesa, prontidão, missões, treinamento e recuperação. Quinze militares embarcam em cada Carcará; seus três tripulantes pertencem ao quadro de bordo e não ocupam essas quinze vagas. Levar todos exige mais de uma leva e condições para o transporte retornar.</p><blockquote>“Sem chão. Sem plateia. Com relatório.”<br><span>Inscrição recorrente nos armários da ala militar.</span></blockquote></section><section id="deb-ultimo-folego" class="deb-section"><span id="deb-vacuo" class="deb-anchor" aria-hidden="true"></span><h2>Último Fôlego</h2><p>Traje operacional pressurizado da Guarda do Vazio. Cerâmica clara desgastada, estrutura grafite, marcas vermelhas e viseira âmbar opaca formam a identidade da unidade. O colar rígido, a mochila rente às costas e o rosto sempre fechado aparecem em todas as configurações.</p>${debFigure('deb-v2-traje-final.webp','Traje Último Fôlego de frente e costas, com capacete fechado, módulos e equipamentos','Prancha do Último Fôlego. As funções e limitações dos conjuntos estão descritas abaixo.')}<div class="deb-component-grid">${debSuitParts.map(([name,action,limit]) => `<section class="deb-card"><h3>${debEscape(name)}</h3><p>${debEscape(action)}</p><p class="deb-limit"><strong>Limite:</strong> ${debEscape(limit)}</p></section>`).join('')}</div><p>O sorriso gasto na queixeira e as pequenas frases de manutenção são resenha de tropa. A selagem, as reservas e os acessos continuam sendo conferidos como equipamento de trabalho.</p></section><section id="deb-arsenal" class="deb-section"><h2>Arsenal e equipamentos de missão</h2><p>O esquadrão distribui equipamentos por função. Ninguém carrega o catálogo inteiro só porque coube na prancha. O peso, o ambiente e o objetivo definem a carga autorizada.</p>${debFigure('deb-v2-armas.webp','AR-67 Eclipse, modelo visual de referência da família de armamentos da Guarda do Vazio','AR-67 Eclipse / referência visual da família. Os sete modelos, suas funções e seus limites estão descritos na ficha; a prancha não retrata todos eles.')}${debTable(['Armamento','Papel','Emprego','Limites'],debWeapons)}<h3>Ferramentas e apoio</h3>${debFigure('deb-v2-ferramentas.webp','Ferramentas da Guarda do Vazio para manobra, reconhecimento, proteção, medicina e recuperação','Equipamento de campo. As peças complementam o treinamento; não resolvem qualquer fenômeno por conta própria.')}${debTable(['Equipamento','Função','Limites'],debTools)}</section><section id="deb-caranguejo" class="deb-section"><h2>EX-01 Caranguejo</h2><p>Plataforma pesada para engenharia, exploração e resgate. Seu corpo baixo usa quatro patas para se locomover. Acima delas ficam dois braços principais e dois manipuladores auxiliares: quatro patas e quatro braços, cada conjunto com sua função.</p>${debFigure('deb-v2-caranguejo.webp','EX-01 Caranguejo com quatro patas de locomoção, dois braços principais, dois auxiliares e cabine para um operador','EX-01 em escala com um operador. Porte nominal de 2,7 m; o alcance dos braços muda conforme a tarefa. Cabine fechada e equipamento industrial convencional.')}${debFacts([['Altura','2,7 m'],['Tripulação','Um operador especializado da Guarda do Vazio'],['Cabine','Pressurizada, blindada e com visor âmbar; operador de rosto coberto'],['Locomoção','Quatro patas articuladas e assistência de equilíbrio'],['Trabalho','Dois braços principais para carga e dois auxiliares para ferramentas'],['Alimentação','Módulos energéticos substituíveis; autonomia varia com a atividade']])}<div class="deb-card-grid"><section class="deb-card"><h3>O que faz</h3><p>Remove destroços compatíveis, sustenta uma peça durante o reparo, transporta equipamento e ajuda a recuperar pessoal isolado. O operador decide; a assistência de controle não toma o comando da missão.</p></section><section class="deb-card"><h3>O que exige</h3><p>Rota larga, piso compatível, energia, manutenção e meios de recuperação. Oito membros não tornam a máquina capaz de entrar em todo corredor. Blindagem não dá imunidade anômala.</p></section></div><p>Seu transporte depende de configuração e amarração autorizadas. A capacidade normal de quinze militares da Carcará não garante levar o Caranguejo junto sem reorganizar carga e ocupantes.</p></section><section id="deb-procedimentos" class="deb-section"><h2>Emprego e procedimentos</h2><p>Os perfis abaixo descrevem tarefas da unidade. Não são relatos de missões executadas ou novos incidentes do arquivo.</p><div class="deb-card-grid"><section class="deb-card"><h3>Abordagem e exploração</h3><p>O reconhecimento acompanha acessos e condições ambientais. A equipe entra por uma rota autorizada, mantém comunicação e define pontos de retorno. Encontrar uma leitura desconhecida pode significar parar e pedir avaliação.</p></section><section class="deb-card"><h3>Resgate e recuperação</h3><p>O primeiro objetivo é alcançar e estabilizar quem ficou isolado. A baliza orienta, o Caranguejo pode ajudar e a Carcará faz a retirada quando houver acesso. O trajeto de volta também precisa existir.</p></section></div>${debTable(['Etapa','Conduta'],[['Preparação','Confirmar objetivo, comando, equipe, carga, condições de entrada, ponto de retorno e critérios de retirada.'],['Antes do embarque','Conferir traje e reserva por dupla, testar comunicação e registrar ocupantes e equipamentos.'],['Durante a entrada','Manter ancoragem e observação adequadas ao ambiente. Reportar lacunas, avarias e perda de contato; não preencher o desconhecido com palpite.'],['Mudança de risco','Interromper o avanço quando falhas, consumo ou exposição ultrapassarem o previsto. Defesa e retirada são prioridades compatíveis com a missão.'],['Retorno','Recepção separa avaliação clínica, inspeção do traje e custódia de material. Um lacre não substitui a conferência de procedência.'],['Encerramento','Registrar perdas, atendimento, consumo e manutenção. A recuperação da equipe vem antes de uma nova escala.']])}<p>A força depende de ar, energia, sinais, munição e pessoas capazes de continuar trabalhando. As Sentinelas oferecem apoio extenso; a distância e a situação de cada nave ainda podem atrasar o socorro.</p><p class="deb-links"><a href="#deb-sentinela">Conhecer a Sentinela e suas alas</a><a href="#deb-carcara">Conhecer a Carcará</a><a href="#resenhinhos">Resenhinhos / resposta terrestre</a></p></section>`;
+  return `<div class="breadcrumb">PESSOAL / EXTRAPLANETAR / DEB</div><div class="eyebrow">GUARDA DO VAZIO / INFANTARIA ESPACIAL</div><h1>Guarda do Vazio</h1><p class="intro">Guarda do Vazio é o nome da força. Sem-Chão é o apelido de quem trabalha nela. São os equivalentes espaciais dos Resenhinhos: humanos treinados, tecnologia avançada e nenhum desconto na falta de oxigênio.</p>${debToc('Nesta ficha',[['deb-guarda-do-vazio','A tropa'],['deb-ultimo-folego','Traje'],['deb-arsenal','Armas e ferramentas'],['deb-caranguejo','Caranguejo'],['deb-procedimentos','Emprego e procedimentos']])}${debFigure('deb-v2-equipe.webp','Guarda do Vazio em preparação a bordo da Sentinela, todos com o rosto integralmente oculto','Equipe em preparação. O Último Fôlego aparece com o mesmo casco, cores e módulos da prancha de equipamento.')}<section id="deb-guarda-do-vazio" class="deb-section"><h2>A tropa e sua cadeia de comando</h2>${debFacts([['Vínculo','Divisão Espacial Brasileira / direção brasileira'],['Efetivo','900 militares por Sentinela; 2.700 nas três unidades'],['Atuação','Proteção de bordo, abordagem, exploração, resgate e custódia autorizada'],['Identificação','Código e função; rosto integralmente oculto nas operações'],['Mobilização','Até 12 Carcarás por Sentinela; até 180 militares por leva'],['Natureza','Força convencional avançada; preparo acima da média, sem poderes pessoais']])}<p>A DEB responde à estrutura brasileira. Uma Sentinela pode operar longe da Terra, mas isso não lhe dá autoridade automática sobre instalações estrangeiras. Cooperação, recebimento de custódia e acesso a instalações dependem dos acordos e das ordens aplicáveis.</p><p>Os 900 militares se revezam entre defesa, prontidão, missões, treinamento e recuperação. Quinze militares embarcam em cada Carcará; seus três tripulantes pertencem ao quadro de bordo e não ocupam essas quinze vagas. Levar todos exige mais de uma leva e condições para o transporte retornar.</p><blockquote>“Sem chão. Sem plateia. Com relatório.”<br><span>Inscrição recorrente nos armários da ala militar.</span></blockquote></section><section id="deb-ultimo-folego" class="deb-section"><span id="deb-vacuo" class="deb-anchor" aria-hidden="true"></span><h2>Último Fôlego</h2><p>Traje operacional pressurizado da Guarda do Vazio. Cerâmica clara desgastada, estrutura grafite, marcas vermelhas e viseira âmbar opaca formam a identidade da unidade. O colar rígido, a mochila rente às costas e o rosto sempre fechado aparecem em todas as configurações.</p>${debFigure('deb-v2-traje-final.webp','Traje Último Fôlego de frente e costas, com capacete fechado, módulos e equipamentos','Prancha do Último Fôlego. As funções e limitações dos conjuntos estão descritas abaixo.')}<div class="deb-component-grid">${debSuitParts.map(([name,action,limit]) => `<section class="deb-card"><h3>${debEscape(name)}</h3><p>${debEscape(action)}</p><p class="deb-limit"><strong>Limite:</strong> ${debEscape(limit)}</p></section>`).join('')}</div><p>O sorriso gasto na queixeira e as pequenas frases de manutenção são resenha de tropa. A selagem, as reservas e os acessos continuam sendo conferidos como equipamento de trabalho.</p></section><section id="deb-arsenal" class="deb-section"><h2>Arsenal e equipamentos de missão</h2><p>O esquadrão distribui equipamentos por função. Ninguém carrega o catálogo inteiro só porque coube na prancha. O peso, o ambiente e o objetivo definem a carga autorizada.</p><div class="deb-item-nav">${debToc('Categorias de equipamento',[['deb-armas-individuais','Armamentos'],['deb-ferramentas','Ferramentas e apoio']])}</div><section id="deb-armas-individuais" class="deb-subsection"><h3>Armamentos</h3>${debItemCards(debWeapons,'weapon')}</section><section id="deb-ferramentas" class="deb-subsection"><h3>Ferramentas e apoio</h3>${debItemCards(debTools,'tool')}</section></section><section id="deb-caranguejo" class="deb-section"><h2>EX-01 Caranguejo</h2><p>Plataforma pesada para engenharia, exploração e resgate. Seu corpo baixo usa quatro patas para se locomover. Acima delas ficam dois braços principais e dois manipuladores auxiliares: quatro patas e quatro braços, cada conjunto com sua função.</p>${debFigure('deb-v2-caranguejo.webp','EX-01 Caranguejo com quatro patas de locomoção, dois braços principais, dois auxiliares e cabine para um operador','EX-01 em escala com um operador. Porte nominal de 2,7 m; o alcance dos braços muda conforme a tarefa. Cabine fechada e equipamento industrial convencional.')}${debFacts([['Altura','2,7 m'],['Tripulação','Um operador especializado da Guarda do Vazio'],['Cabine','Pressurizada, blindada e com visor âmbar; operador de rosto coberto'],['Locomoção','Quatro patas articuladas e assistência de equilíbrio'],['Trabalho','Dois braços principais para carga e dois auxiliares para ferramentas'],['Alimentação','Módulos energéticos substituíveis; autonomia varia com a atividade']])}<div class="deb-card-grid"><section class="deb-card"><h3>O que faz</h3><p>Remove destroços compatíveis, sustenta uma peça durante o reparo, transporta equipamento e ajuda a recuperar pessoal isolado. O operador decide; a assistência de controle não toma o comando da missão.</p></section><section class="deb-card"><h3>O que exige</h3><p>Rota larga, piso compatível, energia, manutenção e meios de recuperação. Oito membros não tornam a máquina capaz de entrar em todo corredor. Blindagem não dá imunidade anômala.</p></section></div><p>Seu transporte depende de configuração e amarração autorizadas. A capacidade normal de quinze militares da Carcará não garante levar o Caranguejo junto sem reorganizar carga e ocupantes.</p></section><section id="deb-procedimentos" class="deb-section"><h2>Emprego e procedimentos</h2><p>Os perfis abaixo descrevem tarefas da unidade. Não são relatos de missões executadas ou novos incidentes do arquivo.</p><div class="deb-card-grid"><section class="deb-card"><h3>Abordagem e exploração</h3><p>O reconhecimento acompanha acessos e condições ambientais. A equipe entra por uma rota autorizada, mantém comunicação e define pontos de retorno. Encontrar uma leitura desconhecida pode significar parar e pedir avaliação.</p></section><section class="deb-card"><h3>Resgate e recuperação</h3><p>O primeiro objetivo é alcançar e estabilizar quem ficou isolado. A baliza orienta, o Caranguejo pode ajudar e a Carcará faz a retirada quando houver acesso. O trajeto de volta também precisa existir.</p></section></div>${debTable(['Etapa','Conduta'],[['Preparação','Confirmar objetivo, comando, equipe, carga, condições de entrada, ponto de retorno e critérios de retirada.'],['Antes do embarque','Conferir traje e reserva por dupla, testar comunicação e registrar ocupantes e equipamentos.'],['Durante a entrada','Manter ancoragem e observação adequadas ao ambiente. Reportar lacunas, avarias e perda de contato; não preencher o desconhecido com palpite.'],['Mudança de risco','Interromper o avanço quando falhas, consumo ou exposição ultrapassarem o previsto. Defesa e retirada são prioridades compatíveis com a missão.'],['Retorno','Recepção separa avaliação clínica, inspeção do traje e custódia de material. Um lacre não substitui a conferência de procedência.'],['Encerramento','Registrar perdas, atendimento, consumo e manutenção. A recuperação da equipe vem antes de uma nova escala.']])}<p>A força depende de ar, energia, sinais, munição e pessoas capazes de continuar trabalhando. As Sentinelas oferecem apoio extenso; a distância e a situação de cada nave ainda podem atrasar o socorro.</p><p class="deb-links"><a href="#deb-sentinela">Conhecer a Sentinela e suas alas</a><a href="#deb-carcara">Conhecer a Carcará</a><a href="#resenhinhos">Resenhinhos / resposta terrestre</a></p></section>`;
 }
 
 function debSentinelaPage() {
@@ -1069,6 +1142,8 @@ const debAliases = {
   'deb-ultimo-folego':'deb-astrosenhinhos',
   'deb-vacuo':'deb-astrosenhinhos',
   'deb-arsenal':'deb-astrosenhinhos',
+  'deb-armas-individuais':'deb-astrosenhinhos',
+  'deb-ferramentas':'deb-astrosenhinhos',
   'deb-caranguejo':'deb-astrosenhinhos',
   'deb-procedimentos':'deb-astrosenhinhos',
   'deb-planta-geral':'deb-sentinela',
