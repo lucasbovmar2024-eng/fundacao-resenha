@@ -46,3 +46,6 @@ Arsenal DEB:16cartões comimagemindividual ampliável, descrições e limites ju
 
 
 Operação Voz de Retorno / INC-076: primeira missão detalhada da Guarda do Vazio no arquivo. Crônica #cron-deb-001 em oito capítulos, duas artes de aproximação/retirada, relatório com evidências e balanço, histórico nos três dossiês DEB e linha do tempo. Filtro espacial separa a ocorrência dos registros no Brasil e na instalação. 15 militares (1 morto, 3 feridos, 11 sem lesão), seis tripulantes de duas Carcarás; seis civis do cargueiro (2 resgatados, 2 corpos recuperados, 2 sem localização). Fonte das vozes e armações segue em investigação, sem novo SCP ou classe. Total atual: 76 incidentes e 30 crônicas.
+
+
+Matriz-01 — Berço do Vazio (#deb-matriz): base central espacial da DEB, cerca de 80 km de extensão e capacidade de projeto para 300 naves do porte de uma Sentinela, em 20 conjuntos de 15 berços. Não aumenta a frota brasileira de três Sentinelas. A estação é um organismo; uma região humanoide de 5 m funde-se aos tecidos de todo o corpo. Versão oficial e anexo reservado separados por um bloco expansível. Duas artes próprias: exterior e núcleo. Acesso em Pessoal/Extraplanetar e no submenu DEB, agora com quatro dossiês. Sem novos incidentes, crônicas, SCPs numerados ou transferências executadas.
