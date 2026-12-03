@@ -58,3 +58,6 @@ Corte Seco / Na instalação (#corte-seco-cotidiano): quatro cenas ilustradas de
 
 
 INC-077 / O elevador estava funcionando: primeira missão detalhada do Soldado Corte Seco com12Resenhinhos, resgate de06funcionários no Entreposto Linha Alta contra célula militar da Frente. Fintas exploram a previsão, cabo falha e soldado se fere; retirada a pé pela equipe.19pessoas da Fundação recebidas vivas,03feridas;04adversáriosdetidos/05escapam;02maletaspreservadas/01roubada. Crônica #cron-cs-001 em08capítulos,02artes, acompanhamento nas fichas e linha do tempo.77incidentes/31crônicas.
+
+
+Depois do INC-077: ENT-CS-02 reúne as entrevistas individuais de Leme, Dobra, Rebite e Lastro, os mesmos quatro capturados, com prancha de identificação e cena da custódia. #inv-lha03 separa provas e relatos sobre um clipe anterior e a marca R-43; carga e fonte da gravação permanecem desconhecidas. A porta era de puxar (#cron-cot-cs-001) acompanha a recuperação e a manutenção em cinco capítulos, sem nova missão ou alta automática. 77 incidentes e 32 crônicas; a narrativa original de combate permanece como principal do INC-077.
