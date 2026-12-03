@@ -872,6 +872,8 @@ function debEscape(value) {
 }
 
 const debAssetDimensions = {
+  "deb-op-01-aproximacao.webp": [1672, 941],
+  "deb-op-01-retirada.webp": [1672, 941],
   "deb-v2-ala-01.webp": [
     1672,
     941

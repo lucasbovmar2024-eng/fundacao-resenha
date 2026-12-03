@@ -4,7 +4,7 @@ Arquivo fictício de anomalias, funcionários e forças-tarefa da Fundação Res
 
 Site: https://lucasbovmar2024-eng.github.io/fundacao-resenha/
 
-Arquivo atual: 19 dossiês SCP e uma variante associada, 75 relatórios de incidentes e 29 crônicas. Escrita revisada para facilitar a leitura, preservando o tom sério e cômico do universo. Publicação estática pelo GitHub Pages, a partir da raiz da branch main.
+Arquivo atual: 19 dossiês SCP e uma variante associada, 76 relatórios de incidentes e 30 crônicas. Escrita revisada para facilitar a leitura, preservando o tom sério e cômico do universo. Publicação estática pelo GitHub Pages, a partir da raiz da branch main.
 
 Primeiros contatos e admissões: dez relatos históricos completos e um índice com os registros disponíveis dos 19 arquivos SCP.
 
@@ -43,3 +43,6 @@ Revisão visual do INC-075: duas cenas separadas, ataque dos três Porteiros con
 DEB reformulada: Guarda do Vazio / os Sem-Chão, traje Último Fôlego, sete armamentos e nove ferramentas com funções e limites, EX-01 Caranguejo de quatro patas e quatro braços. Três Sentinelas de2.000m, com casco fechado, motores na popa e radiadores térmicos; Carcará de25m em forma de arraia,15militares+3tripulantes. Nove alas com novas cenas, plantas3D e mapas funcionais de54ambientes. Três dossiês em Pessoal/Extraplanetar, com aliases antigos preservados. Sem novos incidentes, crônicas, anomalias ou personagens.
 
 Arsenal DEB:16cartões comimagemindividual ampliável, descrições e limites junto da peça:7armamentos e9ferramentas. Layout emduascolunas no computador euma no celular. #deb-arsenal, #deb-armas-individuais e #deb-ferramentas.
+
+
+Operação Voz de Retorno / INC-076: primeira missão detalhada da Guarda do Vazio no arquivo. Crônica #cron-deb-001 em oito capítulos, duas artes de aproximação/retirada, relatório com evidências e balanço, histórico nos três dossiês DEB e linha do tempo. Filtro espacial separa a ocorrência dos registros no Brasil e na instalação. 15 militares (1 morto, 3 feridos, 11 sem lesão), seis tripulantes de duas Carcarás; seis civis do cargueiro (2 resgatados, 2 corpos recuperados, 2 sem localização). Fonte das vozes e armações segue em investigação, sem novo SCP ou classe. Total atual: 76 incidentes e 30 crônicas.

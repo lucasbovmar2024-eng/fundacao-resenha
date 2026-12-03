@@ -1,0 +1,10 @@
+.deb-operation-feature,.deb-operation-evidence{margin:32px 0;padding:24px;border:1px solid var(--line);background:var(--paper);font-size:1rem;line-height:1.75}
+.deb-operation-feature h2,.deb-operation-evidence h2{margin-top:0}
+.deb-operation-feature .eyebrow{font-size:.875rem}
+.deb-operation-evidence .visual{margin:22px 0}
+.deb-operation-evidence .visual img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain}
+.deb-operation-evidence figcaption{font-size:.875rem;line-height:1.6;margin-top:10px;color:var(--muted)}
+.deb-operation-evidence .deb-evidence-note{padding:2px 0;border-bottom:1px solid var(--line)}
+.deb-operation-feature .deb-links,.deb-operation-evidence .deb-links{display:flex;flex-wrap:wrap;gap:10px 20px;margin:20px 0 0}
+.deb-operation-feature a,.deb-operation-evidence a{font-size:1rem;overflow-wrap:anywhere}
+@media(max-width:600px){.deb-operation-feature,.deb-operation-evidence{padding:18px;margin:24px 0}}
