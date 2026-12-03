@@ -52,3 +52,6 @@ Matriz-01 — Berço do Vazio (#deb-matriz): base central espacial da DEB, cerca
 
 
 Soldado Corte Seco (#soldado-corte-seco, alias #agente-corte-seco): humano com armadura robótica Mortalha-CS, velocidade e atenção ampliadas, previsão computacional de movimentos, aderência a paredes, salto duplo e cabo de tração Linha de Retorno. Lâmina CS-01 de corte físico extremo. Ficha completa com função, limites, protocolo e entrevista; referência visual do autor. Em Pessoal/Soldados e no índice da instalação. 12 entradas de pessoal/presenças; sem novo incidente, crônica, SCP ou MTF.
+
+
+Corte Seco / Na instalação (#corte-seco-cotidiano): quatro cenas ilustradas de bancada com Bovas e Joana, treino com Resenhinhos e técnico, visita a J.J.J.-C e convivência com Nex/Ferro-Vivo. Galeria na ficha com ampliação e referências nas fichas envolvidas. Sem novo incidente, crônica ou alteração de poderes.

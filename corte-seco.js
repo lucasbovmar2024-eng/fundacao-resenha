@@ -7,6 +7,8 @@ function corteSecoDossier(){
  return `${crumb('PESSOAL / SOLDADOS / CORTE SECO')}<article class="corte-seco-dossier">
  <div class="dossier-top"><div><div class="eyebrow">FICHA OPERACIONAL / CS-01 / BR-67</div><h1>Soldado Corte Seco</h1><span class="tag red">INTERVENÇÃO TERRESTRE</span> <span class="tag">TECNOLOGIA AVANÇADA</span><p class="intro">A armadura calcula o próximo movimento. Ele escolhe como responder. A espada resolve boa parte dos obstáculos; os outros continuam no relatório.</p><div class="detail-list"><b>Indicativo:</b> Corte Seco.<br><b>Apelido de corredor:</b> o rapaz da faca cara.<br><b>Nome civil:</b> reservado no cadastro.<br><b>Lotação:</b> Segurança e Operações / intervenções terrestres da BR-67.<br><b>Credencial:</b> nível 3; arquivos de missão liberados por designação.<br><b>Condição:</b> soldado humano; capacidades de combate ampliadas pelo equipamento.<br><b>Conjunto:</b> armadura robótica Mortalha-CS e lâmina CS-01.<br><b>Comando:</b> responde ao responsável operacional da missão; sem filiação automática a uma MTF.</div></div><figure class="portrait"><img src="agente-corte-seco.webp" width="1122" height="1402" alt="Referência do soldado: cabelo escuro, piercings, armadura robótica preta de placas e uma grande espada curva"><figcaption>REFERÊNCIA VISUAL / Personagem fictício a partir da imagem fornecida pelo autor. Configuração com o rosto descoberto.</figcaption></figure></div>
 
+ <p><a class="button" href="#corte-seco-cotidiano">Ver cenas na instalação</a></p>
+
  <h2>01 / O soldado que usa a parede como caminho</h2>
  <p>Corte Seco atua em intervenção, aproximação rápida e combate em espaços difíceis. Consegue alcançar um ponto alto, atravessar uma fachada e chegar por um ângulo que uma equipe a pé levaria mais tempo para ocupar. Em campo, trabalha com cobertura, reconhecimento e uma rota de retirada.</p>
  <p>É humano. A velocidade, a força assistida e os recursos de mobilidade vêm da Mortalha-CS. Sem o conjunto, conserva treinamento, experiência e habilidade com a espada, mas perde os impulsos, a aderência e a assistência de reação.</p>
@@ -101,6 +103,8 @@ function corteSecoDossier(){
  <h2>12 / ENT-CS-01 — Dá para prever a manutenção?</h2>
  <p>Entrevista de cadastro com Bovas e registro de Camera Man, posterior aos documentos já publicados. Não houve exposição a um SCP nessa conversa.</p>
  <blockquote><b>Bovas:</b> Você vê o que vai acontecer?<br><b>Corte Seco:</b> A armadura calcula o que parece mais provável.<br><b>Bovas:</b> Então pode errar.<br><b>Corte Seco:</b> Pode. Eu também. Quando os dois concordam errado, a parede chega muito rápido.<br><b>Camera Man:</b> O segundo salto funciona sem chão?<br><b>Corte Seco:</b> Um impulso no ar. Depois eu preciso pousar.<br><b>Bovas:</b> E a espada corta tudo?<br><b>Corte Seco:</b> Quase tudo que vocês deixam na oficina. O que não cortar vai ganhar uma linha no relatório.<br><b>Camera Man:</b> E se a bateria acabar na parede?<br><b>Corte Seco:</b> Eu prefiro receber essa pergunta antes de subir.<br><b>Bovas:</b> Seu principal inimigo?<br><b>Corte Seco:</b> Atraso na reposição de peça.</blockquote>
+
+ ${corteSecoRoutineGallery()}
 
  <h2>13 / Situação atual</h2>
  <p>Soldado cadastrado para intervenções terrestres com equipamento avançado. Treino, manutenção e disponibilidade do conjunto determinam sua escala. A origem dos componentes e a carreira anterior permanecem reservadas nesta ficha.</p>
