@@ -106,9 +106,11 @@ function corteSecoDossier(){
 
  ${corteSecoRoutineGallery()}
 
+ ${corteSecoMissionFeature('soldado-corte-seco')}
+
  <h2>13 / Situação atual</h2>
  <p>Soldado cadastrado para intervenções terrestres com equipamento avançado. Treino, manutenção e disponibilidade do conjunto determinam sua escala. A origem dos componentes e a carreira anterior permanecem reservadas nesta ficha.</p>
- <p>Ainda não há uma operação de campo detalhada dele no arquivo público. O cadastro não muda os participantes, as capturas ou as perdas dos incidentes anteriores.</p>
+ <p>O INC-077 registra sua primeira intervenção detalhada no arquivo. Após o retorno, permanece em acompanhamento pelo ferimento no flanco e fora da escala de campo até liberação. A armadura e a espada aguardam manutenção. Os incidentes anteriores conservam seus participantes e resultados.</p>
  <p><a class="file-link" href="#soldados">Soldados da Fundação</a> · <a class="file-link" href="#ala-operacoes">Apoio operacional e planta</a> · <a class="file-link" href="#fundacao">Autoridade e departamentos</a></p><div class="document-end">FIM DA FICHA / CS-01 · UNIVERSO FICTÍCIO FUNDAÇÃO RESENHA</div></article>`;
 }
 

@@ -55,3 +55,6 @@ Soldado Corte Seco (#soldado-corte-seco, alias #agente-corte-seco): humano com a
 
 
 Corte Seco / Na instalação (#corte-seco-cotidiano): quatro cenas ilustradas de bancada com Bovas e Joana, treino com Resenhinhos e técnico, visita a J.J.J.-C e convivência com Nex/Ferro-Vivo. Galeria na ficha com ampliação e referências nas fichas envolvidas. Sem novo incidente, crônica ou alteração de poderes.
+
+
+INC-077 / O elevador estava funcionando: primeira missão detalhada do Soldado Corte Seco com12Resenhinhos, resgate de06funcionários no Entreposto Linha Alta contra célula militar da Frente. Fintas exploram a previsão, cabo falha e soldado se fere; retirada a pé pela equipe.19pessoas da Fundação recebidas vivas,03feridas;04adversáriosdetidos/05escapam;02maletaspreservadas/01roubada. Crônica #cron-cs-001 em08capítulos,02artes, acompanhamento nas fichas e linha do tempo.77incidentes/31crônicas.
