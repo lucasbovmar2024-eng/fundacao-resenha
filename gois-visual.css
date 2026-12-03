@@ -1,0 +1,82 @@
+/* Grupos de Interesse: cenas legíveis, síntese atual e recursos integrados. */
+.goi-directory-v2,.goi-dossier-v2{--goi-accent:var(--red)}
+.goi-feature-list{display:grid;gap:36px;margin:30px 0}
+.goi-feature-card{border:1px solid var(--line);background:var(--paper);overflow:hidden}
+.goi-feature-picture{position:relative;display:block;background:#111820;overflow:hidden}
+.goi-feature-picture img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;transition:transform .35s ease}
+.goi-feature-picture:hover img{transform:scale(1.015)}
+.goi-feature-code{display:block;padding:11px 22px;background:#111820;color:#f4eee3;font:600 .8rem/1.6 'IBM Plex Mono',monospace}
+.goi-feature-copy{padding:26px 30px 30px}
+.goi-feature-heading{display:flex;align-items:center;gap:18px}
+.goi-emblem-small{display:block;flex:0 0 74px;width:74px;height:74px;object-fit:contain;background:#050607}
+.goi-kicker{font:.82rem/1.5 'IBM Plex Mono',monospace;color:var(--muted);margin:0 0 5px}
+.goi-feature-heading h2{margin:0;font-size:clamp(30px,4vw,44px);line-height:1.1}
+.goi-feature-heading h2 a:hover{text-decoration:underline;text-underline-offset:4px}
+.goi-feature-copy>p{font-size:1.06rem;line-height:1.65;max-width:78ch}
+.goi-feature-copy .goi-feature-line{font-weight:600;font-size:1.2rem;margin:22px 0 8px}
+.goi-card-current{border-left:3px solid var(--red);padding:12px 18px;margin:22px 0;background:color-mix(in srgb,var(--line) 25%,transparent)}
+.goi-card-current strong{font-size:1rem}.goi-card-current p{margin:6px 0 0;font-size:1rem;line-height:1.65}
+.goi-open-file{display:inline-block;border:1px solid var(--red);padding:11px 18px;font:600 .875rem/1.5 'IBM Plex Mono',monospace;color:var(--red)}
+.goi-open-file:hover{background:var(--red);color:var(--paper)}
+.goi-directory-v2 .goi-stats>div{font-size:.8rem;line-height:1.6;padding:18px}
+.goi-editor-note{font-size:.93rem;line-height:1.7;color:var(--muted);max-width:82ch}
+.goi-title-row{display:flex;align-items:center;gap:22px;margin:18px 0}
+.goi-emblem-title{width:92px;height:92px;object-fit:contain;background:#050607;flex:0 0 92px}
+.goi-title-row h1{font-size:clamp(36px,5.5vw,64px);line-height:1.05;margin:8px 0 0}
+.goi-dossier-v2 .goi-tagline{font-size:1.3rem;line-height:1.5;margin:20px 0 12px}
+.goi-dossier-v2 .goi-state{font-size:.8rem}
+.goi-cover{margin:24px 0 0;border:1px solid var(--line);background:var(--paper)}
+.goi-cover a,.goi-cover img{display:block;width:100%;height:auto}
+.goi-cover figcaption{padding:14px 18px;font-size:.875rem;line-height:1.7;color:var(--muted)}
+.goi-situation{margin:0 0 26px;padding:25px 28px;background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--red);scroll-margin-top:20px}
+.goi-situation h2{font-size:32px;margin:10px 0 12px}.goi-situation p{font-size:1.06rem;line-height:1.7;max-width:82ch}
+.goi-brief-links{display:flex;gap:10px 20px;flex-wrap:wrap;margin-top:18px}
+.goi-brief-links a{font-size:.94rem;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--red)}
+.goi-local-nav{padding:12px;display:flex;gap:8px;flex-wrap:wrap;border:1px solid var(--line);background:var(--paper);margin:24px 0 34px}
+.goi-local-nav button{font:600 .875rem/1.5 'Source Sans 3',sans-serif;padding:10px 13px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.goi-local-nav button:hover{border-color:var(--red);color:var(--red)}
+.goi-dossier-v2 [id]{scroll-margin-top:20px}
+.goi-dossier-v2>p{font-size:1.06rem;line-height:1.8}
+.goi-dossier-v2 .goi-profile-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:1px solid var(--line);background:var(--paper);margin:25px 0}
+.goi-profile-facts>div{padding:16px 18px;border-right:1px solid var(--line)}.goi-profile-facts>div:last-child{border-right:0}
+.goi-profile-facts dt{font:.8rem/1.6 'IBM Plex Mono',monospace;color:var(--muted)}.goi-profile-facts dd{margin:6px 0 0;font-size:1rem;font-weight:600;line-height:1.5}
+.goi-dossier-v2 .goi-capability-grid p,.goi-dossier-v2 .goi-person-info p{font-size:1rem;line-height:1.7}
+.goi-dossier-v2 .goi-capability-grid strong{font-size:.82rem}
+.goi-dossier-v2 .goi-person-info .eyebrow{font-size:.8rem}
+.goi-dossier-v2 .goi-people-scenes{grid-template-columns:1fr}
+.goi-dossier-v2 .goi-people-scenes .goi-person{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.goi-dossier-v2 .goi-people-scenes .goi-person-portrait{aspect-ratio:4/3;height:auto;align-self:start}
+.goi-dossier-v2 .goi-person-portrait img{object-fit:contain}
+.goi-dossier-v2 .goi-people:not(.goi-people-scenes){grid-template-columns:repeat(2,minmax(0,1fr))}
+.goi-dossier-v2 .goi-person-info{padding:22px}
+.goi-dossier-v2 .goi-photo-warning{position:static;min-height:0;padding:12px 14px;background:#111820;gap:3px}
+.goi-dossier-v2 .goi-person-portrait{aspect-ratio:auto;height:auto;overflow:visible;background:#111820}
+.goi-dossier-v2 .goi-person-portrait img{height:auto;aspect-ratio:4/5}
+.goi-dossier-v2 .goi-people-scenes .goi-person-portrait img{aspect-ratio:4/3}
+.goi-dossier-v2 .goi-photo-warning strong,.goi-dossier-v2 .goi-photo-warning small{font-size:.75rem;line-height:1.5}
+.goi-custody{font-weight:600;color:var(--red)}
+.goi-dossier-v2 .goi-image-disclaimer{font-size:.84rem;line-height:1.7}
+.goi-dossier-v2 .goi-elements-area{margin-top:30px}
+.goi-dossier-v2 .goi-element-card p{font-size:1rem;line-height:1.7}
+.goi-dossier-v2 .goi-element-card .goi-element-status{font:.75rem/1.7 'IBM Plex Mono',monospace;color:var(--muted)}
+.goi-dossier-v2 .goi-resource-summary{font-size:1.06rem}
+.goi-dossier-v2 .goi-embedded-equipment{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.goi-dossier-v2 .equip-card-image{height:auto;aspect-ratio:16/9;background:#10151b}
+.goi-dossier-v2 .equip-card-image img{display:block;width:100%;height:100%;object-fit:contain}
+.goi-dossier-v2 .equip-card-content{padding:20px}
+.goi-dossier-v2 .equip-card-content p,.goi-dossier-v2 .equip-limitation{font-size:1rem;line-height:1.7}
+.goi-dossier-v2 .equip-card-content .eyebrow{font-size:.75rem}
+.goi-dossier-v2 .equip-card-content h3{font-size:27px;line-height:1.15;margin:10px 0}
+.goi-dossier-v2 .equip-card-content .equip-kind{font-size:.86rem}
+.goi-dossier-v2 .equip-card-content summary{font-size:.94rem;cursor:pointer;padding:10px 0;color:var(--red)}
+.goi-dossier-v2 .equip-card-content details{border-top:1px solid var(--line);margin-top:18px}
+.goi-dossier-v2 .equip-card-content details figure{margin:16px 0}.goi-dossier-v2 .equip-card-content details img{width:100%;height:auto}
+.goi-dossier-v2 .goi-resource-note,.goi-dossier-v2 .equip-caption{font-size:.84rem;line-height:1.8}
+.goi-dossier-v2 .goi-resource-meta span{font-size:.8rem}
+.goi-dossier-v2 .goi-history-update{background:var(--paper);border:1px solid var(--line);padding:20px 24px;margin:20px 0}
+.goi-history-update p{font-size:1rem;line-height:1.7}.goi-history-update a{text-decoration:underline;text-underline-offset:3px}
+.goi-dossier-v2 .goi-facts{font-size:1.06rem}
+.goi-dossier-v2 a:focus-visible,.goi-directory-v2 a:focus-visible,.goi-local-nav button:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+@media(max-width:870px){.goi-dossier-v2 .goi-embedded-equipment{grid-template-columns:1fr}.goi-dossier-v2 .goi-people-scenes .goi-person{display:flex}.goi-dossier-v2 .goi-people-scenes .goi-person-portrait{width:100%;aspect-ratio:auto}}
+@media(max-width:600px){.goi-feature-copy{padding:20px}.goi-feature-heading{gap:12px}.goi-emblem-small{width:58px;height:58px;flex-basis:58px}.goi-feature-heading h2{font-size:30px}.goi-kicker{font-size:.75rem}.goi-feature-code{padding:10px 16px;font-size:.75rem}.goi-title-row{gap:14px}.goi-emblem-title{width:65px;height:65px;flex-basis:65px}.goi-title-row h1{font-size:38px}.goi-title-row .eyebrow{font-size:.75rem}.goi-situation{padding:20px}.goi-dossier-v2 .goi-profile-facts{grid-template-columns:1fr}.goi-profile-facts>div{border-right:0;border-bottom:1px solid var(--line)}.goi-profile-facts>div:last-child{border-bottom:0}.goi-directory-v2 .goi-stats{grid-template-columns:1fr}.goi-directory-v2 .goi-stats>div{display:flex;align-items:center;gap:16px;border-right:0;border-bottom:1px solid var(--line);padding:12px 16px}.goi-directory-v2 .goi-stats>div:last-child{border-bottom:0}.goi-directory-v2 .goi-stats strong{min-width:40px}.goi-dossier-v2 .goi-people:not(.goi-people-scenes){grid-template-columns:1fr}.goi-cover figcaption{padding:12px 14px}.goi-local-nav{padding:9px;gap:6px}.goi-local-nav button{flex:1 1 42%;padding:10px}}
+@media(prefers-reduced-motion:reduce){.goi-feature-picture img{transition:none}.goi-feature-picture:hover img{transform:none}}

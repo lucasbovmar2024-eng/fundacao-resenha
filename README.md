@@ -61,3 +61,6 @@ INC-077 / O elevador estava funcionando: primeira missão detalhada do Soldado C
 
 
 Depois do INC-077: ENT-CS-02 reúne as entrevistas individuais de Leme, Dobra, Rebite e Lastro, os mesmos quatro capturados, com prancha de identificação e cena da custódia. #inv-lha03 separa provas e relatos sobre um clipe anterior e a marca R-43; carga e fonte da gravação permanecem desconhecidas. A porta era de puxar (#cron-cot-cs-001) acompanha a recuperação e a manutenção em cinco capítulos, sem nova missão ou alta automática. 77 incidentes e 32 crônicas; a narrativa original de combate permanece como principal do INC-077.
+
+
+Grupos de Interesse / revisão visual: três ambientações em alta definição para Apagão, Frente e Culto, com emblemas e retratos preservados. Capas visuais, situação atual no início, navegação interna e recursos mais fáceis de consultar. Diagramas e explicações completas continuam expansíveis. Diretório distingue 3 grupos, 2 com confrontos documentados e 1 sob investigação preliminar. Histórico da Frente inclui INC-055/061/077 e investigação LHA-03. Sem novos fatos de história: permanecem 77 incidentes e 32 crônicas.
