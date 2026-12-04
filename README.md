@@ -64,3 +64,6 @@ Depois do INC-077: ENT-CS-02 reúne as entrevistas individuais de Leme, Dobra, R
 
 
 Grupos de Interesse / revisão visual: três ambientações em alta definição para Apagão, Frente e Culto, com emblemas e retratos preservados. Capas visuais, situação atual no início, navegação interna e recursos mais fáceis de consultar. Diagramas e explicações completas continuam expansíveis. Diretório distingue 3 grupos, 2 com confrontos documentados e 1 sob investigação preliminar. Histórico da Frente inclui INC-055/061/077 e investigação LHA-03. Sem novos fatos de história: permanecem 77 incidentes e 32 crônicas.
+
+
+GOI / imagens internas: retratos do general e deputado, drone/satélite, três objetos do Culto e dois kits agora em versões de maior definição, sem controles de visualizador gravados. A entrada de armamento usa uma composição de caixas fechadas para ilustrar acondicionamento, com nota explícita; o panorama continua mostrando o arsenal. Originais e diagramas preservados. Dez imagens complementares, sem alterar história ou inventário.
