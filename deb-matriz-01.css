@@ -12,4 +12,9 @@
 .deb-page .matriz-secret[open]>summary{border-bottom:1px solid var(--line)}
 .deb-page .matriz-secret-body{padding:24px}
 .deb-page .matriz-secret-body>h2:first-child{margin-top:0}
+.deb-page .matriz-sector h3{margin-top:0}
+.deb-page .matriz-sector .deb-visual{margin:16px 0 20px;padding:0;border:0}
+.deb-page .matriz-sector .deb-visual img{width:100%;height:auto;object-fit:contain}
+.deb-page .matriz-sector .deb-visual figcaption{padding:10px 0 0;font-size:.875rem}
+.deb-page .matriz-sector .matriz-sector-activity{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
 @media(max-width:600px){.deb-page .matriz-feature,.deb-page .matriz-secret>summary,.deb-page .matriz-secret-body{padding:18px}.deb-page .matriz-secret>summary strong{font-size:1.5rem}}

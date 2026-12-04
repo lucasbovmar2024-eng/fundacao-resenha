@@ -75,3 +75,5 @@ INC-078 / O herege não tinha alvará (#cron-cs-002): oito capítulos e três ar
 Daycaros / seção03 da ficha: seis capacidades observadas reunidas com fontes e limites conhecidos, separadas dos hábitos e características visuais. Nenhum poder ou acontecimento novo; permanecem78incidentes e34crônicas.
 
 AR-CS-078: filiação de Corte Seco ao culto compartimentada para Diretoria e superiores na lore. Fichas comuns e linha do tempo não revelam a identificação; relatório e crônica integrais disponíveis em leitura reservada. Bovas acessa por autoridade diretiva equivalente. Classificação narrativa, sem autenticação real do site público;78incidentes/34crônicas preservados.
+
+Matriz-01 / Setores e rotina: seis cenas em funcionamento, com paredes e arcos de carne e pele formando a arquitetura. Docas, custódia preparada, pesquisa/quarentena, alojamentos/assistência, suprimentos/manutenção e comando/tráfego recebem imagens ampliáveis e contexto da atividade. Equipamento humano instalado sobre a estrutura orgânica; núcleo secreto preservado. Sem novos eventos, capturas, personagens ou alteração da frota.
