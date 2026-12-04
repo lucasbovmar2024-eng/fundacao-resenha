@@ -110,7 +110,7 @@ function corteSecoDossier(){
 
  <h2>13 / Situação atual</h2>
  <p>Soldado cadastrado para intervenções terrestres com equipamento avançado. Treino, manutenção e disponibilidade do conjunto determinam sua escala. A origem dos componentes e a carreira anterior permanecem reservadas nesta ficha.</p>
- <p>O INC-077 registra sua primeira intervenção detalhada no arquivo. Após o retorno, permanece em acompanhamento pelo ferimento no flanco e fora da escala de campo até liberação. A armadura e a espada aguardam manutenção. Os incidentes anteriores conservam seus participantes e resultados.</p>
+ <p>O INC-077 registra sua primeira intervenção detalhada no arquivo. Após o retorno, ficou em acompanhamento pelo ferimento no flanco e fora da escala, com armadura e espada em manutenção. Semanas depois, a cicatrização e os reparos permitiram um ensaio restrito. Durante esse ensaio ocorreu o posterior INC-078: a agressão não autorizada a Daycaros terminou com perda do braço direito e novo afastamento integral. Os incidentes anteriores conservam seus participantes e resultados.</p>
  <p><a class="file-link" href="#soldados">Soldados da Fundação</a> · <a class="file-link" href="#ala-operacoes">Apoio operacional e planta</a> · <a class="file-link" href="#fundacao">Autoridade e departamentos</a></p><div class="document-end">FIM DA FICHA / CS-01 · UNIVERSO FICTÍCIO FUNDAÇÃO RESENHA</div></article>`;
 }
 
