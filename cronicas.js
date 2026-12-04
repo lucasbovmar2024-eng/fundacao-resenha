@@ -8,7 +8,7 @@ function chronicleLinkForIncident(incident){
  const story=chronicleByIncident[incident];
  const followups=chronicleRecords.filter(item=>item.relatedIncident===incident);
  const reconstruction=story?`<div class="chronicle-incident-link"><div class="eyebrow">LEITURA COMPLEMENTAR / CRÔNICAS</div><p>Este relatório possui uma reconstrução narrativa, com cenas e perspectivas dos envolvidos.</p><a class="file-link" href="#cron-${story.id}">LER CRÔNICA / ${chronicleEscape(story.title)} ↗</a></div>`:'';
- const laterStories=followups.map(item=>`<div class="chronicle-incident-link"><div class="eyebrow">ACOMPANHAMENTO POSTERIOR</div><a class="file-link" href="#cron-${item.id}">${chronicleEscape(item.title)} ↗</a><p>${chronicleEscape(item.summary)}</p></div>`).join('');
+ const laterStories=followups.map(item=>`<div class="chronicle-incident-link"><div class="eyebrow">${item.kind==='perspectiva'?'PERSPECTIVA ADVERSÁRIA / CRÔNICAS':'ACOMPANHAMENTO POSTERIOR'}</div><a class="file-link" href="#cron-${item.id}">${chronicleEscape(item.title)} ↗</a><p>${chronicleEscape(item.summary)}</p></div>`).join('');
  return reconstruction+laterStories;
 }
 
@@ -52,10 +52,11 @@ function chroniclePage(route){
  const story=chronicleRecords.find(item=>'cron-'+item.id===route);
  if(!story)return `${crumb('CRÔNICAS / INDISPONÍVEL')}<h1>Crônica não encontrada</h1><a href="#cronicas">Voltar ao arquivo narrativo</a>`;
  const reference=story.incident||story.relatedIncident;
+ const perspective=story.kind==='perspectiva';
  const everyday=story.kind==='cotidiano';
  const investigation=story.kind==='misterio';
- const referenceLabel=investigation?'INVESTIGAÇÃO ASSOCIADA':everyday?'HISTÓRICO ASSOCIADO':'RELATO BASE';
- const storyLabel=investigation?'CONTO DE MISTÉRIO':everyday?'CONTO DE COTIDIANO':'RECONSTRUÇÃO NARRATIVA';
+ const referenceLabel=perspective?'CONTEXTO HISTÓRICO':investigation?'INVESTIGAÇÃO ASSOCIADA':everyday?'HISTÓRICO ASSOCIADO':'RELATO BASE';
+ const storyLabel=perspective?'PERSPECTIVA ADVERSÁRIA':investigation?'CONTO DE MISTÉRIO':everyday?'CONTO DE COTIDIANO':'RECONSTRUÇÃO NARRATIVA';
  const dossierLinks=story.relatedLinks?.map(([id,label])=>`<a class="file-link" href="#${id}">${chronicleEscape(label)} ↗</a>`).join(' · ');
  const reportLink=reference?`<a class="file-link" href="#${reference.toLowerCase()}">CONSULTAR ${reference} ↗</a>`:'';
  const chapterList=story.chapters.map((chapter,index)=>`<section class="chronicle-chapter" id="cap-${story.id}-${index+1}"><div class="eyebrow">CAPÍTULO ${String(index+1).padStart(2,'0')} / ${story.chapters.length}</div><h2>${chronicleEscape(chapter.title)}</h2>${chapter.image?`<figure><img src="${chapter.image}" alt="${chronicleEscape(chapter.alt||chapter.title)}" loading="lazy" style="width:100%;height:auto"><figcaption>${chronicleEscape(chapter.caption||'Reconstrução ilustrativa fictícia.')}</figcaption></figure>`:''}${chapter.paras.map(paragraph=>`<p>${chronicleEscape(paragraph)}</p>`).join('')}</section>`).join('');

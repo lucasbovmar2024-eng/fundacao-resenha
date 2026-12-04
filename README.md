@@ -67,3 +67,5 @@ Grupos de Interesse / revisão visual: três ambientações em alta definição 
 
 
 GOI / imagens internas: retratos do general e deputado, drone/satélite, três objetos do Culto e dois kits agora em versões de maior definição, sem controles de visualizador gravados. A entrada de armamento usa uma composição de caixas fechadas para ilustrar acondicionamento, com nota explícita; o panorama continua mostrando o arsenal. Originais e diagramas preservados. Dez imagens complementares, sem alterar história ou inventário.
+
+Frente após o INC-077: A maleta não responde presente (#cron-fr-001), sete capítulos pela perspectiva dos fugitivos, com cobrança do acolhimento pelos quatro detidos e uma pista sobre R-43 mostrada apenas ao leitor. Não altera provas ou resultados do incidente. A Frente se opõe ao aprisionamento de SCPs; Augusto Naves Ferraz e o general do Exército Renato Vilar de Albuquerque constam como dirigentes conhecidos, conforme definição do autor. Autorizações específicas e hierarquia exata permanecem abertas. 77 incidentes e 33 crônicas; narrativa original de combate preservada.
