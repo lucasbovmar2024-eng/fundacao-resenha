@@ -85,3 +85,6 @@ Panorama da Fundação (#inicio, entrada padrão): situação documentada dos ca
 
 
 A entrega era no outro corredor (#cron-cot-br67-001 / COT-BR67-01): crônica de cotidiano em08capítulos, com JJJ,Grilo,Bovas,Joana,CameraMan,Argatha e equipes de logística/manutenção. Um plantão posterior ao INC078 e COS6767, sem fuga ou solução dos casos pendentes. Destaque no Panorama, índice de crônicas, referências nas fichas e trilha cronológica. Imagens existentes das alas, como ambientação.35crônicas/78incidentes.
+
+
+Resenha sem filtro: quatro contos cômicos de cotidiano, cinco capítulos cada, com capas novas: O padre comeu a garantia; A nutricionista pediu demissão por áudio; A senha estava no verso; Operação Apaga Essa Porra. Rotas #cron-zoeira-reboco/cardapio/verso/grilo, destaque no Panorama, referências nas fichas e linha do tempo.39crônicas/78incidentes. Sem novas fugas,poderes,soluções dos casos pendentes ou alterações de resultados anteriores.
