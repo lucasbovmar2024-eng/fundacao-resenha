@@ -1,0 +1,14 @@
+.kane-cosmic{margin:36px 0;padding-top:24px;border-top:1px solid var(--line);scroll-margin-top:20px;min-width:0}
+.kane-cosmic-status .button{margin-top:12px;white-space:normal}
+.kane-cosmic-intro{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:26px;align-items:start;margin:24px 0}
+.kane-cosmic .kane-cosmic-figure{margin:20px 0;border:1px solid var(--line);padding:8px;background:var(--paper)}
+.kane-cosmic-intro .kane-cosmic-figure{margin:0}
+.kane-cosmic-figure img{display:block;width:100%;height:auto;object-fit:contain;cursor:zoom-in}
+.kane-cosmic-intro img{max-height:720px}
+.kane-cosmic-figure figcaption{padding:12px 6px 4px;font-size:.875rem;line-height:1.6;color:var(--muted)}
+.kane-cosmic-intro h3:first-child{margin-top:0}
+.kane-cosmic h4{font-size:1.2rem;line-height:1.4;margin:0 0 12px}
+.kane-cosmic-scene{margin:24px 0;padding:20px;border:1px solid var(--line)}
+.kane-cosmic-scene .kane-cosmic-figure{border:0;padding:0}
+.kane-cosmic-scene p:last-child{margin-bottom:0}
+@media(max-width:760px){.kane-cosmic-intro{grid-template-columns:1fr}.kane-cosmic-scene{padding:14px}.kane-cosmic-intro img{max-height:640px}}
