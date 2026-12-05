@@ -88,3 +88,6 @@ A entrega era no outro corredor (#cron-cot-br67-001 / COT-BR67-01): crônica de 
 
 
 Resenha sem filtro: quatro contos cômicos de cotidiano, cinco capítulos cada, com capas novas: O padre comeu a garantia; A nutricionista pediu demissão por áudio; A senha estava no verso; Operação Apaga Essa Porra. Rotas #cron-zoeira-reboco/cardapio/verso/grilo, destaque no Panorama, referências nas fichas e linha do tempo.39crônicas/78incidentes. Sem novas fugas,poderes,soluções dos casos pendentes ou alterações de resultados anteriores.
+
+
+Leitura por arcos (#arcos): Ilha,AlaX,Frente eBanquete,26etapas com fontes deapoio e navegaçãoanterior/próxima. #arco-ala-x é guia; #arco-x mantém páginaoriginal. Relações documentadas (#relacoes) reúne31vínculos comfontes e filtros, tambémnasfichas envolvidas, preservando anexosreservados. Panorama/sidebar/menuatualizados. Sem novos registros ou imagens:39crônicas/78incidentes.
