@@ -82,3 +82,6 @@ SCP-6767 / COS-6767: forma verdadeira de Kanekomus e alimentação em escala de 
 
 
 Panorama da Fundação (#inicio, entrada padrão): situação documentada dos casos, consequências e áreas interditadas, destaque para a revisão cósmica do6767 e caminhos para continuar a leitura. #situacao reúne nove sínteses com fontes, limites e filtros; #arquivo preserva catálogo e busca. Resumos revistos para afastamento atual de CorteSeco, comando conhecido da Frente e contagem de12fichas de pessoal/presenças. Não acrescenta ocorrências:78incidentes/34crônicas.
+
+
+A entrega era no outro corredor (#cron-cot-br67-001 / COT-BR67-01): crônica de cotidiano em08capítulos, com JJJ,Grilo,Bovas,Joana,CameraMan,Argatha e equipes de logística/manutenção. Um plantão posterior ao INC078 e COS6767, sem fuga ou solução dos casos pendentes. Destaque no Panorama, índice de crônicas, referências nas fichas e trilha cronológica. Imagens existentes das alas, como ambientação.35crônicas/78incidentes.
