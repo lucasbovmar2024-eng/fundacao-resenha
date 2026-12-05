@@ -114,12 +114,12 @@ function corteSecoDossier(){
  <p><a class="file-link" href="#soldados">Soldados da Fundação</a> · <a class="file-link" href="#ala-operacoes">Apoio operacional e planta</a> · <a class="file-link" href="#fundacao">Autoridade e departamentos</a></p><div class="document-end">FIM DA FICHA / CS-01 · UNIVERSO FICTÍCIO FUNDAÇÃO RESENHA</div></article>`;
 }
 
-function corteSecoRelated(){return `<section class="entity-conduct"><h2>Intervenção terrestre / Soldado Corte Seco</h2><p>O novo soldado dispõe de armadura robótica, leitura preditiva de movimentos e mobilidade assistida. Pode apoiar uma missão autorizada, com comando e limites próprios. Não participou dos registros anteriores desta ficha.</p><p><a class="file-link" href="#soldado-corte-seco">Equipamento, função e protocolo CS-01</a></p></section>`;}
+function corteSecoRelated(){return `<section class="entity-conduct"><h2>Intervenção terrestre / Soldado Corte Seco</h2><p>O cadastro descreve armadura robótica, leitura preditiva de movimentos e mobilidade assistida. Após o INC-078, Corte Seco permanece internado e fora de serviço, sem braço direito; armadura e lâmina estão retidas para perícia. As capacidades do equipamento não indicam disponibilidade atual para uma missão. Não participou dos registros anteriores desta ficha.</p><p><a class="file-link" href="#soldado-corte-seco">Equipamento, função e protocolo CS-01</a></p></section>`;}
 const corteSecoGriloBase=griloDossier;
 griloDossier=function(){return corteSecoGriloBase().replace('<div class="document-end">',corteSecoRelated()+'<div class="document-end">');};
 const corteSecoArgathaBase=argatha;
 argatha=function(){return corteSecoArgathaBase().replace('<div class="document-end">',corteSecoRelated()+'<div class="document-end">');};
-installationRosterGroups[1].entries.push({name:'Soldado Corte Seco',role:'Intervenção terrestre / armadura robótica, mobilidade e corte físico',route:'soldado-corte-seco',wing:'operacoes',image:'agente-corte-seco.webp'});
+installationRosterGroups[1].entries.push({name:'Soldado Corte Seco',role:'Intervenção terrestre / fora de serviço após o INC-078; retrato anterior à amputação',route:'soldado-corte-seco',wing:'operacoes',image:'agente-corte-seco.webp'});
 const corteSecoOperationsWing=installationWings.find(wing=>wing.id==='operacoes');
 corteSecoOperationsWing.people.push(['soldado-corte-seco','Corte Seco / intervenção tecnológica']);
 corteSecoOperationsWing.links.push(['soldado-corte-seco','Corte Seco / equipamento e protocolo CS-01']);
