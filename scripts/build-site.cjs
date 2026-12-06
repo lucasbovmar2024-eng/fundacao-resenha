@@ -15,7 +15,7 @@ try{
  const p=await browser.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
  await p.route('**/*',route=>['image','font','media'].includes(route.request().resourceType())?route.abort():route.continue());
  await p.goto(`http://127.0.0.1:${port}/arquivo-fonte.html#inicio`);await p.waitForFunction(()=>typeof render==='function'&&document.querySelector('.site-start'));
- const seed=await p.evaluate(()=>({arcs:readingArcs,timeline:timelineThreads.map(x=>({people:x.people,groups:x.groups})),brainrots,bindings:[bindIncidentDirectory,bindChronicleDirectory,bindChroniclePage,bindTimeline,bindInstallationDirectory,bindGoiResourceShortcuts].map(f=>f.toString()),routes:[...new Set(['inicio','arquivo','doutores','agentes','soldados','visitantes','ftms','suporte','extraplanetar','resenhinhos-armadura','resenhinhos-armas','mtf-10-armas','scp-666','scp-8080','scp-6767','scp-1999','scp-7777','scp-0404','pessoal','fundacao','cronicas','incidentes','contencao','primeiros-contatos','linha-do-tempo','gois','pesquisa','instalacao','arcos','relacoes',...debRoutes,...axRoutes,...islandRoutes,...readingArcRoutes,...incidentReports.map(x=>x.id.toLowerCase()),...chronicleRecords.map(x=>'cron-'+x.id),...installationWings.map(x=>'ala-'+x.id),...firstContactRecords.map(x=>'pc-'+x.id)])]}));
+ const seed=await p.evaluate(()=>({arcs:readingArcs,visit:firstVisitSteps,timeline:timelineThreads.map(x=>({people:x.people,groups:x.groups})),brainrots,bindings:[bindIncidentDirectory,bindChronicleDirectory,bindChroniclePage,bindTimeline,bindInstallationDirectory,bindGoiResourceShortcuts].map(f=>f.toString()),routes:[...new Set(['inicio','primeira-visita','plantao','historias','glossario','arquivo','doutores','agentes','soldados','visitantes','ftms','suporte','extraplanetar','resenhinhos-armadura','resenhinhos-armas','mtf-10-armas','scp-666','scp-8080','scp-6767','scp-1999','scp-7777','scp-0404','pessoal','fundacao','cronicas','incidentes','contencao','primeiros-contatos','linha-do-tempo','gois','pesquisa','instalacao','arcos','relacoes',...debRoutes,...axRoutes,...islandRoutes,...readingArcRoutes,...incidentReports.map(x=>x.id.toLowerCase()),...chronicleRecords.map(x=>'cron-'+x.id),...installationWings.map(x=>'ala-'+x.id),...firstContactRecords.map(x=>'pc-'+x.id)])]}));
  const bindings=`/* Gerado das funções de interface nas fontes de autoria. */\nlet timelineThreads=[];\n${seed.bindings.join('\n')}\nwindow.siteBindPage=function(data){timelineThreads=data.timeline||[];if(document.getElementById('incident-search'))bindIncidentDirectory();if(document.querySelector('[data-chronicle-topic]'))bindChronicleDirectory();if(document.querySelector('[data-chronicle-chapter]'))bindChroniclePage();if(document.getElementById('timeline-person'))bindTimeline();if(document.getElementById('installation-staff-search'))bindInstallationDirectory();bindGoiResourceShortcuts();};`;
  write('site-bindings.js',bindings);
  const revision=hash(read('arquivo-fonte.html')+fs.readdirSync(root).filter(x=>/\.(js|css)$/.test(x)).sort().map(read).join('')+read('scripts/build-site.cjs')+JSON.stringify(images)+JSON.stringify(dimensions));
@@ -34,7 +34,7 @@ try{
    if(aliases[route])anchor=aliases[route];else if(route.startsWith('scp-199-'))anchor='trio-'+route.slice(-1);else if(route.startsWith('equipamentos-'))anchor='recursos-goi-'+route.slice(13);else if(document.getElementById(route))anchor=route;
    const summary=(host.querySelector('[data-entry-hook],.intro,.chronicle-lead')?.textContent||'').replace(/\s+/g,' ').trim().slice(0,180);
    const extras={};if(route==='dr-bovas')extras.brainrots=brainrots;if(route==='linha-do-tempo')extras.timeline=timelineThreads.map(x=>({people:x.people,groups:x.groups}));if(route==='demiurgo'){dm01Readable=true;extras.readable=demiurgePage();dm01Readable=false;}
-   return{html:host.innerHTML,title,summary,links,anchor,extras,isArchive:!!host.querySelector('#search'),nav:document.querySelector('[data-nav].active')?.dataset.nav||'arquivo',images:[...host.querySelectorAll('img[src]')].map(x=>x.getAttribute('src'))};
+   return{html:host.innerHTML,title,summary,links,anchor,extras,isArchive:!!host.querySelector('#search'),nav:document.querySelector('[data-nav].active')?.dataset.nav||'',images:[...host.querySelectorAll('img[src]')].map(x=>x.getAttribute('src'))};
   },route);
   if(result.isArchive&&route!=='arquivo')continue;
   if(/Registro indisponível|Crônica não encontrada|Registro não encontrado/.test(result.title))throw Error('Rota inválida: '+route);
@@ -46,8 +46,15 @@ try{
  }
  if(errors.length)throw Error(errors.join('\n'));if(!home||Object.keys(routes).length<200)throw Error('Compilação incompleta');
  const uniqueRecords=records.filter((x,i)=>records.findIndex(y=>y.type===x.type&&y.title===x.title)===i);
- write('site-manifest.json',JSON.stringify({revision,routes,arcs:seed.arcs},null,0));write('search-index.json',JSON.stringify(uniqueRecords));
- const used=new Set(Object.values(routes).map(x=>path.basename(x.file)));for(const name of fs.readdirSync(path.join(root,'pages')))if(/^[a-f0-9]{16}\.json$/.test(name)&&!used.has(name))fs.unlinkSync(path.join(root,'pages',name));
+ write('site-manifest.json',JSON.stringify({revision,routes,arcs:seed.arcs,visit:seed.visit},null,0));write('search-index.json',JSON.stringify(uniqueRecords));
+ const used=new Set(Object.values(routes).map(x=>path.basename(x.file)));let compatibilityPages=0;
+ // Preserva a geração pública anterior para leitores com manifesto em memória/cache.
+ const previousResponse=await fetch('https://lucasbovmar2024-eng.github.io/fundacao-resenha/site-manifest.json?compat='+revision,{signal:AbortSignal.timeout(20000)});
+ if(previousResponse.ok){
+  const previous=await previousResponse.json(),files=[...new Set(Object.values(previous.routes||{}).map(x=>x.file))].filter(file=>/^pages\/[a-f0-9]{16}\.json$/.test(file)&&!used.has(path.basename(file)));let nextFile=0;
+  await Promise.all(Array.from({length:4},async()=>{while(nextFile<files.length){const file=files[nextFile++];let body=fs.existsSync(path.join(root,file))?read(file):null;if(!body||hash(body)!==path.basename(file,'.json')){const response=await fetch('https://lucasbovmar2024-eng.github.io/fundacao-resenha/'+file,{signal:AbortSignal.timeout(20000)});if(!response.ok)throw Error('Página anterior indisponível: '+file);body=await response.text();}if(hash(body)!==path.basename(file,'.json')||typeof JSON.parse(body).html!=='string')throw Error('Página anterior inválida: '+file);write(file,body);used.add(path.basename(file));compatibilityPages++;}}));
+ }else if(previousResponse.status!==404)throw Error('Manifesto anterior indisponível: '+previousResponse.status);
+ for(const name of fs.readdirSync(path.join(root,'pages')))if(/^[a-f0-9]{16}\.json$/.test(name)&&!used.has(name))fs.unlinkSync(path.join(root,'pages',name));
  let shell=read('arquivo-fonte.html').replace(/<script(?: defer)? src="[^"]+"><\/script>/g,'').replace('<link rel="stylesheet" href="site.css?v=1">','');
  shell=shell.replace(/<main id="content"[^>]*>[\s\S]*?<\/main>/,`<main id="content" tabindex="-1">${home}</main>`);
  if(!shell.includes(home))throw Error('Conteúdo inicial não inserido');
@@ -68,6 +75,6 @@ try{
  for(const name of fs.readdirSync(root).filter(x=>/\.(png|webp|jpg)$/.test(x)))fs.copyFileSync(path.join(root,name),path.join(out,name));
  for(const folder of ['pages','assets/optimized'])fs.cpSync(path.join(root,folder),path.join(out,folder),{recursive:true});
  fs.writeFileSync(path.join(out,'.nojekyll'),'');
- const report={revision,routes:Object.keys(routes).length,searchRecords:uniqueRecords.length,sourceScripts:(read('arquivo-fonte.html').match(/<script(?: defer)? src=/g)||[]).length,initialScripts:3,images:{count:Object.keys(images).length,before:Object.values(images).reduce((a,x)=>a+x.before,0),after:Object.values(images).reduce((a,x)=>a+x.after,0)},errors};write('build-report.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report));
+ const report={revision,routes:Object.keys(routes).length,compatibilityPages,searchRecords:uniqueRecords.length,sourceScripts:(read('arquivo-fonte.html').match(/<script(?: defer)? src=/g)||[]).length,initialScripts:3,images:{count:Object.keys(images).length,before:Object.values(images).reduce((a,x)=>a+x.before,0),after:Object.values(images).reduce((a,x)=>a+x.after,0)},errors};write('build-report.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report));
 }finally{await browser.close();server.close();}
 })().catch(e=>{console.error(e);server.close();process.exit(1)});

@@ -830,7 +830,7 @@ O usuário quer histórias conectadas. Ao adicionar SCPs, doutores, funcionário
 ## Abertura leve, páginas sob demanda e navegação / dezembro
 
 - Fontes autorais continuam nos mesmos JS. `arquivo-fonte.html` substitui o antigo index como entrada de edição, com scripts defer em ordem. `index.html` é GERADO: não acrescentar bundles de personagens nele. Estrutura comum/contadores devem ser atualizados em arquivo-fonte.html; dados permanecem nas fontes.
-- Build: Python/Pillow gera cópias WebP dos59PNGs e dimensões; Node/Playwright renderiza as fontes, relações e adendos em páginas independentes. Workflow pages.yml compila e publica _site/. Consultar LEIA-ME-PUBLICACAO.md. Pacote público mantém festa-01.html e sua experiência própria.
+- Build: Python/Pillow gera cópias WebP dos59PNGs e dimensões; Node/Playwright renderiza as fontes, relações e adendos em páginas independentes. Workflow pages.yml compila e publica _site/. Consultar LEIA-ME-PUBLICACAO.md. Pacote público mantém festa.html e sua experiência própria.
 - Entrada pública carrega apenas theme/lightbox/site com defer; panorama pronto. Manifesto e página JSON sob demanda; filtros e capítulos vêm de funções originais extraídas no build. Busca global de títulos/números/resumos carrega índice ao uso; exclui AR-CS078 e conversas mentais4824. Não criar vazamento de anexos reservados em busca ou cartões.
 - Comece pela resenha orienta por Salsicha, conto do padre e arcos. Ganchos curtos em site-editorial.js refletem capacidades existentes; Nex e Salsicha já os possuíam. Nenhuma crônica ou evento reescrito. Permanecem78incidentes/40crônicas.
 - Terminal recolhível até850px, busca por teclado, botãoTopo, tabelas com rolagem e temas preservados. Imagens com dimensões evitam deslocamento da leitura. OG geral/compartilhar.jpg e favicon.svg. Testes em390/768/1440px são em navegador, sem alegar aparelho físico.
@@ -839,3 +839,13 @@ O usuário quer histórias conectadas. Ao adicionar SCPs, doutores, funcionário
 ## Correção de compatibilidade de imagens
 
 - A otimização não autoriza retirar da hospedagem os PNGs nem os scripts legados. Páginas em cache podem referenciar as URLs originais. Publicar os arquivos não implica carregá-los na abertura nova. O build e a verificação permanente agora exigem todos os PNGs/JS de origem disponíveis, além dos WebPs e páginas novos.
+
+## Primeira visita, Plantão e quatro áreas de navegação
+
+- Autor aprovou reorganização da entrada, sem cortar conteúdo. #inicio é apresentação com quatro passos opcionais: #primeira-visita, #scp-0842, #cron-zoeira-reboco, #arcos. Contexto ?visita=1..4 dá anterior/próxima/saída no topo e no fim. Sem trava, cadastro ou progresso persistente. Livre exploração continua acessível.
+- O panorama anterior permanece inteiro em #plantao, com título Plantão da Fundação; #situacao continua como antes. A abertura não revela ferimentos, desaparecimentos ou pendências. #historias explica funções de ficha/incidente/crônica e organiza acessos a arcos, contos, relatórios, tempo, relações e lendas.
+- #glossario explica13termos de consulta, sem novos poderes, fatos ou revelações reservadas. Classe e postura continuam separadas. Matriz descrita só como base; origem dos poderesX e filiaçãoCS não aparecem.
+- Navegação principal tem4áreas: Arquivo, Pessoal, Histórias, Instalação. Sidebar tem as mesmas4áreas expansíveis e utilidades PrimeiraVisita/Glossário; busca global e recolhimento mobile preservados. Todas as rotas antigas e todos os PNG/JS originais devem continuar publicados.
+- entrada-guiada.js/css compõem orientação; fontes em arquivo-fonte.html, build gera index/páginas. Manifesto leva passos visit. App tem fallback de funções novas para leitores com HTML antigo em cache. Conteúdo canônico/78incidentes/40crônicas e recursos de imagem permanecem.
+
+- Compatibilidade de páginas: build preserva os JSONs referenciados pelo manifesto público anterior, com validação do hash, além dos arquivos novos. Cliente atualiza o manifesto e tenta novamente se um JSON antigo retornar404. Não eliminar URLs usadas por leitores em cache.

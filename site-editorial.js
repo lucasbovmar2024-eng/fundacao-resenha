@@ -21,7 +21,8 @@ const siteHooks={
 };
 function editorialEnhance(page){
  const host=document.getElementById('content');
- if(page==='inicio'&&!host.querySelector('.site-start')){
+ if(typeof entryAfterRender==='function')entryAfterRender(page);
+ if(page==='inicio'&&typeof firstVisitHome!=='function'&&!host.querySelector('.site-start')){
   const first=host.querySelector('.panorama-counts');
   first?.insertAdjacentHTML('afterend',`<section class="site-start"><div class="eyebrow">PRIMEIRA VISITA?</div><h2>Comece pela resenha</h2><p>Uma ficha curta para conhecer o absurdo, um conto para conhecer o pessoal e um percurso para acompanhar os casos.</p><div class="site-start-links"><a href="#scp-0842"><b>01 / Conheça o Homem da Salsicha</b><span>Os ingredientes fazem parte da explicação. Infelizmente.</span></a><a href="#cron-zoeira-reboco"><b>02 / O padre comeu a garantia</b><span>Um dia de manutenção que virou degustação.</span></a><a href="#arcos"><b>03 / Escolha uma história para seguir</b><span>Leia os acontecimentos em sequência, com os documentos de apoio.</span></a></div></section>`);
  }

@@ -7,12 +7,12 @@
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const reduced=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
  let manifestPromise,manifestData,indexPromise,bindingsPromise,current='inicio',sequence=0,currentData={},searchSequence=0;
- async function json(url){const res=await fetch(url);if(!res.ok)throw Error('Não foi possível carregar o arquivo.');return res.json();}
- function manifest(){return manifestPromise||(manifestPromise=json('site-manifest.json?v='+state.revision).then(data=>{manifestData=data;return data}).catch(e=>{manifestPromise=null;throw e}));}
+ async function json(url){const res=await fetch(url);if(!res.ok){const error=Error('Não foi possível carregar o arquivo.');error.status=res.status;throw error}return res.json();}
+ function manifest(fresh=false){if(fresh)manifestPromise=null;return manifestPromise||(manifestPromise=json('site-manifest.json?v='+(fresh?Date.now():state.revision)).then(data=>{manifestData=data;return data}).catch(e=>{manifestPromise=null;throw e}));}
  function index(){return indexPromise||(indexPromise=json('search-index.json?v='+state.revision).catch(e=>{indexPromise=null;throw e}));}
  function bindings(){return bindingsPromise||(bindingsPromise=new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='site-bindings.js?v='+state.revision;script.onload=resolve;script.onerror=()=>{script.remove();bindingsPromise=null;reject(Error('A interface não carregou. Tente novamente.'))};document.head.append(script)}));}
  function moveTo(id,focus=false){const el=document.getElementById(id);if(!el)return false;const detail=el.closest('details');if(detail)detail.open=true;if(el.tagName==='DETAILS')el.open=true;el.scrollIntoView({behavior:reduced()?'instant':'smooth',block:'start'});if(focus){el.setAttribute('tabindex','-1');el.focus({preventScroll:true})}return true;}
- function markNav(nav){document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('active',a.dataset.nav===nav));}
+ function markNav(nav){document.querySelectorAll('[data-nav]').forEach(a=>{const active=a.dataset.nav===nav;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});document.querySelectorAll('[data-nav-group]').forEach(group=>group.open=group.dataset.navGroup===nav);}
  function closeDirectory(){const button=document.querySelector('.directory-toggle');button.setAttribute('aria-expanded','false');document.getElementById('site-directory').classList.remove('directory-open');}
  function tables(){content.querySelectorAll('table').forEach(table=>{if(table.parentElement.classList.contains('table-scroll'))return;const wrap=document.createElement('div');wrap.className='table-scroll';wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label','Tabela; role para os lados quando necessário');table.before(wrap);wrap.append(table);if(table.rows[0]?.cells.length>=4)table.classList.add('wide-table')});}
  function connections(){const select=document.getElementById('connection-person');if(!select)return;const type=document.querySelector('[data-connection-type][aria-pressed="true"]')?.dataset.connectionType||'todos';let count=0;content.querySelectorAll('[data-connection]').forEach(card=>{card.hidden=Boolean((select.value&&!card.dataset.people.split(' ').includes(select.value))||(type!=='todos'&&card.dataset.type!==type));if(!card.hidden)count++});document.getElementById('connection-count').textContent=count+(count===1?' relação encontrada':' relações encontradas');document.getElementById('connection-empty').hidden=count>0;}
@@ -24,19 +24,27 @@
   const html=`<section class="reading-context" aria-label="Leitura do arco ${esc(arc.name)}"><div class="reading-step-label">${esc(arc.name)} · ETAPA ${i+1} / ${arc.steps.length}${support?' · DOCUMENTO DE APOIO':''}</div><p>${esc(step.title)}</p><div class="reading-context-actions">${i?link(arc.steps[i-1].route,'Leitura anterior',i-1):'<span>Começo do percurso</span>'}${support?link(step.route,'Voltar à leitura principal',i):''}${link('arco-'+arc.id,'Ver o percurso completo')}${i<arc.steps.length-1?link(arc.steps[i+1].route,'Próxima leitura: '+arc.steps[i+1].title,i+1):link('arcos','Escolher outro arco')}</div></section>`;
   const host=(route.startsWith('cela-')&&document.getElementById(route))||content;host.insertAdjacentHTML('afterbegin',html);host.insertAdjacentHTML('beforeend',html);
  }
+ function firstVisitContext(data,route){
+  const steps=data.visit||[],params=new URLSearchParams(location.search),raw=params.get('visita');let i=raw?Number(raw)-1:route==='primeira-visita'?0:-1;
+  if(!Number.isInteger(i)||i<0||i>=steps.length||steps[i].route!==route)return;
+  function link(index,label,attrs=''){const url=new URL(location.href);url.searchParams.delete('arco');url.searchParams.delete('etapa');url.searchParams.delete('vinculo');url.searchParams.set('visita',String(index+1));url.hash=steps[index].route;return `<a ${attrs} href="${esc(url.search+url.hash)}">${esc(label)}</a>`}
+  const exit=new URL(location.href);exit.searchParams.delete('visita');exit.searchParams.delete('arco');exit.searchParams.delete('etapa');exit.hash='arquivo';
+  const html=`<section class="first-visit-context" aria-label="Percurso de primeira visita"><div class="first-visit-progress">PRIMEIRA VISITA · ETAPA ${i+1} / ${steps.length}</div><p>${esc(steps[i].title)}</p><div class="welcome-actions">${i?link(i-1,'← Leitura anterior'):'<span>Começo do percurso</span>'}${i<steps.length-1?link(i+1,'Próxima leitura: '+steps[i+1].title+' →','data-visit-next'):'<span>Escolha um percurso nesta página para continuar.</span>'}<a data-visit-exit href="${esc(exit.pathname+exit.search+exit.hash)}">${i===steps.length-1?'Concluir e explorar livremente':'Sair para o arquivo livre'} ↗</a></div></section>`;
+  content.insertAdjacentHTML('afterbegin',html);content.insertAdjacentHTML('beforeend',html);
+ }
  async function navigate({focus=false,scroll=true}={}){
   const route=location.hash.slice(1)||'inicio',ticket=++sequence;pageStatus.textContent='';
   if(route==='inicio'){content.innerHTML=home;content.dataset.pageRoute=route;current=route;currentData={};markNav('inicio');document.title=state.title;content.removeAttribute('aria-busy');tables();if(scroll)window.scrollTo(0,0);if(focus)content.focus({preventScroll:true});return;}
   content.setAttribute('aria-busy','true');pageStatus.textContent='Abrindo arquivo…';
   try{
-   const data=await manifest(),entry=data.routes[route];if(ticket!==sequence)return;
+   let data=await manifest(),entry=data.routes[route];if(ticket!==sequence)return;
    if(!entry){content.innerHTML='<h1>Arquivo não encontrado</h1><p>Confira o endereço ou use a busca no diretório.</p><a href="#inicio">Voltar ao panorama</a>';document.title='Arquivo não encontrado — Fundação Resenha';return;}
-   let page=cache.get(entry.file);if(!page){page=await json(entry.file);if(cache.size>=12)cache.delete(cache.keys().next().value);cache.set(entry.file,page)}
+   let page=cache.get(entry.file);if(!page){try{page=await json(entry.file)}catch(error){if(error.status!==404)throw error;data=await manifest(true);entry=data.routes[route];if(!entry)throw error;page=await json(entry.file)}if(cache.size>=12)cache.delete(cache.keys().next().value);cache.set(entry.file,page)}
    if(ticket!==sequence)return;
    const interactive=/data-chronicle-chapter|data-chronicle-topic|id="(?:incident-search|timeline-person|installation-staff-search)"|data-goi-scroll/.test(page.html);
    if(interactive)await bindings();if(ticket!==sequence)return;
    content.innerHTML=page.html;content.dataset.pageRoute=route;current=route;currentData=page;markNav(page.nav);document.title=page.title+' — Fundação Resenha';
-   if(interactive)window.siteBindPage(page);arcContext(data,route);tables();
+   if(interactive)window.siteBindPage(page);firstVisitContext(data,route);arcContext(data,route);tables();
    const person=document.getElementById('connection-person'),value=new URLSearchParams(location.search).get('vinculo');if(person&&value&&[...person.options].some(x=>x.value===value))person.value=value;connections();
    if(scroll){if(page.anchor&&document.getElementById(page.anchor)){moveTo(page.anchor)}else window.scrollTo(0,0)}
    if(focus)content.focus({preventScroll:true});
