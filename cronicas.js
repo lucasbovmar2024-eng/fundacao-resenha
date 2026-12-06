@@ -8,7 +8,7 @@ function chronicleLinkForIncident(incident){
  const story=chronicleByIncident[incident];
  const followups=chronicleRecords.filter(item=>item.relatedIncident===incident);
  const reconstruction=story?`<div class="chronicle-incident-link"><div class="eyebrow">LEITURA COMPLEMENTAR / CRÔNICAS</div><p>Este relatório possui uma reconstrução narrativa, com cenas e perspectivas dos envolvidos.</p><a class="file-link" href="#cron-${story.id}">LER CRÔNICA / ${chronicleEscape(story.title)} ↗</a></div>`:'';
- const laterStories=followups.map(item=>`<div class="chronicle-incident-link"><div class="eyebrow">${item.kind==='perspectiva'?'PERSPECTIVA ADVERSÁRIA / CRÔNICAS':'ACOMPANHAMENTO POSTERIOR'}</div><a class="file-link" href="#cron-${item.id}">${chronicleEscape(item.title)} ↗</a><p>${chronicleEscape(item.summary)}</p></div>`).join('');
+ const laterStories=followups.map(item=>`<div class="chronicle-incident-link"><div class="eyebrow">${item.historicalPerspective?'OUTRO OLHAR SOBRE O INCIDENTE':item.kind==='perspectiva'?'PERSPECTIVA ADVERSÁRIA / CRÔNICAS':'ACOMPANHAMENTO POSTERIOR'}</div><a class="file-link" href="#cron-${item.id}">${chronicleEscape(item.title)} ↗</a><p>${chronicleEscape(item.summary)}</p></div>`).join('');
  return reconstruction+laterStories;
 }
 
