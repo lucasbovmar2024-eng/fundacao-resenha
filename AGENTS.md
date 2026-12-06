@@ -834,4 +834,8 @@ O usuário quer histórias conectadas. Ao adicionar SCPs, doutores, funcionário
 - Entrada pública carrega apenas theme/lightbox/site com defer; panorama pronto. Manifesto e página JSON sob demanda; filtros e capítulos vêm de funções originais extraídas no build. Busca global de títulos/números/resumos carrega índice ao uso; exclui AR-CS078 e conversas mentais4824. Não criar vazamento de anexos reservados em busca ou cartões.
 - Comece pela resenha orienta por Salsicha, conto do padre e arcos. Ganchos curtos em site-editorial.js refletem capacidades existentes; Nex e Salsicha já os possuíam. Nenhuma crônica ou evento reescrito. Permanecem78incidentes/40crônicas.
 - Terminal recolhível até850px, busca por teclado, botãoTopo, tabelas com rolagem e temas preservados. Imagens com dimensões evitam deslocamento da leitura. OG geral/compartilhar.jpg e favicon.svg. Testes em390/768/1440px são em navegador, sem alegar aparelho físico.
-- Originais PNG ficam no Git para autoria; saída pública usa cópias otimizadas. Não substituir as pranchas SVG nem aplicar filtros de cor. Novas referências de imagens devem entrar no build e manter qualidade de legendas.
+- Originais PNG ficam no Git para autoria; saída pública usa cópias otimizadas nas páginas novas, mas DEVE preservar as URLs dos PNGs e JS antigos para páginas em cache. Não substituir as pranchas SVG nem aplicar filtros de cor. Novas referências de imagens devem entrar no build e manter qualidade de legendas.
+
+## Correção de compatibilidade de imagens
+
+- A otimização não autoriza retirar da hospedagem os PNGs nem os scripts legados. Páginas em cache podem referenciar as URLs originais. Publicar os arquivos não implica carregá-los na abertura nova. O build e a verificação permanente agora exigem todos os PNGs/JS de origem disponíveis, além dos WebPs e páginas novos.

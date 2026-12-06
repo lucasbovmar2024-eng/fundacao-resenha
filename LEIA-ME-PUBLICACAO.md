@@ -16,7 +16,7 @@ Os dossiês, relatos, crônicas e suas relações continuam nos arquivos JavaScr
 - `pages/*.json` contém uma página por arquivo, com nomes derivados do conteúdo. O navegador busca somente a página aberta e mantém até doze em memória.
 - `site-manifest.json` preserva as rotas e a leitura por arcos. `search-index.json` contém títulos, números e resumos curtos, carregados quando a busca é usada. Não inclui os anexos reservados de Corte Seco nem as conversas mentais privadas do SCP-4824.
 - `site-bindings.js` é gerado a partir das funções de filtros e capítulos nas fontes. `site.js` mantém a navegação e as demais interações leves.
-- Os PNGs originais permanecem no repositório. `assets/optimized/` contém as cópias WebP de leitura, e a compilação troca suas referências. As plantas recebem qualidade e resolução maiores que as fotografias. A distribuição pública não inclui os PNGs substituídos.
+- Os PNGs originais e os scripts antigos continuam disponíveis nos seus endereços públicos para compatibilidade com páginas em cache. `assets/optimized/` contém as cópias WebP de leitura, e a compilação troca as referências das páginas novas. As plantas recebem qualidade e resolução maiores que as fotografias. Disponibilizar os originais não os faz baixar na abertura nova.
 - Imagens recebem dimensões conhecidas para reservar espaço antes do carregamento. A ampliação e as plantas SVG continuam disponíveis.
 - `compartilhar.jpg` e `favicon.svg` são os recursos de identidade. A prévia social é geral: serviços de compartilhamento normalmente não distinguem rotas após `#`.
 

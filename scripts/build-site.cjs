@@ -58,13 +58,14 @@ try{
  if(!shell.includes('global-search-form'))throw Error('Terminal lateral não encontrado');
  shell=shell.replace('</body>',`<button type="button" id="back-to-top" hidden aria-label="Voltar ao topo">↑ <span>Topo</span></button><div id="page-status" class="page-status" role="status" aria-live="polite"></div><script id="site-state" type="application/json">${JSON.stringify({revision,title:'Fundação Resenha — Arquivo Restrito'})}</script><script defer src="theme.js?v=14"></script><script defer src="lightbox.js?v=2"></script><script defer src="site.js?v=${revision}"></script></body>`);
  shell=optimize(shell);write('index.html',shell);
- // Pacote público: não inclui o ambiente de autoria, os PNGs substituídos ou os dados JS completos.
+ // Mantém URLs antigas disponíveis: páginas e scripts em cache ainda podem usá-las.
  const out=path.resolve(root,'_site');if(path.dirname(out)!==root||path.basename(out)!=='_site')throw Error('Destino público fora do projeto');fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});
  for(const name of fs.readdirSync(root)){
-  if((/\.(?:html|css|svg)$/.test(name)&&name!=='arquivo-fonte.html')||['site.js','theme.js','lightbox.js','festa-experiencia.js','site-bindings.js','site-manifest.json','search-index.json'].includes(name))fs.writeFileSync(path.join(out,name),optimize(read(name)));
+  if((/\.(?:html|css|svg)$/.test(name)&&name!=='arquivo-fonte.html')||['site-manifest.json','search-index.json'].includes(name))fs.writeFileSync(path.join(out,name),optimize(read(name)));
+  if(name.endsWith('.js'))fs.copyFileSync(path.join(root,name),path.join(out,name));
  }
  // Copiar binários como bytes (os textos acima são regravados abaixo quando necessário).
- for(const name of fs.readdirSync(root).filter(x=>/\.(webp|jpg)$/.test(x)))fs.copyFileSync(path.join(root,name),path.join(out,name));
+ for(const name of fs.readdirSync(root).filter(x=>/\.(png|webp|jpg)$/.test(x)))fs.copyFileSync(path.join(root,name),path.join(out,name));
  for(const folder of ['pages','assets/optimized'])fs.cpSync(path.join(root,folder),path.join(out,folder),{recursive:true});
  fs.writeFileSync(path.join(out,'.nojekyll'),'');
  const report={revision,routes:Object.keys(routes).length,searchRecords:uniqueRecords.length,sourceScripts:(read('arquivo-fonte.html').match(/<script(?: defer)? src=/g)||[]).length,initialScripts:3,images:{count:Object.keys(images).length,before:Object.values(images).reduce((a,x)=>a+x.before,0),after:Object.values(images).reduce((a,x)=>a+x.after,0)},errors};write('build-report.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report));
