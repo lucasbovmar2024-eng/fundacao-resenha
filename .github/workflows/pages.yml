@@ -16,11 +16,23 @@ jobs:
       artifact-name: ${{ steps.artifact-name.outputs.name }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Preparar compilação
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
+          python -m pip install Pillow==13.0.0
       - name: Preparar arquivos públicos
         run: |
-          mkdir _site
-          cp *.html *.css *.js *.png *.webp *.svg _site/
-          touch _site/.nojekyll
+          python scripts/optimize-images.py
+          npm run build
+          node scripts/verify-build.cjs
       - name: Identificar pacote desta execução
         id: artifact-name
         run: echo "name=github-pages-${{ github.run_id }}-${{ github.run_attempt }}" >> "$GITHUB_OUTPUT"

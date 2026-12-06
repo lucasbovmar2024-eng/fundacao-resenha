@@ -1,0 +1,8 @@
+node_modules/
+_site/
+pages/
+assets/optimized/
+site-manifest.json
+search-index.json
+site-bindings.js
+build-report.json

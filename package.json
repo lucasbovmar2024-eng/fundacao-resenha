@@ -1,0 +1,6 @@
+{
+  "name": "fundacao-resenha",
+  "private": true,
+  "scripts": {"build": "node scripts/build-site.cjs"},
+  "devDependencies": {"playwright": "1.65.1"}
+}
