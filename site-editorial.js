@@ -1,5 +1,6 @@
 /* Apresentação editorial; capacidades e registros permanecem nas fontes originais. */
 const siteHooks={
+ 'scp-1717':'Ela guarda o almoço. A escala vem de brinde.',
  'scp-6767':'Ele come o que encontra. A Fundação ainda está tentando descobrir onde termina o cardápio.',
  'scp-1999':'Ele diz “eu sou do comando”. O problema começa quando alguém acredita.',
  'scp-0404':'O Camera Man está trabalhando. O outro Camera Man quer que você conecte o cabo.',

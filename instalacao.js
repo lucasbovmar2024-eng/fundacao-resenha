@@ -103,7 +103,7 @@ const installationWings=[
     caption:'Bovas e Joana conversam no refeitório enquanto funcionários usam os serviços do turno. É uma cena ilustrativa de convivência, sem novo incidente associado.',
     purpose:'A instalação também precisa alimentar equipes, receber turnos e oferecer áreas comuns para quem mora ou trabalha ali. É o espaço em que o relatório pode continuar na mesa do café, embora o colega já tenha tentado mudar de assunto duas vezes.',
     spaces:[
-      ['Refeitório e copa','Refeições de serviço, mesas de pausa e armazenamento identificado. Material de pesquisa permanece fora da cozinha.'],
+      ['Refeitório e copa','Refeições de serviço, mesas de pausa e armazenamento identificado. A SCP-1717 ocupa um nicho reservado do refeitório, sob acesso restrito; marmitas pessoais ficam na geladeira comum. O material anômalo segue para análise, sem entrar na cozinha.'],
       ['Sala de convivência','Avisos, descanso entre tarefas e encontros autorizados. Moradores aliados usam as áreas comuns compatíveis com suas credenciais.'],
       ['Serviços do turno','Apoio de alimentação, limpeza, estoque e circulação. As rotas precisam funcionar para pessoas com porte e necessidades diferentes.']
     ],

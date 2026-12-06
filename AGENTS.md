@@ -849,3 +849,10 @@ O usuário quer histórias conectadas. Ao adicionar SCPs, doutores, funcionário
 - entrada-guiada.js/css compõem orientação; fontes em arquivo-fonte.html, build gera index/páginas. Manifesto leva passos visit. App tem fallback de funções novas para leitores com HTML antigo em cache. Conteúdo canônico/78incidentes/40crônicas e recursos de imagem permanecem.
 
 - Compatibilidade de páginas: build preserva os JSONs referenciados pelo manifesto público anterior, com validação do hash, além dos arquivos novos. Cliente atualiza o manifesto e tenta novamente se um JSON antigo retornar404. Não eliminar URLs usadas por leitores em cache.
+
+
+## SCP-1717 / A Geladeira do Setor
+- Prévia revisada aprovada para publicação. Euclid; objeto contido em nicho N-1717 do refeitório BR-67. Marmitas pessoais na outra geladeira. Às17:17 substitui etiquetas; consumir com o próprio nome gera relato de plantão não cumprido no dia seguinte; nome alheio apaga lembrança do almoço. Memórias não comprovam fatos, profecia ou alteração da escala.
+- Cores de tampa falharam nove vezes e são histórico, não contenção vigente. Retirar etiqueta não comprova neutralização. Sem criação de comida; estrogonofe vem da cozinha comum. Gaveta fechada desde registro2019, batidas sem origem conhecida. Nunca observado andando ou falando; três descartes/retornos em até48h não esclarecidos.
+- Bovas entre17expostos, consumiu porção antes da folga; Joana pesquisa e entrevista Almeida. Daycaros benzeu, leitura posterior2graus menor sem causalidade comprovada. Nex negou ímã, autoria não confirmada. Sem novo poder dos envolvidos. Porções6767 não etiquetadas não provam imunidade.
+- geladeira.js: ficha completa8seções, PC1717 e cela1717/nicho com3planos.20dossiêsSCP+1variante+2especiais,18unidades/áreas.78INC/40crônicas preservados. Imagem nativa revisada scp-1717-refeitorio.webp; retrata inspeção acompanhada, não uso comum. Relacionar Bovas/Joana/Daycaros/Nex sem acesso novo nem divulgação de anexos reservados.
