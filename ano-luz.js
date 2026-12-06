@@ -1,0 +1,75 @@
+/* Funcionário da DEB / resgate espacial. Tecnologia do traje, sem poderes pessoais. */
+function anoLuzCard(){return `<a class="file-card" href="#agente-ano-luz"><div class="file-photo"><img src="agente-ano-luz.webp" width="225" height="700" style="object-position:top" loading="lazy" alt="Agente Ano-Luz com traje branco, verde e roxo, em ambiente pressurizado"></div><div class="card-body"><div class="card-id">DEB / AL-01 / RESGATE ESPACIAL</div><h2>Agente Lúcio “Ano-Luz”</h2><span class="tag">FUNCIONÁRIO HUMANO</span> <span class="tag">RESGATE / RECUPERAÇÃO</span><p>É quem vai buscar você quando a missão deu merda. A volta precisa caber no combustível.</p><span class="file-link">ABRIR FICHA OPERACIONAL ↗</span></div></a>`;}
+function anoLuzDossier(){return `${crumb('PESSOAL / EXTRAPLANETAR / ANO-LUZ')}<article>
+<div class="dossier-top"><div><div class="eyebrow">FICHA OPERACIONAL / DEB / AL-01</div><h1>Agente Lúcio<br>“Ano-Luz”</h1><p class="intro" data-entry-hook>É quem vai buscar você quando a missão deu merda.</p><span class="tag">RESGATE ESPACIAL</span> <span class="tag">HUMANO / SEM PODERES ANÔMALOS</span><div class="detail-list"><b>Vínculo:</b> Divisão Espacial Brasileira.<br><b>Especialidade:</b> recuperação de tripulantes, retirada de feridos e atividade fora das naves.<br><b>Traje individual:</b> Retorno Seguro / configuração de resgate.<br><b>Indicativo:</b> Ano-Luz.<br><b>Lotação:</b> quadro operacional da DEB; embarque conforme designação.<br><b>Autoridade:</b> responde ao comando da operação e ao controle de tráfego.</div></div><figure class="portrait"><img src="agente-ano-luz.webp" width="225" height="700" style="height:auto;max-height:560px;object-fit:contain;object-position:top" alt="Retrato colorido do personagem Ano-Luz no traje branco, verde e roxo"><figcaption>AL-01 / Identidade visual do personagem, com o rosto exposto em ambiente pressurizado. Em atividade externa, a cúpula permanece fechada.</figcaption></figure></div>
+<div class="warning"><b>AVISO DO CONTROLE:</b> “Ao infinito e além” não é uma estimativa de autonomia.</div>
+<h2>01 / Cargo e função</h2>
+<p>Lúcio é agente de campo da DEB, especializado em chegar até pessoas que perderam a rota de retorno. Pode buscar um tripulante à deriva, entrar num destroço ou alcançar uma equipe isolada durante uma operação. Sua prioridade é recuperar pessoas e conduzi-las até um ponto de retirada confirmado.</p>
+<p>Ele sabe combater para proteger a equipe e abrir espaço para uma evacuação. A ofensiva principal continua com a <a href="#deb-guarda-do-vazio">Guarda do Vazio</a>. Mandar Ano-Luz perseguir um adversário enquanto há um ferido esperando transporte exige uma nova decisão do comando, não uma mudança de humor do agente.</p>
+<p>Atua a partir das <a href="#deb-sentinela">Sentinelas</a>, de um <a href="#deb-carcara">Carcará</a> ou da <a href="#deb-matriz">Matriz-01</a>, conforme a missão. Isso não o coloca em todas as naves ao mesmo tempo. Sua ficha não estabelece autoridade fora da cadeia brasileira nem acesso livre às áreas de custódia.</p>
+<h2>02 / Personalidade e conduta</h2>
+<p>Prestativo, teatral e confiante até o momento em que precisa preencher uma planilha. Apresenta uma inspeção de casco como reconhecimento de território desconhecido e chama o rádio de “canal da patrulha”. O controle atende mesmo assim.</p>
+<p>Quando não entendeu uma ordem, pede que repitam “para confirmar os parâmetros”. A frase é tolerada porque ele realmente espera a confirmação antes de agir. O problema é usá-la também quando perguntam se quer café.</p>
+<p>Durante um resgate, fala menos. Confere a posição da pessoa, o estado do traje e a possibilidade de voltar. Não promete que consegue carregar todo mundo numa única viagem. Assim que a equipe está segura, volta a discutir por que seu crachá não diz “patrulheiro do setor”.</p>
+<blockquote><b>Controle:</b> Ano-Luz, informe sua posição.<br><b>Ano-Luz:</b> Entre as estrelas.<br><b>Controle:</b> Você está atrás da nave. A gente está te vendo.<br><b>Ano-Luz:</b> Então o contato visual está estabelecido.</blockquote>
+<h2>03 / Traje Retorno Seguro</h2>
+<p>O traje individual usa placas brancas, painéis verdes e peças roxas. A aparência chamativa ajuda a reconhecer o agente em uma retirada, mas não substitui iluminação, instrumentos ou localização pelo controle. O conjunto é desenvolvido para recuperação de pessoal; não substitui o Último Fôlego como uniforme da Guarda do Vazio.</p>
+<div class="unit-comparison"><table><thead><tr><th>Conjunto</th><th>Função</th><th>Limites</th></tr></thead><tbody>
+<tr><td>Estrutura assistida</td><td>Sustenta equipamento, ajuda a carregar um ferido e permite remover obstáculos compatíveis.</td><td>Não levanta qualquer massa. Sobrecarga reduz mobilidade, pode travar articulações e aumenta o consumo.</td></tr>
+<tr><td>Cúpula transparente</td><td>Fecha sobre a cabeça para integrar pressurização, comunicação e proteção ambiental.</td><td>Aberta somente em ambiente confirmado como adequado. A transparência não impede danos, ofuscamento ou contaminação.</td></tr>
+<tr><td>Suporte de vida</td><td>Fornece ar e controle ambiental ao usuário durante a atividade externa.</td><td>Reserva finita. Não atende outra pessoa automaticamente: o resgatado precisa de traje compatível ou cápsula própria.</td></tr>
+<tr><td>Mochila propulsora</td><td>Produz voo atmosférico em condições compatíveis e manobras no vácuo.</td><td>Combustível e calor limitam o uso. A configuração não permite decolar de qualquer planeta.</td></tr>
+<tr><td>Asas retráteis</td><td>Estabilizam o voo onde existe atmosfera adequada; recolhem para passagens estreitas.</td><td>No vácuo não geram sustentação nem fazem curvas sozinhas. A orientação depende dos propulsores.</td></tr>
+<tr><td>Interface de missão</td><td>Exibe reservas, comunicações, navegação e alertas dos sensores.</td><td>Dados podem estar incompletos. Não prevê movimentos, lê mentes ou identifica qualquer anomalia.</td></tr>
+</tbody></table></div>
+<h2>04 / Ele voa. A reserva acaba.</h2>
+<p>Ano-Luz consegue voar de verdade: decola, paira, faz deslocamentos entre pontos e transporta uma pessoa em condições autorizadas. Na atmosfera, gravidade, densidade do ar, peso e temperatura alteram a duração e a capacidade da manobra. Acompanhamento de veículos depende dessas mesmas condições.</p>
+<p>No vácuo, usa impulsos para alterar velocidade e orientação. Não há ar para as asas sustentarem seu peso nem atrito que faça o agente parar quando deixa de acelerar. O traje e o controle acompanham a aproximação; uma trajetória mal calculada pode fazê-lo passar direto pelo ponto de retirada.</p>
+<p>Carregar uma pessoa reduz a margem de retorno. Uma maca ou cápsula exige outra configuração e pode tornar necessário o apoio do Carcará. O agente não recebe passageiros extras só porque alguém disse “é pertinho”.</p>
+<p>Não existe uma autonomia única para todas as situações. O tempo informado pela interface é uma estimativa da missão em andamento. O aviso de quatro minutos, por exemplo, significa quatro minutos naquelas condições — não uma característica fixa do traje.</p>
+<blockquote><b>Ano-Luz:</b> Ao infinito e além!<br><b>Traje:</b> Autonomia restante: quatro minutos.<br><b>Controle:</b> Então vai até o colega e volta.</blockquote>
+<h2>05 / Ferramentas de recuperação</h2>
+<ul>
+<li><b>Cabo de recuperação:</b> permite alcançar uma estrutura compatível e auxiliar a retirada. O ponto de fixação pode falhar; o cabo tem alcance e carga limitados. Não prende no vazio.</li>
+<li><b>Engate de transporte:</b> prende o resgatado ao conjunto de recuperação quando sua condição e seu equipamento permitem. Não torna seguro carregar uma pessoa sem proteção no vácuo.</li>
+<li><b>Laser de serviço no antebraço:</b> ferramenta de corte para grades e chapas finas compatíveis. Não atravessa qualquer casco ou SCP. O uso depende da área e do que existe do outro lado.</li>
+<li><b>Balizas de localização:</b> marcam um ponto de encontro ou material para uma equipe posterior. Podem perder sinal, ser obstruídas ou se afastar do local marcado.</li>
+<li><b>Kit de estabilização:</b> oferece primeiros recursos até o atendimento médico. Não reverte morte, regenera membros ou resolve exposição anômala por conta própria.</li>
+<li><b>Comunicação com o controle:</b> mantém o agente ligado ao tráfego e à equipe de retirada. Perder contato não lhe concede autorização para improvisar acesso a uma área restrita.</li>
+</ul>
+<h2>06 / Emprego e sequência de resgate</h2>
+<p>O protocolo abaixo descreve a função do agente. Não registra um novo incidente já ocorrido.</p>
+<div class="combat-sequence">
+<section class="combat-beat"><h3>Confirmar o chamado</h3><p>A equipe cruza a posição informada com os meios disponíveis. Um sinal isolado, especialmente perto de uma anomalia, pode não representar uma pessoa recuperável naquele ponto.</p></section>
+<section class="combat-beat"><h3>Definir a retirada antes da saída</h3><p>O comando e o controle estabelecem de onde ele parte, onde a pessoa será recebida e qual apoio existe. Um Carcará precisa de espaço e configuração de carga; a presença da nave não cria vagas extras.</p></section>
+<section class="combat-beat"><h3>Chegar e avaliar</h3><p>Ano-Luz confere a situação do resgatado e comunica mudanças. Se houver ameaça ativa, a força de proteção cobre a retirada. Ele não tenta resolver sozinho um combate para o qual foi enviado como socorrista.</p></section>
+<section class="combat-beat"><h3>Voltar com margem</h3><p>O transporte depende da carga e das reservas. Se a retirada individual for inviável, a equipe muda o meio de recuperação. Autorização do comando não aumenta combustível nem oxigênio.</p></section>
+<section class="combat-beat"><h3>Entregar e prestar contas</h3><p>O atendimento assume os feridos; registros e equipamento seguem para conferência. O fim da manobra não encerra a avaliação de uma possível exposição anômala.</p></section>
+</div>
+<h2>07 / Onde ele atua na divisão</h2>
+<p><b>Sentinelas:</b> apoia inspeções externas, recuperação de tripulantes e resposta a acessos danificados. Não opera os motores ou assume o comando da nave por vestir um traje com botões.</p>
+<p><b>Carcará:</b> coordena a passagem do resgatado ao transporte e ajuda a preparar a configuração de retirada. Macas e carga reduzem lugares disponíveis. O piloto continua responsável pela aproximação.</p>
+<p><b>Matriz-01:</b> pode trabalhar nas docas e nas rotas externas autorizadas. O material estranho da estação exige cuidado nas aproximações. Sua função de resgate não lhe dá conhecimento sobre os arquivos reservados da base nem acesso ao seu núcleo.</p>
+<p><b>Guarda do Vazio:</b> atua junto da tropa, com uma tarefa específica. A Guarda protege e sustenta a operação; Ano-Luz concentra-se em alcançar, estabilizar e retirar. Ele também pode precisar ser resgatado se o traje falhar.</p>
+<h2>08 / Conversa de apresentação ao controle</h2>
+<blockquote><b>Controle:</b> Sua função principal?<br><b>Ano-Luz:</b> Garantir que nenhum companheiro fique para trás.<br><b>Controle:</b> E se não houver combustível para uma segunda viagem?<br><b>Ano-Luz:</b> Eu peço apoio antes da primeira.<br><b>Controle:</b> Ótimo. Era isso que queríamos ouvir.<br><b>Ano-Luz:</b> Posso colocar “patrulheiro do setor” no cadastro?<br><b>Controle:</b> Não.<br><b>Ano-Luz:</b> Solicito repetição para confirmar os parâmetros.<br><b>Controle:</b> Não.</blockquote>
+<h2>09 / Avaliação de treinamento — extração vertical especializada</h2>
+<p>Em um exercício interno, Ano-Luz recebeu a tarefa de retirar uma equipe de um elevador parado. Conferiu mochila, engates e cabo. Explicou ao controle que estava pronto para uma aproximação vertical.</p>
+<p>A equipe de manutenção entregou uma chave de serviço. A abertura de acesso estava disponível por uma passagem técnica comum. O agente guardou os equipamentos, abriu a escotilha e acompanhou os participantes até o corredor.</p>
+<p>O treinamento terminou sem feridos e sem uso dos propulsores. Ano-Luz solicitou a descrição “extração vertical especializada”. A manutenção concordou, desde que o relatório também dissesse quem havia emprestado a chave.</p>
+<p><b>Resultado:</b> tarefa cumprida, equipamento preservado e reconhecimento de uma solução simples. Não houve ocorrência com SCP ou criação de um novo registro INC.</p>
+<h2>10 / Limites e estado atual</h2>
+<p>Lúcio é um funcionário humano em atividade na DEB. Força assistida, voo e proteção ambiental dependem do traje e de sua manutenção. Fora dele, não manifesta essas capacidades. Não possui imunidade anômala, invulnerabilidade ou licença para ignorar contenções.</p>
+<p>Seu cargo é de agente especializado; “patrulheiro” é uma preferência pessoal. Não substitui médico, piloto ou comandante. A ficha apresenta sua função e seu treinamento, sem acrescentá-lo retroativamente às operações já publicadas.</p>
+<blockquote>“Eu vou buscar. Só preciso que vocês deixem alguma coisa esperando a gente na volta.”<br>— Ano-Luz, encerrando a apresentação sem mencionar o infinito.</blockquote>
+<p><a class="file-link" href="#extraplanetar">Pessoal / Extraplanetar ↗</a> · <a class="file-link" href="#deb-guarda-do-vazio">Guarda do Vazio ↗</a> · <a class="file-link" href="#deb-sentinela">Sentinela ↗</a> · <a class="file-link" href="#deb-carcara">Carcará ↗</a> · <a class="file-link" href="#deb-matriz">Matriz-01 ↗</a></p>
+<div class="document-end">FIM DA FICHA / AL-01 · <a href="#pessoal">VOLTAR AO PESSOAL</a></div></article>`;}
+
+const anoLuzPreviousPersonnelSection=debPersonnelSection;
+debPersonnelSection=function(){return anoLuzPreviousPersonnelSection().replace(/<\/section>\s*$/,anoLuzCard()+'</section>');};
+const anoLuzDebLink=`<section class="entity-conduct"><div class="eyebrow">PESSOAL / RECUPERAÇÃO DE TRIPULANTES</div><h2>Quem busca a equipe lá fora?</h2><p>O Agente Ano-Luz é especialista da DEB em resgate espacial. Voa com propulsores, alcança pessoas isoladas e apoia a retirada; o transporte depende da carga, das reservas e do apoio disponível.</p><a class="file-link" href="#agente-ano-luz">Conhecer o agente e seu traje de resgate ↗</a></section>`;
+for(const key of ['deb-astrosenhinhos','deb-carcara','deb-sentinela','deb-matriz'])debPages[key]+=anoLuzDebLink;
+connectionPeople['agente-ano-luz']='Agente Ano-Luz';
+connectionPeople['deb-guarda-do-vazio']='Guarda do Vazio';
+documentedConnections.push({a:'agente-ano-luz',b:'deb-guarda-do-vazio',type:'trabalho',text:'Ano-Luz faz resgate e recuperação de pessoal com apoio da força de proteção. Continua subordinado ao comando da operação; não substitui a tropa na ofensiva principal.',sources:[['agente-ano-luz','Ficha e responsabilidades'],['deb-guarda-do-vazio','A divisão em campo']]});
+installationRosterGroups.push({name:'Atuação extraplanetar',note:'Quadro da DEB, com embarque conforme designação. Esta entrada não indica lotação permanente na instalação terrestre.',entries:[{name:'Agente Lúcio “Ano-Luz”',role:'Resgate espacial e recuperação de tripulantes / DEB',route:'agente-ano-luz',image:'agente-ano-luz.webp'}]});
