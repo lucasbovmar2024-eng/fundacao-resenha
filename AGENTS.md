@@ -884,3 +884,8 @@ O usuário quer histórias conectadas. Ao adicionar SCPs, doutores, funcionário
 ## SCP-2424 / fichas expansíveis
 - Autor pediu consultar as manifestações na própria página. Os5cartões A/B/C/D/G em scp2424-convertidos e os5acessos da seção05 do dossiê usam details/summary com conteúdo integral da ficha, abrindo/recolhendo sem mudar hash ou histórico. Imagem individual fica junto da descrição, sem duplicação dentro da extensão.
 - Rotas individuais antigas e linksdiretos permanecem disponíveis para favoritos/compartilhamento; o acesso principal é a extensão local. Usar controles nativos acessíveis e tema claro/escuro. Não alterar conteúdo dos grupos, poderes, riscos, recuperação, fotos, contadores ou407rotas. rei-combo.css só estiliza o componente.
+
+
+## DEB / sétima aba de navegação
+- Autor pediu destacar somente a DEB, mantendo Ilha/Incidentes/Crônicas/Pessoal nos blocos atuais. Topo e sidebar agora têm7áreas; DEB é acesso próprio para todas debRoutes e agente-ano-luz. Links DEB/Matriz deixam o grupoInstalação e vão para grupoDEB com Guarda/Sentinela/Carcará/Matriz/AnoLuz.
+- Apenas navegação: preservar407rotas e o conteúdo dos dossiês/alas/plantas/entrevistas, hierarquia brasileira, estados e imagens. Pessoal mantém seus acessos contextuais ao pessoalextraplanetar. RelatosINC/crônicasDEB continuam emHistórias. Não criar nova nave/base/personagem ou mudar os6blocos anteriores.
