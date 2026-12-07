@@ -1,0 +1,14 @@
+.rei-manifest-grid{align-items:start}
+.rei-manifest-details{border:1px solid var(--line);margin:18px 0 26px}
+.rei-manifest-details>summary{padding:14px 16px;cursor:pointer;font-weight:700;color:var(--red)}
+.rei-manifest-details>summary:hover{background:color-mix(in srgb,var(--red) 5%,transparent)}
+.rei-manifest-details>summary:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.rei-manifest-details[open]>summary{border-bottom:1px solid var(--line)}
+.rei-manifest-details .rei-close-label{display:none}
+.rei-manifest-details[open] .rei-open-label{display:none}
+.rei-manifest-details[open] .rei-close-label{display:inline}
+.rei-extension-body{padding:4px 18px 18px}
+.rei-extension-body h3{margin:20px 0 8px;font-size:21px}
+.rei-extension-body p{margin:0 0 15px}
+.rei-extension-body .rei-permalink{font-size:12px;margin:20px 0 0}
+@media(max-width:600px){.rei-extension-body{padding:4px 13px 15px}.rei-manifest-details>summary{padding:13px}}
