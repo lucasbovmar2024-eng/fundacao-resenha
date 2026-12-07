@@ -27,3 +27,9 @@ As pastas geradas e `node_modules/` são ignoradas pelo Git. Se uma fonte mudar,
 `entrada-guiada.js/css` define a abertura de primeira visita, a apresentação curta, Histórias, o glossário e a organização em sete áreas, incluindo a DEB como acesso próprio. Os quatro passos ficam em `firstVisitSteps`; `?visita=1..4` informa a etapa atual sem salvar progresso. O panorama de acompanhamento permanece na rota `#plantao`. Os textos dos dossiês e das crônicas continuam em suas fontes de autoria. A barra de acompanhamento do percurso é aplicada por `site.js` a partir do manifesto.
 
 A compilação consulta o manifesto público anterior e preserva seus arquivos de páginas para leitores com abas abertas. Essa etapa exige conexão com a publicação existente. O cliente também consulta um manifesto novo ao encontrar uma página antiga indisponível.
+
+## Complementos dentro das fichas
+
+`site.js` abre as referências a dossiês, espécies, entrevistas, operações e relatórios em blocos expansíveis sob o link acionado. O JSON só é buscado quando o leitor abre o bloco; o endereço, o histórico e a ficha principal permanecem no lugar. Cada bloco oferece também o link da página completa. Trechos já presentes na ficha são revelados localmente, inclusive alas fechadas em plantas SVG.
+
+Os diretórios e os percursos guiados mantêm a navegação normal. As extensões nativas do SCP-2424 continuam independentes. Complementos recebem IDs próprios para permitir imagens, tabelas, atalhos e outras extensões sem conflitos. O Demiurgo conserva a interferência e seu botão de leitura opcional. Rode `node scripts/verify-inline.cjs` com `_site/` servido em `http://127.0.0.1:8776/`; `SITE_QA_URL` permite conferir a publicação.

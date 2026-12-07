@@ -889,3 +889,9 @@ O usuário quer histórias conectadas. Ao adicionar SCPs, doutores, funcionário
 ## DEB / sétima aba de navegação
 - Autor pediu destacar somente a DEB, mantendo Ilha/Incidentes/Crônicas/Pessoal nos blocos atuais. Topo e sidebar agora têm7áreas; DEB é acesso próprio para todas debRoutes e agente-ano-luz. Links DEB/Matriz deixam o grupoInstalação e vão para grupoDEB com Guarda/Sentinela/Carcará/Matriz/AnoLuz.
 - Apenas navegação: preservar407rotas e o conteúdo dos dossiês/alas/plantas/entrevistas, hierarquia brasileira, estados e imagens. Pessoal mantém seus acessos contextuais ao pessoalextraplanetar. RelatosINC/crônicasDEB continuam emHistórias. Não criar nova nave/base/personagem ou mudar os6blocos anteriores.
+
+## Complementos expansíveis nas fichas
+- A pedido do autor, links contextuais entre fichas, espécies, poderes/equipamentos, entrevistas, primeiros contatos, relatórios e histórias abrem um bloco details na página atual. Implementação compartilhada em site.js/site.css, JSON carregado apenas ao abrir, sem alterar hash/histórico. Cada complemento mantém um link explícito para sua página completa; rotas antigas e navegação dos diretórios/percursos continuam disponíveis.
+- Não duplicar se o trecho já estiver na página: revelar o alvo e abrir seus details ancestrais. Plantas SVG também usam esse comportamento. Manter as extensões nativas do2424 e a navegação principal das áreas DEB/AlaX.
+- IDs e referências locais dos complementos são isolados para permitir leitura aninhada. Preservar fotos, ampliação, tabelas, atalhos e controles. O Demiurgo permanece sob interferência até o leitor acionar a leitura opcional. Não acrescentar conteúdos reservados à busca nem revelar segredos em títulos novos.
+- Verificação em scripts/verify-inline.cjs, além de verify-build.cjs. Preservar407rotas,266registros de busca e as imagens/URLs de compatibilidade.
