@@ -33,6 +33,8 @@ const readerTerms=[
 ];
 function readerGlossary(){return `${crumb('GLOSSÁRIO')}<article class="reader-glossary"><div class="eyebrow">CONSULTA RÁPIDA / TERMOS DO ARQUIVO</div><h1>O que essa sigla quer dizer?</h1><p class="intro">Uma explicação curta para continuar a leitura. Os links levam aos arquivos completos.</p><dl>${readerTerms.map(([term,definition,route,label],i)=>`<div id="termo-${i+1}"><dt>${term}</dt><dd><p>${definition}</p><a class="file-link" href="#${route}">${label} ↗</a></dd></div>`).join('')}</dl><p><a class="file-link" href="#inicio">VOLTAR À PRIMEIRA VISITA ↗</a> · <a class="file-link" href="#arquivo">EXPLORAR O ARQUIVO ↗</a></p></article>`;}
 function entrySection(page){
+ if(page==='lendas')return 'lendas';
+ if(page==='gois'||page.startsWith('goi-')||page==='equipamentos'||page.startsWith('equipamentos-'))return 'gois';
  if(['inicio','primeira-visita','glossario'].includes(page))return '';
  if(['historias','cronicas','incidentes','arcos','linha-do-tempo','relacoes','lendas','operacoes-bovas'].includes(page)||/^(cron-|inc-|ent-|op-)/.test(page)||(page.startsWith('arco-')&&page!=='arco-x'))return 'historias';
  if(['plantao','situacao','instalacao','fundacao','contencao','pesquisa'].includes(page)||/^(ala-|deb|protocolo-|exp-)/.test(page))return 'instalacao';

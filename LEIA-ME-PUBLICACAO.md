@@ -24,6 +24,6 @@ As pastas geradas e `node_modules/` são ignoradas pelo Git. Se uma fonte mudar,
 
 ## Entrada e navegação
 
-`entrada-guiada.js/css` define a abertura de primeira visita, a apresentação curta, Histórias, o glossário e a organização em quatro áreas. Os quatro passos ficam em `firstVisitSteps`; `?visita=1..4` informa a etapa atual sem salvar progresso. O panorama de acompanhamento permanece na rota `#plantao`. Os textos dos dossiês e das crônicas continuam em suas fontes de autoria. A barra de acompanhamento do percurso é aplicada por `site.js` a partir do manifesto.
+`entrada-guiada.js/css` define a abertura de primeira visita, a apresentação curta, Histórias, o glossário e a organização em seis áreas. Os quatro passos ficam em `firstVisitSteps`; `?visita=1..4` informa a etapa atual sem salvar progresso. O panorama de acompanhamento permanece na rota `#plantao`. Os textos dos dossiês e das crônicas continuam em suas fontes de autoria. A barra de acompanhamento do percurso é aplicada por `site.js` a partir do manifesto.
 
 A compilação consulta o manifesto público anterior e preserva seus arquivos de páginas para leitores com abas abertas. Essa etapa exige conexão com a publicação existente. O cliente também consulta um manifesto novo ao encontrar uma página antiga indisponível.
